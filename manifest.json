@@ -1,8 +1,8 @@
 {
-  "version": "1.0.10",
-  "bundle": "bundle-1.0.10.html",
-  "sha256": "2a0d9020784818ee20017d3ccaf5dcab3553d347b6cc4418600f643a4b013caa",
-  "size": 618512,
-  "notes_en": "Lesson 10 (Bangla Language): 12 new grammar topics — sandhi, samas, karak, prefixes, suffixes, roots, sentence types, punctuation, idioms, one-word substitution, proverbs and finite/non-finite verbs. Quiz Level 10 added.",
-  "notes_bn": "পাঠ ১০ (বাংলা ভাষা): ব্যাকরণের ১২টি নতুন বিষয় — সন্ধি, সমাস, কারক, উপসর্গ, প্রত্যয়, ধাতু, বাক্যের প্রকার, যতিচিহ্ন, বাগধারা, এক কথায় প্রকাশ, প্রবাদ ও সমাপিকা-অসমাপিকা ক্রিয়া। কুইজে Level 10 যোগ হয়েছে।"
+  "version": "1.0.11",
+  "bundle": "bundle-1.0.11.html",
+  "sha256": "357b60786a2caf0049df15edf4369c09af353ed857d76cfe5d4cddf1ec3c0a53",
+  "size": 640514,
+  "notes_en": "Veyra can now use the internet: when she does not know something, she searches Wikipedia and DuckDuckGo and answers with the source shown. Tap Remember this and she keeps it in memory for offline too. Internet On/Off is in Settings.",
+  "notes_bn": "Veyra এখন ইন্টারনেট ব্যবহার করতে পারে: যেটা জানে না, সেটা উইকিপিডিয়া আর DuckDuckGo-তে খুঁজে সূত্রসহ উত্তর দেবে। “শিখে রাখো” চাপ দিলে অফলাইনেও মনে থাকবে। সেটিংসে ইন্টারনেট চালু/বন্ধ আছে।"
 }
