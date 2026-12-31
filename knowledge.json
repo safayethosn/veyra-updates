@@ -1,9 +1,9 @@
 {
   "name": "Veyra AI knowledge base",
   "company": "Qeyora",
-  "bundle_version": "1.0.13",
-  "total_items": 361,
-  "total_phrasings": 1537,
+  "bundle_version": "1.0.14",
+  "total_items": 373,
+  "total_phrasings": 1597,
   "lesson1_items": 121,
   "lesson2_items": 120,
   "lesson3_items": 12,
@@ -16,6 +16,7 @@
   "lesson10_items": 12,
   "lesson11_items": 12,
   "lesson12_items": 12,
+  "lesson13_items": 12,
   "categories": [
     {
       "category": "পরিচয় ও ভদ্রতা",
@@ -63,7 +64,7 @@
     },
     {
       "category": "মজা",
-      "count": 18
+      "count": 30
     }
   ],
   "items": [
@@ -4852,6 +4853,174 @@
       ],
       "answer_bn": "অতিথি এলে হাসিমুখে সালাম দিয়ে বসতে দাও, পানি বা চা এগিয়ে দাও। নিজের সামর্থ্য অনুযায়ী আপ্যায়ন করলেই হয়, দামি খাবার জরুরি নয় — আন্তরিকতাই বড়। অতিথির সামনে ফোনে ডুবে থাকা বা তাকে একা বসিয়ে রাখা অভদ্রতা।",
       "answer_en": "When a guest arrives, greet them with a smile, offer a seat, and serve water or tea. Host within your means; expensive food is not required, sincerity matters most. Staring at your phone or leaving the guest sitting alone is rude."
+    },
+    {
+      "category": "মজা",
+      "lesson": 13,
+      "question": "ধাঁধা: কোন জিনিস ভাঙলেই কাজে লাগে?",
+      "phrasings": [
+        "ধাঁধা: কোন জিনিস ভাঙলেই কাজে লাগে?",
+        "ভাঙলেই কাজে লাগে",
+        "bhangolei kaje lage",
+        "what must be broken before use",
+        "ডিমের ধাঁধা"
+      ],
+      "answer_bn": "ধাঁধা: কোন জিনিস ভাঙলেই কাজে লাগে? উত্তর: ডিম! ডিম না ভাঙলে ভাজি বা ওমলেট বানানো যায় না। 😄",
+      "answer_en": "Riddle: What must be broken before you can use it? An egg! You cannot fry it until you crack it open. 😄"
+    },
+    {
+      "category": "মজা",
+      "lesson": 13,
+      "question": "ধাঁধা: হাত আছে, পা নেই; মুখ আছে, কথা নেই — কী?",
+      "phrasings": [
+        "ধাঁধা: হাত আছে, পা নেই; মুখ আছে, কথা নেই — কী?",
+        "হাত আছে পা নেই মুখ আছে",
+        "haat ache pa nei mukh ache",
+        "has hands but no feet riddle",
+        "ঘড়ির ধাঁধা"
+      ],
+      "answer_bn": "ধাঁধা: হাত আছে, পা নেই; মুখ আছে, কথা নেই — কী? উত্তর: ঘড়ি! ঘড়ির কাঁটাকে হাত বলে, আর ঘড়ির মুখে সময় দেখা যায়, কিন্তু সে কথা বলে না। 😄",
+      "answer_en": "Riddle: It has hands but no feet, a face but no voice — what is it? A clock! Its pointers are called hands, and its face shows the time without speaking. 😄"
+    },
+    {
+      "category": "মজা",
+      "lesson": 13,
+      "question": "ধাঁধা: কোন জিনিস সবসময় সামনে থাকে কিন্তু কখনো দেখা যায় না?",
+      "phrasings": [
+        "ধাঁধা: কোন জিনিস সবসময় সামনে থাকে কিন্তু কখনো দেখা যায় না?",
+        "সামনে থাকে দেখা যায় না",
+        "samne thake dekha jay na",
+        "always in front but never seen",
+        "ভবিষ্যতের ধাঁধা"
+      ],
+      "answer_bn": "ধাঁধা: কোন জিনিস সবসময় সামনে থাকে কিন্তু কখনো দেখা যায় না? উত্তর: ভবিষ্যৎ! আগামীকাল সবসময় আমাদের সামনে, কিন্তু চোখে দেখা যায় না। 😄",
+      "answer_en": "Riddle: What is always in front of you but can never be seen? The future! Tomorrow is always ahead of us, yet our eyes cannot see it. 😄"
+    },
+    {
+      "category": "মজা",
+      "lesson": 13,
+      "question": "ধাঁধা: কোন জিনিসের গলা আছে কিন্তু মাথা নেই?",
+      "phrasings": [
+        "ধাঁধা: কোন জিনিসের গলা আছে কিন্তু মাথা নেই?",
+        "গলা আছে মাথা নেই",
+        "gola ache matha nei",
+        "has a neck but no head riddle",
+        "বোতলের ধাঁধা"
+      ],
+      "answer_bn": "ধাঁধা: কোন জিনিসের গলা আছে কিন্তু মাথা নেই? উত্তর: বোতল! বোতলের সরু অংশটাকে গলা বলে, কিন্তু তার মাথা নেই। 😄",
+      "answer_en": "Riddle: What has a neck but no head? A bottle! The narrow part of a bottle is called its neck, but it has no head. 😄"
+    },
+    {
+      "category": "মজা",
+      "lesson": 13,
+      "question": "ধাঁধা: পা নেই তবু চলে, মুখ নেই তবু কথা বলে — কী?",
+      "phrasings": [
+        "ধাঁধা: পা নেই তবু চলে, মুখ নেই তবু কথা বলে — কী?",
+        "পা নেই তবু চলে মুখ নেই",
+        "pa nei tobu chole",
+        "no feet but travels no mouth but speaks",
+        "চিঠির ধাঁধা"
+      ],
+      "answer_bn": "ধাঁধা: পা নেই তবু চলে, মুখ নেই তবু কথা বলে — কী? উত্তর: চিঠি! চিঠি এক জায়গা থেকে আরেক জায়গায় যায়, আর তার লেখা কথা বলে। 😄",
+      "answer_en": "Riddle: It has no feet yet it travels, no mouth yet it speaks — what is it? A letter! It goes from place to place, and its writing speaks for the sender. 😄"
+    },
+    {
+      "category": "মজা",
+      "lesson": 13,
+      "question": "ধাঁধা: কোন মাসে ২৮ দিন থাকে?",
+      "phrasings": [
+        "ধাঁধা: কোন মাসে ২৮ দিন থাকে?",
+        "কোন মাসে ২৮ দিন",
+        "kon mase 28 din",
+        "which month has 28 days",
+        "28 din er dhadha"
+      ],
+      "answer_bn": "ধাঁধা: কোন মাসে ২৮ দিন থাকে? উত্তর: সব মাসেই! প্রতিটা মাসেই ২৮ দিন থাকে, কোনো কোনো মাসে তার চেয়েও বেশি দিন থাকে। 😄",
+      "answer_en": "Riddle: Which month has 28 days? All of them! Every month has 28 days, and some months have even more. 😄"
+    },
+    {
+      "category": "মজা",
+      "lesson": 13,
+      "question": "ধাঁধা: আমি যত শুকাই, তত ভিজি — আমি কে?",
+      "phrasings": [
+        "ধাঁধা: আমি যত শুকাই, তত ভিজি — আমি কে?",
+        "যত শুকাই তত ভিজি",
+        "joto shukai toto bhiji",
+        "the more I dry the wetter I get",
+        "তোয়ালের ধাঁধা"
+      ],
+      "answer_bn": "ধাঁধা: আমি যত শুকাই, তত ভিজি — আমি কে? উত্তর: তোয়ালে! তোয়ালে তোমাকে শুকাতে গিয়ে নিজেই ভিজে যায়। 😄",
+      "answer_en": "Riddle: The more I dry, the wetter I get — who am I? A towel! It gets wet itself while drying you. 😄"
+    },
+    {
+      "category": "মজা",
+      "lesson": 13,
+      "question": "ধাঁধা: কোন প্রাণী সকালে চার পায়ে, দুপুরে দুই পায়ে, সন্ধ্যায় তিন পায়ে হাঁটে?",
+      "phrasings": [
+        "ধাঁধা: কোন প্রাণী সকালে চার পায়ে, দুপুরে দুই পায়ে, সন্ধ্যায় তিন পায়ে হাঁটে?",
+        "সকালে চার পায়ে দুপুরে দুই",
+        "shokale char paye dupure dui",
+        "four legs in the morning riddle",
+        "স্ফিংসের ধাঁধা"
+      ],
+      "answer_bn": "ধাঁধা: কোন প্রাণী সকালে চার পায়ে, দুপুরে দুই পায়ে, সন্ধ্যায় তিন পায়ে হাঁটে? উত্তর: মানুষ! শিশু হামাগুড়ি দেয় চার হাতে-পায়ে, বড় হলে দুই পায়ে হাঁটে, বুড়ো হলে লাঠি ধরে — সেটাই তৃতীয় পা। 😄",
+      "answer_en": "Riddle: Which creature walks on four legs in the morning, two at noon and three in the evening? A human! A baby crawls on hands and knees, an adult walks on two legs, and an old person leans on a stick — the third leg. 😄"
+    },
+    {
+      "category": "মজা",
+      "lesson": 13,
+      "question": "ধাঁধা: কেনার সময় কালো, ব্যবহারে লাল, ফেলে দিলে ধূসর — কী?",
+      "phrasings": [
+        "ধাঁধা: কেনার সময় কালো, ব্যবহারে লাল, ফেলে দিলে ধূসর — কী?",
+        "কেনার সময় কালো ব্যবহারে লাল",
+        "kenar somoy kalo byabohare lal",
+        "black when bought red when used grey when thrown",
+        "কয়লার ধাঁধা"
+      ],
+      "answer_bn": "ধাঁধা: কেনার সময় কালো, ব্যবহারে লাল, ফেলে দিলে ধূসর — কী? উত্তর: কয়লা! কয়লা কালো থাকে, জ্বললে লাল হয়, পুড়ে শেষ হলে ধূসর ছাই হয়ে যায়। 😄",
+      "answer_en": "Riddle: Black when you buy it, red when you use it, grey when you throw it away — what is it? Coal! It is black, glows red while burning, and turns into grey ash. 😄"
+    },
+    {
+      "category": "মজা",
+      "lesson": 13,
+      "question": "আমের মজার কৌতুকটা শোনাও",
+      "phrasings": [
+        "আমের মজার কৌতুকটা শোনাও",
+        "আম নিয়ে একটা ছোট কৌতুক বলো",
+        "amer koutuk",
+        "mango joke bolo",
+        "আমের কৌতুক"
+      ],
+      "answer_bn": "শিক্ষক: 'বলো তো, ৫টা আমের মধ্যে ২টা খেয়ে ফেললে কয়টা থাকে?' ছাত্র: 'স্যার, খোসা আর আঁটি!' 😄",
+      "answer_en": "Teacher: 'Tell me, if you eat 2 out of 5 mangoes, how many are left?' Student: 'Sir, the peels and the seeds!' 😄"
+    },
+    {
+      "category": "মজা",
+      "lesson": 13,
+      "question": "ধাঁধা: কোন জিনিসের চোখ আছে কিন্তু দেখতে পায় না?",
+      "phrasings": [
+        "ধাঁধা: কোন জিনিসের চোখ আছে কিন্তু দেখতে পায় না?",
+        "চোখ আছে দেখতে পায় না",
+        "chokh ache dekhte pay na",
+        "has an eye but cannot see riddle",
+        "সূঁচের ধাঁধা"
+      ],
+      "answer_bn": "ধাঁধা: কোন জিনিসের চোখ আছে কিন্তু দেখতে পায় না? উত্তর: সূঁচ! সূঁচের ছিদ্রটাকে চোখ বলে, যেখান দিয়ে সুতা ঢোকানো হয় — কিন্তু সূঁচ নিজে কিছু দেখে না। 😄",
+      "answer_en": "Riddle: What has an eye but cannot see? A needle! The hole the thread goes through is called its eye, but the needle itself sees nothing. 😄"
+    },
+    {
+      "category": "মজা",
+      "lesson": 13,
+      "question": "ধাঁধা: কোন জিনিস শুধু বাড়তেই থাকে, কখনো কমে না?",
+      "phrasings": [
+        "ধাঁধা: কোন জিনিস শুধু বাড়তেই থাকে, কখনো কমে না?",
+        "শুধু বাড়তেই থাকে কমে না",
+        "shudhu bartei thake kome na",
+        "only goes up never comes down riddle age",
+        "বয়সের ধাঁধা"
+      ],
+      "answer_bn": "ধাঁধা: কোন জিনিস শুধু বাড়তেই থাকে, কখনো কমে না? উত্তর: বয়স! প্রতিটা জন্মদিনে বয়স বাড়ে, কিন্তু কখনো কমে না। 😄",
+      "answer_en": "Riddle: What only goes up and never comes down? Your age! It grows with every birthday and never goes back. 😄"
     }
   ],
   "conversation": {
