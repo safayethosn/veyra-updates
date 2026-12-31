@@ -1,9 +1,9 @@
 {
   "name": "Veyra AI knowledge base",
   "company": "Qeyora",
-  "bundle_version": "1.0.14",
-  "total_items": 373,
-  "total_phrasings": 1597,
+  "bundle_version": "1.0.19",
+  "total_items": 433,
+  "total_phrasings": 1893,
   "lesson1_items": 121,
   "lesson2_items": 120,
   "lesson3_items": 12,
@@ -17,6 +17,11 @@
   "lesson11_items": 12,
   "lesson12_items": 12,
   "lesson13_items": 12,
+  "lesson14_items": 12,
+  "lesson15_items": 12,
+  "lesson16_items": 12,
+  "lesson17_items": 12,
+  "lesson18_items": 12,
   "categories": [
     {
       "category": "পরিচয় ও ভদ্রতা",
@@ -60,11 +65,23 @@
     },
     {
       "category": "সাফায়েতের কাজ",
-      "count": 17
+      "count": 29
     },
     {
       "category": "মজা",
       "count": 30
+    },
+    {
+      "category": "টুলস ও কোড",
+      "count": 24
+    },
+    {
+      "category": "টাকা ও হিসাব",
+      "count": 12
+    },
+    {
+      "category": "স্বাস্থ্য ও শরীর",
+      "count": 12
     }
   ],
   "items": [
@@ -5021,6 +5038,842 @@
       ],
       "answer_bn": "ধাঁধা: কোন জিনিস শুধু বাড়তেই থাকে, কখনো কমে না? উত্তর: বয়স! প্রতিটা জন্মদিনে বয়স বাড়ে, কিন্তু কখনো কমে না। 😄",
       "answer_en": "Riddle: What only goes up and never comes down? Your age! It grows with every birthday and never goes back. 😄"
+    },
+    {
+      "category": "টুলস ও কোড",
+      "lesson": 14,
+      "question": "তোমার কী কী টুল আছে?",
+      "phrasings": [
+        "তোমার কী কী টুল আছে?",
+        "তোমার টুল",
+        "কী কী টুল আছে",
+        "tools ache",
+        "what tools do you have",
+        "veyra tools"
+      ],
+      "answer_bn": "আমার টুলগুলো হলো: ছবি বানানো (Image Maker), ভিডিও বানানো (Video Maker), ছবি থেকে ভিডিও, ভিডিও এডিটর, কোড লেখা (Code Writer), কোড যাচাই ও চালানো (Code Checker), ক্যালকুলেটর আর ইন্টারনেট খোঁজা। মেনু বা '+' বাটন থেকে Tools খুললেই সব পাবে। চ্যাটে 'ছবি বানাও' বা 'কোড লেখো' বললেও আমি ঠিক টুলটা খুলে দিই।",
+      "answer_en": "My tools are: Image Maker, Video Maker, Image to Video, Video Editor, Code Writer, Code Checker & Runner, Calculator and Internet Search. Open Tools from the menu or the '+' button. You can also say 'make an image' or 'write code' in chat and I will open the right tool."
+    },
+    {
+      "category": "টুলস ও কোড",
+      "lesson": 14,
+      "question": "তুমি কি AI ছবি বানাতে পারো?",
+      "phrasings": [
+        "তুমি কি AI ছবি বানাতে পারো?",
+        "ai ছবি বানাতে পারো",
+        "ছবি বানানোর টুল",
+        "image maker kivabe",
+        "can you make ai images"
+      ],
+      "answer_bn": "সত্যি বলি — আমি বড় AI-এর মতো আসল ছবির মতো (photo) ছবি বানাতে পারি না, কারণ সেটার জন্য বড় মডেল আর টাকা লাগে। আমার Image Maker ফোনেই রং, আকৃতি আর বড় লেখা দিয়ে পোস্টার, থাম্বনেইল, অ্যাভাটার এঁকে দেয় — এটা আমার নিজের আঁকা ছবি, PNG ডাউনলোড করা যায়, অফলাইনেও চলে।",
+      "answer_en": "Honestly, I cannot make photo-real AI images like a big AI — that needs a huge model and money. My Image Maker draws posters, thumbnails and avatars on your phone with gradients, shapes and big text. It is my own drawn art, downloadable as PNG, and it works offline."
+    },
+    {
+      "category": "টুলস ও কোড",
+      "lesson": 14,
+      "question": "তুমি কি ভিডিও বানাতে পারো?",
+      "phrasings": [
+        "তুমি কি ভিডিও বানাতে পারো?",
+        "ভিডিও বানাতে পারো",
+        "video maker kivabe",
+        "can you make videos",
+        "ভিডিও বানানোর টুল"
+      ],
+      "answer_bn": "পারি, তবে সীমা জেনে রাখো: আমার Video Maker চলমান আঁকা দৃশ্যের ওপর তোমার লেখা (caption) বসিয়ে অ্যানিমেটেড ভিডিও বানায়, WebM ফাইল ডাউনলোড হয়। এটা সিনেমার মতো আসল মানুষের AI ভিডিও না। ছবি থেকে ভিডিও টুলে তোমার নিজের ছবিকে ধীরে জুম/প্যান করেও ভিডিও বানানো যায়।",
+      "answer_en": "Yes, with a clear limit: my Video Maker makes an animated video of moving drawn scenes with your captions, exported as WebM. It is not an AI film with real people. The Image to Video tool can also turn your own photo into a slow zoom/pan video."
+    },
+    {
+      "category": "টুলস ও কোড",
+      "lesson": 14,
+      "question": "ভিডিও এডিটর দিয়ে কী করা যায়?",
+      "phrasings": [
+        "ভিডিও এডিটর দিয়ে কী করা যায়?",
+        "ভিডিও এডিটর",
+        "video editor diye ki",
+        "ভিডিও কাটা",
+        "trim video"
+      ],
+      "answer_bn": "ভিডিও এডিটরে তোমার নিজের ভিডিও বেছে নিয়ে শুরু-শেষ কাটা (trim) যায়, ওপরে লেখা বসানো যায়, গতি বাড়ানো-কমানো যায়, শব্দ বন্ধ (mute) করা যায়, তারপর WebM হিসেবে ডাউনলোড হয়। সব ফোনেই হয়, কোথাও আপলোড হয় না। ৬০ সেকেন্ডের বেশি লম্বা ক্লিপ একবারে বের করা যায় না — ফোনের ব্রাউজার ক্র্যাশ করতে পারে বলে।",
+      "answer_en": "In the Video Editor you pick your own video, trim the start/end, add caption text, change speed, mute the sound, and export as WebM. Everything happens on your phone; nothing is uploaded. Clips over 60 seconds cannot be exported at once, so the phone browser does not crash."
+    },
+    {
+      "category": "টুলস ও কোড",
+      "lesson": 14,
+      "question": "তুমি কি কোড লিখতে পারো?",
+      "phrasings": [
+        "তুমি কি কোড লিখতে পারো?",
+        "কোড লিখতে পারো",
+        "code writer kivabe",
+        "can you write code",
+        "কোড লেখার টুল"
+      ],
+      "answer_bn": "পারি — Code Writer টুলে আমি শেখা জিনিস থেকে কাজের শুরুর কোড লিখি: ক্যালকুলেটর, কাউন্টার, কাজের তালিকা, ঘড়ি, ছোট খেলা, ওয়েব পেজ, লুপ, ফাংশন, Python-এর শুরু। সত্যি বলি, আমি ছোট AI বলে এটা টেমপ্লেট-ভিত্তিক, বড় কোডিং মডেলের মতো যেকোনো কঠিন প্রোগ্রাম আমি লিখতে পারি না। কোড কপি বা ডাউনলোড করা যায়, আর Code Checker-এ চালিয়েও দেখা যায়।",
+      "answer_en": "Yes — in the Code Writer I write working starter code from what I have been taught: calculator, counter, to-do list, clock, small games, web pages, loops, functions, Python basics. Honestly, I am a small AI, so this is template-based; I cannot write any hard program like a big coding model. You can copy or download the code and run it in the Code Checker."
+    },
+    {
+      "category": "টুলস ও কোড",
+      "lesson": 14,
+      "question": "কোড যাচাই ও চালানো কিভাবে হয়?",
+      "phrasings": [
+        "কোড যাচাই ও চালানো কিভাবে হয়?",
+        "কোড যাচাই",
+        "code checker kivabe",
+        "কোড চালানো",
+        "run code safely"
+      ],
+      "answer_bn": "Code Checker-এ JavaScript বা HTML কোড বসিয়ে Check চাপলে ভুল ধরা পড়ে — বন্ধনী, উদ্ধৃতি, ট্যাগ বন্ধ করা ইত্যাদি, সাথে ঠিক করার পরামর্শ। Run চাপলে JavaScript আলাদা নিরাপদ জায়গায় (worker) ৩ সেকেন্ডের সীমায় চলে, HTML চলে স্যান্ডবক্স ফ্রেমে — কোনোটাই তোমার চ্যাট, শেখানো জিনিস বা API key ছুঁতে পারে না, ইন্টারনেটও ব্যবহার করতে পারে না। Python এখানে শুধু যাচাই হয়, চালানো হয় না।",
+      "answer_en": "In the Code Checker, paste JavaScript or HTML and tap Check to find mistakes — brackets, quotes, unclosed tags — with fix suggestions. Run executes JavaScript in a separate safe worker with a 3-second limit, and HTML in a sandboxed frame; neither can touch your chats, taught items or API keys, and neither can use the network. Python is checked here but not run."
+    },
+    {
+      "category": "টুলস ও কোড",
+      "lesson": 14,
+      "question": "ভ্যারিয়েবল মানে কী?",
+      "phrasings": [
+        "ভ্যারিয়েবল মানে কী?",
+        "ভ্যারিয়েবল মানে",
+        "variable mane ki",
+        "what is a variable"
+      ],
+      "answer_bn": "ভ্যারিয়েবল হলো নাম দেওয়া বাক্স, যার ভেতরে মান রাখা যায়। যেমন let score = 0; মানে score নামের বাক্সে ০ রাখা হলো। পরে score = score + 5; করলে বাক্সের মান বেড়ে ৫ হয়। গেমে স্কোর, নাম, জীবন — সব ভ্যারিয়েবলেই থাকে।",
+      "answer_en": "A variable is a named box that holds a value. let score = 0; puts 0 in the box named score. Later score = score + 5; makes it 5. In games, score, name and lives all live in variables."
+    },
+    {
+      "category": "টুলস ও কোড",
+      "lesson": 14,
+      "question": "লুপ মানে কী?",
+      "phrasings": [
+        "লুপ মানে কী?",
+        "লুপ মানে",
+        "loop mane ki",
+        "what is a loop"
+      ],
+      "answer_bn": "লুপ মানে একই কাজ বারবার করা, বারবার না লিখে। যেমন for (let i = 1; i <= 10; i++) মানে কাজটা ১ থেকে ১০ পর্যন্ত দশবার হবে — নামতা ছাপাতে বা শত্রু বানাতে লুপ লাগে। সাবধান: লুপ থামার শর্ত ভুল হলে অনন্ত লুপ হয়ে প্রোগ্রাম আটকে যায়।",
+      "answer_en": "A loop repeats the same work without writing it many times. for (let i = 1; i <= 10; i++) runs the work ten times, from 1 to 10 — loops print times tables or spawn enemies. Careful: a wrong stop condition makes an endless loop that freezes the program."
+    },
+    {
+      "category": "টুলস ও কোড",
+      "lesson": 14,
+      "question": "ফাংশন মানে কী?",
+      "phrasings": [
+        "ফাংশন মানে কী?",
+        "ফাংশন মানে",
+        "function mane ki",
+        "what is a function"
+      ],
+      "answer_bn": "ফাংশন হলো নাম দেওয়া ছোট যন্ত্র: ভেতরে কিছু দিলে (input) কাজ করে উত্তর ফেরত দেয় (return)। যেমন function jog(a, b) { return a + b; } — jog(3, 4) ডাকলে ৭ পাওয়া যায়। একবার বানালে বারবার ব্যবহার করা যায়, তাই কোড ছোট আর পরিষ্কার থাকে।",
+      "answer_en": "A function is a named little machine: give it input, it does work and returns output. function add(a, b) { return a + b; } — calling add(3, 4) gives 7. Build it once, reuse it many times, so code stays short and clean."
+    },
+    {
+      "category": "টুলস ও কোড",
+      "lesson": 14,
+      "question": "HTML, CSS আর JavaScript-এর কাজ কী?",
+      "phrasings": [
+        "HTML, CSS আর JavaScript-এর কাজ কী?",
+        "html css javascript",
+        "html mane ki",
+        "ওয়েব পেজ কিভাবে তৈরি"
+      ],
+      "answer_bn": "ওয়েব পেজে তিনজনের তিন কাজ: HTML হলো কাঠামো (লেখা, বাটন, ছবি কোথায় থাকবে), CSS হলো সাজ (রং, আকার, জায়গা), আর JavaScript হলো আচরণ (বাটনে চাপ দিলে কী হবে)। মানুষের শরীরের মতো ভাবো: HTML হাড়, CSS পোশাক, JavaScript মস্তিষ্ক।",
+      "answer_en": "A web page has three workers: HTML is the structure (where text, buttons and images go), CSS is the style (colours, sizes, layout), and JavaScript is the behaviour (what happens when a button is pressed). Think of a body: HTML is bones, CSS is clothes, JavaScript is the brain."
+    },
+    {
+      "category": "টুলস ও কোড",
+      "lesson": 14,
+      "question": "কোডে ভুল হলে কী করতে হয়?",
+      "phrasings": [
+        "কোডে ভুল হলে কী করতে হয়?",
+        "কোডে ভুল হলে",
+        "code e bhul hole",
+        "debug mane ki",
+        "বাগ মানে"
+      ],
+      "answer_bn": "কোডের ভুলকে বলে বাগ (bug), আর ভুল খুঁজে ঠিক করাকে বলে ডিবাগ (debug)। উপায়: এরর মেসেজটা মন দিয়ে পড়ো — কোন লাইনে ভুল তা প্রায়ই বলা থাকে; বন্ধনী আর উদ্ধৃতি বন্ধ হয়েছে কিনা দেখো; console.log() দিয়ে মাঝখানের মান ছাপিয়ে দেখো কোথায় গণ্ডগোল। আমার Code Checker এই কাজেই সাহায্য করে। ভুল মানেই ব্যর্থতা না — সব প্রোগ্রামারই প্রতিদিন ডিবাগ করে।",
+      "answer_en": "A mistake in code is called a bug, and finding and fixing it is debugging. Read the error message carefully — it often names the line; check that brackets and quotes are closed; print middle values with console.log() to see where it goes wrong. My Code Checker helps with exactly this. A bug is not failure — every programmer debugs every day."
+    },
+    {
+      "category": "টুলস ও কোড",
+      "lesson": 14,
+      "question": "WebM ফাইল মানে কী?",
+      "phrasings": [
+        "WebM ফাইল মানে কী?",
+        "webm mane ki",
+        "webm file",
+        "ভিডিও ফরম্যাট"
+      ],
+      "answer_bn": "WebM হলো ওয়েবের জন্য বানানো ভিডিও ফরম্যাট — MP4-এর মতোই ভিডিও, কিন্তু ফাইল ছোট হয়। আমার ভিডিও টুলগুলো WebM বের করে, কারণ ফোনের ব্রাউজার এটাই সরাসরি বানাতে পারে, কোনো টাকা বা সার্ভার লাগে না। YouTube-এ WebM আপলোড করা যায়; কোথাও MP4 লাগলে অনলাইন কনভার্টারে বদলে নিতে হয়।",
+      "answer_en": "WebM is a video format made for the web — like MP4, but with smaller files. My video tools export WebM because a phone browser can create it directly, with no money and no server. YouTube accepts WebM uploads; if somewhere needs MP4, an online converter can change it."
+    },
+    {
+      "category": "সাফায়েতের কাজ",
+      "lesson": 15,
+      "question": "রাফি: আলোর যোদ্ধা কী?",
+      "phrasings": [
+        "রাফি: আলোর যোদ্ধা কী?",
+        "রাফি আলোর যোদ্ধা",
+        "rafi alor joddha",
+        "what is rafi alor joddha",
+        "কাইরান পেঁচা"
+      ],
+      "answer_bn": "রাফি: আলোর যোদ্ধা বাংলায় বানানো শিক্ষামূলক anime সিরিজ — রাফি আর সাদা পেঁচা কাইরানের গল্প। এতে ভালো শিক্ষা আর আবেগ দুটোই আছে।",
+      "answer_en": "Rafi: Alor Joddha is an educational Bengali anime series about Rafi and Kairan, the white owl."
+    },
+    {
+      "category": "সাফায়েতের কাজ",
+      "lesson": 15,
+      "question": "ভিডিও আপলোডের আগে কী যাচাই করতে হয়?",
+      "phrasings": [
+        "ভিডিও আপলোডের আগে কী যাচাই করতে হয়?",
+        "আপলোডের আগে যাচাই",
+        "video upload er age check",
+        "what to check before uploading",
+        "আপলোডের আগে কী দেখতে হয়"
+      ],
+      "answer_bn": "ভিডিও আপলোডের আগে যাচাই করতে হয়: গান copyright-free কিনা, title আর thumbnail ঠিক আছে কিনা, আর Safayet-এর অনুমতি আছে কিনা। অনুমতি ছাড়া আপলোড হয় না।",
+      "answer_en": "Before uploading a video, check that the music is copyright-free, the title and thumbnail are right, and Safayet has approved it."
+    },
+    {
+      "category": "সাফায়েতের কাজ",
+      "lesson": 15,
+      "question": "গেম আপডেট দেওয়ার আগে কী করতে হয়?",
+      "phrasings": [
+        "গেম আপডেট দেওয়ার আগে কী করতে হয়?",
+        "আপডেট দেওয়ার আগে",
+        "game update dewar age",
+        "before a game update",
+        "আপডেটের আগে খেলে দেখা"
+      ],
+      "answer_bn": "গেম আপডেট দেওয়ার আগে নিজে খেলে দেখতে হয়, screenshot প্রমাণ রাখতে হয়, আর ফোনে lag হয় কিনা দেখতে হয়। নিজের চোখে না দেখে আপডেট দেওয়া ঠিক না।",
+      "answer_en": "Before a game update, play it yourself first, keep screenshot proof, and check for lag on the phone."
+    },
+    {
+      "category": "সাফায়েতের কাজ",
+      "lesson": 15,
+      "question": "কনটেন্ট ক্রিয়েটর হতে কী লাগে?",
+      "phrasings": [
+        "কনটেন্ট ক্রিয়েটর হতে কী লাগে?",
+        "ক্রিয়েটর হতে কী লাগে",
+        "content creator hote ki lage",
+        "how to become a content creator",
+        "ভালো ক্রিয়েটর হওয়া"
+      ],
+      "answer_bn": "কনটেন্ট ক্রিয়েটর হতে লাগে নিয়মিত ভালো ভিডিও, ধৈর্য, দর্শকের কথা শোনা, আর হাল না ছাড়া। একদিনে বড় হওয়া যায় না — প্রতিদিন একটু একটু করে এগোতে হয়।",
+      "answer_en": "Becoming a content creator takes regular good videos, patience, listening to viewers, and not giving up."
+    },
+    {
+      "category": "সাফায়েতের কাজ",
+      "lesson": 15,
+      "question": "Thumbnail কেন জরুরি?",
+      "phrasings": [
+        "Thumbnail কেন জরুরি?",
+        "thumbnail কেন জরুরি",
+        "থাম্বনেইল কেন জরুরি",
+        "thumbnail keno joruri",
+        "why is a thumbnail important"
+      ],
+      "answer_bn": "দর্শক প্রথমে thumbnail দেখেই click করে, তাই পরিষ্কার বড় ছবি আর কম লেখা ভালো। Thumbnail মিথ্যা হলে দর্শক রাগ করে আর বিশ্বাস হারায়।",
+      "answer_en": "Viewers click after seeing the thumbnail, so a clear big image with little text works best."
+    },
+    {
+      "category": "সাফায়েতের কাজ",
+      "lesson": 15,
+      "question": "Chandpur FF Tournament অ্যাপটা কী?",
+      "phrasings": [
+        "Chandpur FF Tournament অ্যাপটা কী?",
+        "chandpur ff tournament",
+        "চাঁদপুর টুর্নামেন্ট অ্যাপ",
+        "tournament app ta ki",
+        "what is the chandpur tournament app"
+      ],
+      "answer_bn": "Chandpur FF Tournament হলো Free Fire tournament চালানোর অ্যাপ, যেটা Safayet নিজে বানিয়েছে। Screenshot দেখে result আর payout-এর হিসাব হয়, তবে টাকার হিসাব মানুষ যাচাই করে তবেই দেওয়া হয়।",
+      "answer_en": "Chandpur FF Tournament is an app Safayet made himself for running Free Fire tournaments; results and payouts are worked out from screenshots, with a person checking before any payment."
+    },
+    {
+      "category": "সাফায়েতের কাজ",
+      "lesson": 15,
+      "question": "City Sky Land গেমটা কী?",
+      "phrasings": [
+        "City Sky Land গেমটা কী?",
+        "city sky land",
+        "সিটি স্কাই ল্যান্ড",
+        "city builder game ta ki",
+        "what is city sky land"
+      ],
+      "answer_bn": "City Sky Land নিজের শহর বানানোর city-builder গেম — রাস্তা, বাড়ি আর পাইপ বসিয়ে নিজের মতো শহর সাজানো যায়।",
+      "answer_en": "City Sky Land is a city-builder game where you place roads, houses and pipes to build your own city."
+    },
+    {
+      "category": "সাফায়েতের কাজ",
+      "lesson": 15,
+      "question": "Shorts ভিডিও কত লম্বা ভালো?",
+      "phrasings": [
+        "Shorts ভিডিও কত লম্বা ভালো?",
+        "shorts কত লম্বা",
+        "shorts video koto lomba",
+        "how long should a short be",
+        "shorts-এর দৈর্ঘ্য"
+      ],
+      "answer_bn": "Shorts ভিডিও ছোট আর টানটান হলেই ভালো, আর প্রথম ২ সেকেন্ডেই hook থাকতে হয় যাতে দর্শক থামে। একটা Shorts-এ একটাই কথা বলা ভালো।",
+      "answer_en": "A Short should be short and tight, with a hook in the first 2 seconds so viewers stop and watch."
+    },
+    {
+      "category": "সাফায়েতের কাজ",
+      "lesson": 15,
+      "question": "গেমে lag কমাতে কী করতে হয়?",
+      "phrasings": [
+        "গেমে lag কমাতে কী করতে হয়?",
+        "lag কমাতে কী",
+        "game e lag komate",
+        "how to reduce lag in a game",
+        "গেম ধীর হলে"
+      ],
+      "answer_bn": "গেমে lag কমাতে শুধু চোখে দেখা জিনিস আঁকতে হয়, graphics manual রাখতে হয় যাতে ফোন অনুযায়ী বেছে নেওয়া যায়, আর ভারী জিনিস কম ব্যবহার করতে হয়।",
+      "answer_en": "To reduce lag, draw only what the camera can see, keep graphics settings manual so the phone can choose, and use fewer heavy objects."
+    },
+    {
+      "category": "সাফায়েতের কাজ",
+      "lesson": 15,
+      "question": "গহীন জঙ্গল গেমটা কী?",
+      "phrasings": [
+        "গহীন জঙ্গল গেমটা কী?",
+        "গহীন জঙ্গল",
+        "gohin jongol",
+        "what is gohin jongol",
+        "জঙ্গলের গেমটা"
+      ],
+      "answer_bn": "গহীন জঙ্গল Safayet-এর নিজের বানানো জঙ্গলের গেম। পরে সেটা গ্রামের জীবন গেমের সাথে মেশানো হয়েছে — জঙ্গল পেরিয়ে পাহাড়ি পথ, তার ওপারে গ্রাম।",
+      "answer_en": "Gohin Jongol is Safayet's own jungle game. It was later merged into the Village Life game: jungle, a mountain pass, then the village beyond."
+    },
+    {
+      "category": "সাফায়েতের কাজ",
+      "lesson": 15,
+      "question": "সান্তার ট্রেন স্পিড গেমটা কী?",
+      "phrasings": [
+        "সান্তার ট্রেন স্পিড গেমটা কী?",
+        "সান্তার ট্রেন",
+        "santar train speed game",
+        "train speed game ta ki",
+        "what is the santa train game"
+      ],
+      "answer_bn": "সান্তার ট্রেন স্পিড গেম হলো ট্রেনের গতি নিয়ে মজার ছোট গেম — ট্রেন যত দ্রুত যাবে, খেলাটা তত জমবে।",
+      "answer_en": "Santa's Train Speed Game is a small fun game about a train's speed: the faster the train goes, the more exciting it gets."
+    },
+    {
+      "category": "সাফায়েতের কাজ",
+      "lesson": 15,
+      "question": "OTA update মানে কী?",
+      "phrasings": [
+        "OTA update মানে কী?",
+        "ota update মানে",
+        "ota update ki",
+        "what is an ota update",
+        "apk ছাড়া আপডেট"
+      ],
+      "answer_bn": "OTA update মানে নতুন APK না বসিয়েই অ্যাপের ভেতর দিয়ে আপডেট পৌঁছে যাওয়া। Safayet-এর গেম আর Veyra-তে এভাবেই আপডেট আসে, যাতে বারবার নতুন ফাইল বসাতে না হয় আর সেভ করা জিনিসও থেকে যায়।",
+      "answer_en": "An OTA update arrives inside the app itself, without installing a new APK. Safayet's games and Veyra update this way, so saved things stay safe."
+    },
+    {
+      "category": "টুলস ও কোড",
+      "lesson": 16,
+      "question": "Git-এ branch কী?",
+      "phrasings": [
+        "Git-এ branch কী?",
+        "ব্রাঞ্চ কী",
+        "branch ki",
+        "what is a branch in git",
+        "git branch মানে"
+      ],
+      "answer_bn": "Branch হলো মূল কোড না ছুঁয়ে আলাদা লাইনে কাজ করার ব্যবস্থা — যেন খাতার আলাদা পৃষ্ঠায় নতুন কিছু চেষ্টা করা। কাজটা ঠিক হলে branch-টা মূল কোডের সাথে মেশানো (merge) যায়, ভুল হলে মূল কোডের কোনো ক্ষতি হয় না।",
+      "answer_en": "A branch lets you work on a separate line without touching the main code, like trying something on a spare page. If it works, you merge it into the main code; if it fails, the main code is unharmed."
+    },
+    {
+      "category": "টুলস ও কোড",
+      "lesson": 16,
+      "question": "APK কী?",
+      "phrasings": [
+        "APK কী?",
+        "apk কী",
+        "apk ki",
+        "what is an apk",
+        "apk ফাইল কী"
+      ],
+      "answer_bn": "APK হলো অ্যান্ড্রয়েড অ্যাপ ইনস্টল করার ফাইল — অ্যাপের সব কোড আর ছবি এক ফাইলে গোছানো থাকে। APK-তে চাপ দিলে ফোন সেই অ্যাপটা বসিয়ে দেয়। অচেনা জায়গার APK বসানো ঝুঁকির, কারণ ভেতরে খারাপ জিনিস থাকতে পারে।",
+      "answer_en": "An APK is the file used to install an Android app: all its code and images packed into one file. Tapping it makes the phone install the app. APKs from unknown places are risky, because bad things can hide inside."
+    },
+    {
+      "category": "টুলস ও কোড",
+      "lesson": 16,
+      "question": "Cache কী?",
+      "phrasings": [
+        "Cache কী?",
+        "cache কী",
+        "cache ki",
+        "what is cache",
+        "ক্যাশ মানে কী"
+      ],
+      "answer_bn": "Cache হলো বারবার লাগা তথ্য কাছে রেখে দেওয়া, যাতে পরের বার দ্রুত দেখানো যায় — যেন প্রতিদিনের বই টেবিলেই রাখা। তবে পুরনো cache মাঝে মাঝে পুরনো জিনিসই দেখিয়ে দেয়; তখন cache মুছে দিলে নতুনটা আসে।",
+      "answer_en": "A cache keeps often-needed information close by so it can be shown quickly next time, like keeping your everyday book on the desk. But an old cache can show old things; clearing it brings the new version."
+    },
+    {
+      "category": "টুলস ও কোড",
+      "lesson": 16,
+      "question": "Version number যেমন 1.0.16 মানে কী?",
+      "phrasings": [
+        "Version number যেমন 1.0.16 মানে কী?",
+        "version number মানে",
+        "version number ki",
+        "what does 1.0.16 mean",
+        "1.0.16 মানে কী"
+      ],
+      "answer_bn": "Version number-এর তিনটা সংখ্যা বড়, মাঝারি আর ছোট পরিবর্তন বোঝায়। যেমন 1.0.16-তে শেষের 16 বাড়া মানে ছোট ঠিকঠাক বা ছোট পাঠ যোগ হয়েছে; মাঝেরটা বাড়লে মাঝারি নতুন জিনিস, আর প্রথমটা বাড়লে অনেক বড় বদল। সংখ্যা যত বড়, সংস্করণ তত নতুন।",
+      "answer_en": "The three numbers in a version show big, medium and small changes. In 1.0.16, the last number growing means a small fix or small lesson; the middle growing means a medium new thing, and the first growing means a very big change. A bigger number means a newer version."
+    },
+    {
+      "category": "টুলস ও কোড",
+      "lesson": 16,
+      "question": "Hash বা sha256 কী?",
+      "phrasings": [
+        "Hash বা sha256 কী?",
+        "sha256 কী",
+        "hash ki",
+        "what is a hash",
+        "ফাইলের আঙুলের ছাপ"
+      ],
+      "answer_bn": "Hash হলো ফাইলের আঙুলের ছাপের মতো একটা লম্বা চিহ্ন, sha256 তার একটা ধরন। ফাইল একটু বদলালেই ছাপ পুরো বদলে যায়, তাই ছাপ মিলিয়ে যাচাই করা যায় ফাইলটা ঠিকঠাক এসেছে কিনা, মাঝপথে নষ্ট হয়নি তো। Veyra-র OTA update-এ এভাবেই যাচাই হয়।",
+      "answer_en": "A hash is like a fingerprint for a file, and sha256 is one kind. If the file changes even a little, the fingerprint changes completely, so matching it proves the file arrived correctly and was not damaged on the way. Veyra's OTA updates are checked this way."
+    },
+    {
+      "category": "টুলস ও কোড",
+      "lesson": 16,
+      "question": "RAM আর storage-এর পার্থক্য কী?",
+      "phrasings": [
+        "RAM আর storage-এর পার্থক্য কী?",
+        "ram আর storage পার্থক্য",
+        "ram ar storage parthokko",
+        "difference between ram and storage",
+        "র‍্যাম আর স্টোরেজ"
+      ],
+      "answer_bn": "RAM হলো চলতি কাজের জায়গা — অ্যাপ চালু থাকলে তার জিনিস RAM-এ থাকে, অ্যাপ বন্ধ হলেই মুছে যায়। Storage হলো স্থায়ী রাখার জায়গা — ছবি, ভিডিও আর অ্যাপ সেখানে থাকে, ফোন বন্ধ করলেও থেকে যায়। RAM বেশি হলে একসাথে অনেক অ্যাপ মসৃণ চলে; storage বেশি হলে অনেক ফাইল রাখা যায়।",
+      "answer_en": "RAM is the workspace for running things: while an app runs its things sit in RAM, and they vanish when it closes. Storage is the permanent place where photos, videos and apps stay even when the phone is off. More RAM runs many apps smoothly; more storage holds more files."
+    },
+    {
+      "category": "টুলস ও কোড",
+      "lesson": 16,
+      "question": "বাগ বোঝাতে screenshot কেন কাজে লাগে?",
+      "phrasings": [
+        "বাগ বোঝাতে screenshot কেন কাজে লাগে?",
+        "বাগ বোঝাতে screenshot",
+        "bug bojhate screenshot",
+        "why send a screenshot of a bug",
+        "স্ক্রিনশট দিলে বাগ বোঝা"
+      ],
+      "answer_bn": "কথায় বললে বাগটা ঠিক কোথায়, কেমন দেখাচ্ছে বোঝা কঠিন; screenshot দিলে চোখে দেখা যায় কোন পর্দায়, কোন বাটনে, কী ভুল হচ্ছে। তাই বাগ জানাতে screenshot দিলে ঠিক করা অনেক সহজ আর দ্রুত হয়।",
+      "answer_en": "Words alone make a bug hard to picture; a screenshot shows exactly which screen, which button and what went wrong. That makes the bug much easier and faster to fix."
+    },
+    {
+      "category": "টুলস ও কোড",
+      "lesson": 16,
+      "question": "2FA কী?",
+      "phrasings": [
+        "2FA কী?",
+        "2fa কী",
+        "2fa ki",
+        "what is 2fa",
+        "টু ফ্যাক্টর মানে"
+      ],
+      "answer_bn": "2FA মানে two-factor authentication — পাসওয়ার্ডের পর আরেকটা যাচাই, যেমন ফোনে আসা কোড। পাসওয়ার্ড কেউ জেনে গেলেও দ্বিতীয় যাচাই ছাড়া অ্যাকাউন্টে ঢুকতে পারে না, তাই অ্যাকাউন্ট অনেক নিরাপদ থাকে।",
+      "answer_en": "2FA means two-factor authentication: a second check after the password, such as a code sent to your phone. Even if someone learns your password, they cannot enter the account without the second check, so the account stays much safer."
+    },
+    {
+      "category": "টুলস ও কোড",
+      "lesson": 16,
+      "question": "Repo কী?",
+      "phrasings": [
+        "Repo কী?",
+        "repo কী",
+        "repo ki",
+        "what is a repo",
+        "রিপো মানে কী"
+      ],
+      "answer_bn": "Repo (repository) মানে একটা প্রকল্পের ফোল্ডার, যেখানে কোড আর তার সব পুরনো সংস্করণের ইতিহাস একসাথে থাকে। GitHub-এ প্রতিটা গেম বা অ্যাপের জন্য আলাদা repo থাকে — যেমন Veyra-র update পাঠানোর repo আলাদা।",
+      "answer_en": "A repo, short for repository, is one project's folder holding its code together with the history of all its old versions. On GitHub each game or app has its own repo; Veyra's updates, for example, live in their own repo."
+    },
+    {
+      "category": "টুলস ও কোড",
+      "lesson": 16,
+      "question": "Manifest ফাইল কী?",
+      "phrasings": [
+        "Manifest ফাইল কী?",
+        "manifest কী",
+        "manifest ki",
+        "what is a manifest file",
+        "ম্যানিফেস্ট ফাইল"
+      ],
+      "answer_bn": "Manifest হলো ছোট একটা তালিকা-ফাইল, যেখানে লেখা থাকে নতুন সংস্করণের নম্বর, কোন ফাইলটা নামাতে হবে, তার আকার আর hash ছাপ। অ্যাপ আগে manifest পড়ে বোঝে নতুন update আছে কিনা, তারপর ফাইল নামিয়ে ছাপ মিলিয়ে যাচাই করে।",
+      "answer_en": "A manifest is a small list file saying the new version number, which file to download, its size and its hash fingerprint. The app reads the manifest first to see if an update exists, then downloads the file and checks the fingerprint."
+    },
+    {
+      "category": "টুলস ও কোড",
+      "lesson": 16,
+      "question": "Install-over কী?",
+      "phrasings": [
+        "Install-over কী?",
+        "install over কী",
+        "install over ki",
+        "what is install over",
+        "আগের অ্যাপের উপর বসানো"
+      ],
+      "answer_bn": "Install-over মানে আগের অ্যাপটা না মুছে তার উপরেই নতুন সংস্করণ বসানো — তাতে সেভ করা জিনিস, সেটিংস আর হিসাব থেকে যায়। উল্টোটা, uninstall করে আবার বসালে, সেভ করা জিনিস মুছে যেতে পারে। তাই update-এর সময় install-over-ই নিরাপদ।",
+      "answer_en": "Install-over means putting the new version on top of the old app without deleting it, so saved things, settings and progress stay. Uninstalling first and then installing can erase saved things, so install-over is the safe way to update."
+    },
+    {
+      "category": "টুলস ও কোড",
+      "lesson": 16,
+      "question": "KB, MB, GB মানে কী?",
+      "phrasings": [
+        "KB, MB, GB মানে কী?",
+        "kb mb gb মানে",
+        "kb mb gb ki",
+        "what are kb mb gb",
+        "ফাইলের আকার মাপা"
+      ],
+      "answer_bn": "KB, MB, GB হলো ফাইলের আকার মাপার একক: প্রায় ১০০০ KB-তে ১ MB, আর প্রায় ১০০০ MB-তে ১ GB। ছোট লেখার ফাইল কয়েক KB, ছবি কয়েক MB, আর লম্বা ভিডিও GB পর্যন্ত হতে পারে। ইন্টারনেট ধীর হলে ছোট ফাইলই তাড়াতাড়ি নামে।",
+      "answer_en": "KB, MB and GB measure file size: about 1000 KB make 1 MB, and about 1000 MB make 1 GB. A small text file is a few KB, a photo a few MB, and a long video can reach GB. On slow internet, small files download faster."
+    },
+    {
+      "category": "টাকা ও হিসাব",
+      "lesson": 17,
+      "question": "ছাড় (discount) কীভাবে হিসাব করে?",
+      "phrasings": [
+        "ছাড় (discount) কীভাবে হিসাব করে?",
+        "ছাড়ের হিসাব",
+        "chhar kivabe hisab kore",
+        "how to calculate discount",
+        "ছাড় কীভাবে"
+      ],
+      "answer_bn": "ছাড় মানে দাম থেকে কমানো অংশ। ২০০ টাকার জিনিসে ১০% ছাড় মানে ২০০-এর ১০% = ২০ টাকা কম, তাই দিতে হবে ২০০ − ২০ = ১৮০ টাকা। হিসাবটা হলো: আসল দাম × ছাড়ের শতকরা ÷ ১০০।",
+      "answer_en": "A discount is the part taken off the price. 10% off a 200-taka item is 20 taka less, so you pay 200 − 20 = 180 taka. The calculation is: original price × discount percent ÷ 100."
+    },
+    {
+      "category": "টাকা ও হিসাব",
+      "lesson": 17,
+      "question": "একক দাম (unit price) কী?",
+      "phrasings": [
+        "একক দাম (unit price) কী?",
+        "একক দাম কী",
+        "ekok dam ki",
+        "what is unit price",
+        "প্রতি কেজির দাম তুলনা"
+      ],
+      "answer_bn": "একক দাম হলো একটা জিনিসের বা এক কেজির দাম। বড় প্যাকেট সত্যিই সস্তা কিনা বুঝতে একক দাম তুলনা করতে হয় — যেমন ৫০০ গ্রাম ৬০ টাকা হলে কেজি ১২০ টাকা, আর ১ কেজির প্যাকেট ১১০ টাকা হলে বড়টাই সস্তা।",
+      "answer_en": "Unit price is the price per one item or per kilogram. To check whether a big pack is really cheaper, compare unit prices: if 500 grams cost 60 taka, that is 120 taka per kg, so a 1 kg pack at 110 taka is cheaper."
+    },
+    {
+      "category": "টাকা ও হিসাব",
+      "lesson": 17,
+      "question": "বাজেট কী?",
+      "phrasings": [
+        "বাজেট কী?",
+        "বাজেট কী",
+        "budget ki",
+        "what is a budget",
+        "বাজেট মানে কী"
+      ],
+      "answer_bn": "বাজেট হলো আয় অনুযায়ী আগে থেকে ঠিক করা খরচের পরিকল্পনা — কোন খাতে কত খরচ হবে তা আগে ভাগ করে রাখা, যাতে মাসের মাঝখানে টাকা শেষ হয়ে না যায়। আয়ের চেয়ে খরচ কম রাখাই বাজেটের মূল কথা।",
+      "answer_en": "A budget is a spending plan made in advance based on income: deciding beforehand how much goes to each need, so money does not run out mid-month. The main idea is keeping spending below income."
+    },
+    {
+      "category": "টাকা ও হিসাব",
+      "lesson": 17,
+      "question": "আয়-ব্যয়ের খাতা কেন রাখে?",
+      "phrasings": [
+        "আয়-ব্যয়ের খাতা কেন রাখে?",
+        "আয় ব্যয়ের খাতা",
+        "ay byayer khata keno rakhe",
+        "why keep income expense records",
+        "হিসাবের খাতা কেন"
+      ],
+      "answer_bn": "আয়-ব্যয়ের খাতা রাখলে বোঝা যায় টাকা কোথায় গেল, আর অপ্রয়োজনীয় খরচগুলো ধরা পড়ে। মাস শেষে খাতা দেখলেই বোঝা যায় কোন খরচটা কমানো যায়।",
+      "answer_en": "Keeping income and expense records shows where the money went and reveals wasteful spending. At the end of the month, the record shows which spending can be cut."
+    },
+    {
+      "category": "টাকা ও হিসাব",
+      "lesson": 17,
+      "question": "ধার নেওয়ার আগে কী ভাববে?",
+      "phrasings": [
+        "ধার নেওয়ার আগে কী ভাববে?",
+        "ধার নেওয়ার আগে",
+        "dhar neoar age ki bhabbe",
+        "what to think before borrowing",
+        "ধার নেওয়া ঝুঁকি"
+      ],
+      "answer_bn": "ধার নেওয়ার আগে ভাবতে হবে: ফেরত দেওয়ার উপায় আর সময় নিশ্চিত কিনা। নিশ্চিত না হলে ধার নেওয়া ঝুঁকি, কারণ সময়মতো ফেরত না দিলে বিশ্বাস নষ্ট হয়। সুদ থাকলে মোট ফেরতের টাকাও আরও বেড়ে যায়।",
+      "answer_en": "Before borrowing, think whether repayment is certain and when. If it is not certain, borrowing is risky, because failing to repay on time breaks trust. If there is interest, the total to repay grows even more."
+    },
+    {
+      "category": "টাকা ও হিসাব",
+      "lesson": 17,
+      "question": "সুদ কী?",
+      "phrasings": [
+        "সুদ কী?",
+        "সুদ কী",
+        "sud ki",
+        "what is interest",
+        "সুদ মানে কী"
+      ],
+      "answer_bn": "সুদ হলো ধার নেওয়া টাকার ওপর বাড়তি টাকা। ব্যাংকে টাকা জমা রাখলে সুদ পাওয়া যায়, আর ধার নিলে সুদ দিতে হয়। যেমন ১০০০ টাকা ধার নিয়ে ১১০০ টাকা ফেরত দিলে বাড়তি ১০০ টাকাই সুদ।",
+      "answer_en": "Interest is extra money on borrowed money. Money saved in a bank earns interest, while a loan charges interest. For example, borrowing 1000 taka and repaying 1100 means the extra 100 taka is interest."
+    },
+    {
+      "category": "টাকা ও হিসাব",
+      "lesson": 17,
+      "question": "দাম তুলনা করে কেনা কেন ভালো?",
+      "phrasings": [
+        "দাম তুলনা করে কেনা কেন ভালো?",
+        "দাম তুলনা করে কেনা",
+        "dam tulona kore kena keno bhalo",
+        "why compare prices before buying",
+        "দোকানে দাম যাচাই"
+      ],
+      "answer_bn": "একই জিনিসের দাম দোকানভেদে আলাদা হতে পারে, তাই তুলনা করলে একই টাকায় বেশি পাওয়া যায়। তবে শুধু সস্তা দেখলেই হবে না — জিনিসের মানও দেখতে হয়, নষ্ট জিনিস সস্তায় কিনলে শেষে ক্ষতি হয়।",
+      "answer_en": "The same item can cost different amounts in different shops, so comparing prices gets more for the same money. But cheapest is not always best: quality matters too, because a spoiled item bought cheaply ends in loss."
+    },
+    {
+      "category": "টাকা ও হিসাব",
+      "lesson": 17,
+      "question": "\"ফ্রি\" অফারে কী সাবধানতা?",
+      "phrasings": [
+        "\"ফ্রি\" অফারে কী সাবধানতা?",
+        "ফ্রি অফারে সাবধানতা",
+        "free offer e ki sabdhanota",
+        "caution with free offers",
+        "ফ্রি অফার ফাঁদ"
+      ],
+      "answer_bn": "\"ফ্রি\" অফার দেখলে আগে শর্ত পড়ে নিতে হয়: আসলেই ফ্রি, নাকি পরে টাকা কাটবে? কার্ডের নম্বর বা কোড চাইলে কখনো দেবে না। সন্দেহ হলে অফারটা না নেওয়াই নিরাপদ।",
+      "answer_en": "With a \"free\" offer, read the conditions first: is it really free, or will money be charged later? Never give a card number or code. If in doubt, not taking the offer is the safe choice."
+    },
+    {
+      "category": "টাকা ও হিসাব",
+      "lesson": 17,
+      "question": "আয় আর ব্যয় মানে কী?",
+      "phrasings": [
+        "আয় আর ব্যয় মানে কী?",
+        "আয় আর ব্যয় মানে",
+        "ay ar byay mane ki",
+        "what is income and expense",
+        "আয় ব্যয় পার্থক্য"
+      ],
+      "answer_bn": "আয় হলো যে টাকা আসে — বেতন, বিক্রি বা কাজের মজুরি। ব্যয় হলো যে টাকা খরচ হয় — খাবার, ভাড়া, যাতায়াত। আয়ের চেয়ে ব্যয় বেশি হলে ধার করতে হয়, আর ব্যয় কম হলে টাকা জমে।",
+      "answer_en": "Income is money that comes in, such as salary, sales or wages. Expense is money that goes out, such as food, rent and transport. If expenses exceed income, borrowing follows; if expenses are less, money is saved."
+    },
+    {
+      "category": "টাকা ও হিসাব",
+      "lesson": 17,
+      "question": "ফেরত টাকা (ভাংতি) হিসাব কীভাবে করে?",
+      "phrasings": [
+        "ফেরত টাকা (ভাংতি) হিসাব কীভাবে করে?",
+        "ভাংতি হিসাব",
+        "bhangti hisab kivabe kore",
+        "how to calculate change money",
+        "ফেরত টাকা হিসাব"
+      ],
+      "answer_bn": "ফেরত টাকা = দেওয়া টাকা − জিনিসের দাম। যেমন ৫০০ টাকার নোট দিয়ে ৩৭০ টাকার জিনিস কিনলে ফেরত পাবে ৫০০ − ৩৭০ = ১৩০ টাকা। দোকান থেকে বেরোনোর আগেই ভাংতি গুনে নেওয়া ভালো অভ্যাস।",
+      "answer_en": "Change = money given minus the price. For example, paying with a 500-taka note for a 370-taka item gives 500 − 370 = 130 taka back. Counting your change before leaving the shop is a good habit."
+    },
+    {
+      "category": "টাকা ও হিসাব",
+      "lesson": 17,
+      "question": "রসিদ কেন রাখতে হয়?",
+      "phrasings": [
+        "রসিদ কেন রাখতে হয়?",
+        "রসিদ কেন রাখে",
+        "rosid keno rakhte hoy",
+        "why keep a receipt",
+        "রসিদ মানে কী"
+      ],
+      "answer_bn": "রসিদ হলো কেনার প্রমাণ — কবে, কোথা থেকে, কত টাকায় কিনেছ তা লেখা থাকে। জিনিস নষ্ট হলে বা বদলাতে গেলে রসিদ দেখালে দোকান সহজে মেনে নেয়। তাই বড় কেনাকাটার রসিদ যত্নে রাখতে হয়।",
+      "answer_en": "A receipt is proof of purchase: when, where and for how much you bought something. If the item is faulty or needs exchanging, showing the receipt makes the shop accept it easily. Keep receipts for big purchases carefully."
+    },
+    {
+      "category": "টাকা ও হিসাব",
+      "lesson": 17,
+      "question": "কিস্তি কী?",
+      "phrasings": [
+        "কিস্তি কী?",
+        "কিস্তি কী",
+        "kisti ki",
+        "what is an installment",
+        "কিস্তিতে কেনা"
+      ],
+      "answer_bn": "কিস্তি মানে পুরো দাম একবারে না দিয়ে ভাগে ভাগে, যেমন প্রতি মাসে কিছু করে, দেওয়া। তবে কিস্তিতে কিনলে অনেক সময় মোট দাম নগদ দামের চেয়ে বেশি পড়ে, তাই কেনার আগে মোট কত দিতে হবে তা হিসাব করে নিতে হয়।",
+      "answer_en": "An installment means paying the full price in parts, such as a fixed amount every month, instead of all at once. But buying in installments often costs more in total than paying cash, so calculate the total before buying."
+    },
+    {
+      "category": "স্বাস্থ্য ও শরীর",
+      "lesson": 18,
+      "question": "দাঁত দিনে দুবার ব্রাশ কেন করতে হয়?",
+      "phrasings": [
+        "দাঁত দিনে দুবার ব্রাশ কেন করতে হয়?",
+        "দাঁত ব্রাশ দিনে দুবার",
+        "dat brush keno korte hoy",
+        "why brush teeth twice a day",
+        "ফ্লোরাইড টুথপেস্ট"
+      ],
+      "answer_bn": "খাবারের পর দাঁতে জীবাণু আর ময়লা জমে, যা দাঁত ক্ষয় করে আর মাড়ি ফোলায়। সকালে আর রাতে ঘুমানোর আগে ফ্লোরাইড টুথপেস্ট দিয়ে ব্রাশ করলে দাঁত শক্ত থাকে আর ক্ষয় কম হয়।",
+      "answer_en": "After eating, germs and plaque build up on teeth, causing decay and sore gums. Brushing with fluoride toothpaste in the morning and before sleep keeps teeth strong and reduces decay."
+    },
+    {
+      "category": "স্বাস্থ্য ও শরীর",
+      "lesson": 18,
+      "question": "জ্বর হলে কী করতে হয়?",
+      "phrasings": [
+        "জ্বর হলে কী করতে হয়?",
+        "জ্বর হলে কী করবো",
+        "jor hole ki korte hoy",
+        "what to do when fever",
+        "জ্বর হলে করণীয়"
+      ],
+      "answer_bn": "জ্বর হলে বিশ্রাম নাও, বারবার পানি খাও, হালকা পোশাক পরো আর বড়দের জানাও। নিজে থেকে ওষুধের ডোজ ঠিক করবে না। শ্বাসকষ্ট, খিঁচুনি বা অতিরিক্ত দুর্বলতা হলে দ্রুত ডাক্তার বা হাসপাতালে যেতে হবে।",
+      "answer_en": "With a fever, rest, drink water often, wear light clothes and tell an elder. Do not decide a medicine dose by yourself. If there is trouble breathing, a seizure, or extreme weakness, go to a doctor or hospital quickly."
+    },
+    {
+      "category": "স্বাস্থ্য ও শরীর",
+      "lesson": 18,
+      "question": "ডায়রিয়া হলে ওরস্যালাইন কেন খেতে হয়?",
+      "phrasings": [
+        "ডায়রিয়া হলে ওরস্যালাইন কেন খেতে হয়?",
+        "ডায়রিয়া হলে ওরস্যালাইন",
+        "diarrhea hole orsaline keno",
+        "why ors for diarrhea",
+        "ওরস্যালাইন কেন খায়"
+      ],
+      "answer_bn": "ডায়রিয়ায় শরীর থেকে পানি আর লবণ বেরিয়ে যায়; ওরস্যালাইন (ORS) সেই ঘাটতি পূরণ করে পানিশূন্যতা ঠেকায়। প্রস্রাব কমে গেলে, খুব দুর্বল লাগলে বা পায়খানায় রক্ত এলে দ্রুত হাসপাতালে যেতে হবে।",
+      "answer_en": "Diarrhea drains water and salts from the body; oral rehydration solution (ORS) replaces them and prevents dehydration. If urine becomes very little, weakness is severe, or there is blood in the stool, go to hospital quickly."
+    },
+    {
+      "category": "স্বাস্থ্য ও শরীর",
+      "lesson": 18,
+      "question": "চোখের যত্নে 20-20-20 নিয়ম কী?",
+      "phrasings": [
+        "চোখের যত্নে 20-20-20 নিয়ম কী?",
+        "চোখের যত্ন 20-20-20",
+        "chokher jotno screen",
+        "20-20-20 rule for eyes",
+        "স্ক্রিন থেকে চোখের বিরতি"
+      ],
+      "answer_bn": "অনেকক্ষণ স্ক্রিনের দিকে তাকিয়ে থাকলে চোখ শুকিয়ে ব্যথা করে। 20-20-20 নিয়ম হলো: প্রতি ২০ মিনিট পর, ২০ সেকেন্ড ধরে, প্রায় ২০ ফুট দূরের কিছু দেখা। এতে চোখ বিশ্রাম পায়।",
+      "answer_en": "Staring at a screen for long makes eyes dry and sore. The 20-20-20 rule is: every 20 minutes, look at something about 20 feet away for 20 seconds. This rests the eyes."
+    },
+    {
+      "category": "স্বাস্থ্য ও শরীর",
+      "lesson": 18,
+      "question": "নিয়মিত ব্যায়াম বা খেলাধুলার উপকার কী?",
+      "phrasings": [
+        "নিয়মিত ব্যায়াম বা খেলাধুলার উপকার কী?",
+        "ব্যায়ামের উপকার",
+        "beyam khelle upokar ki",
+        "benefits of regular exercise",
+        "খেলাধুলা কেন ভালো শরীরের জন্য"
+      ],
+      "answer_bn": "নিয়মিত ব্যায়াম আর খেলাধুলায় শরীর শক্ত হয়, হাড়-পেশি বাড়ে, ঘুম ভালো হয় আর মনও ফুরফুরে থাকে। প্রতিদিন কিছুক্ষণ দৌড়ানো, হাঁটা বা খেলা শরীরকে অসুখ থেকে বাঁচাতে সাহায্য করে।",
+      "answer_en": "Regular exercise and play make the body stronger, grow bones and muscles, improve sleep and lift the mood. Running, walking or playing a little every day helps protect the body from illness."
+    },
+    {
+      "category": "স্বাস্থ্য ও শরীর",
+      "lesson": 18,
+      "question": "সুষম খাবার কী?",
+      "phrasings": [
+        "সুষম খাবার কী?",
+        "সুষম খাবার কী",
+        "sushomo khabar ki",
+        "what is a balanced diet",
+        "সুষম খাদ্য মানে কী"
+      ],
+      "answer_bn": "সুষম খাবার মানে শরীরের সব দরকার একসাথে পাওয়া: ভাত বা রুটি শক্তি দেয়, ডাল-মাছ-ডিম শরীর গড়ে, আর শাকসবজি ও ফল রোগ ঠেকায়। প্রতিদিন এই ধরনগুলো মিলিয়ে খেলেই খাবার সুষম হয়।",
+      "answer_en": "A balanced diet gives the body everything it needs together: rice or bread for energy, lentils, fish or eggs to build the body, and vegetables and fruit to fight illness. Eating a mix of these every day makes meals balanced."
+    },
+    {
+      "category": "স্বাস্থ্য ও শরীর",
+      "lesson": 18,
+      "question": "কেটে রক্ত পড়লে কী করতে হয়?",
+      "phrasings": [
+        "কেটে রক্ত পড়লে কী করতে হয়?",
+        "কেটে রক্ত পড়লে",
+        "kete rokto porle ki korte hoy",
+        "first aid for a cut bleeding",
+        "ক্ষত থেকে রক্ত বন্ধ করা"
+      ],
+      "answer_bn": "কেটে রক্ত পড়লে পরিষ্কার কাপড় বা গজ দিয়ে ক্ষতের ওপর চাপ দিয়ে ধরে রাখো, রক্ত বন্ধ হলে পরিষ্কার পানিতে ক্ষত ধুয়ে ব্যান্ডেজ করো। কাটা গভীর হলে বা রক্ত না থামলে দ্রুত হাসপাতালে যেতে হবে।",
+      "answer_en": "If a cut bleeds, press on it with a clean cloth or gauze and hold the pressure. Once bleeding stops, wash the wound with clean water and bandage it. If the cut is deep or bleeding does not stop, go to hospital quickly."
+    },
+    {
+      "category": "স্বাস্থ্য ও শরীর",
+      "lesson": 18,
+      "question": "পুড়ে গেলে কী করতে হয়?",
+      "phrasings": [
+        "পুড়ে গেলে কী করতে হয়?",
+        "পুড়ে গেলে কী করবো",
+        "pure gele ki korte hoy",
+        "what to do for a burn",
+        "পোড়া জায়গায় ফোস্কা"
+      ],
+      "answer_bn": "পুড়ে গেলে জায়গাটা ঠান্ডা (বরফ নয়) পানির নিচে কিছুক্ষণ ধরে রাখো; এতে জ্বালা কমে। ফোস্কা ফাটাবে না, আর পোড়া বড় হলে বা মুখ-হাতে হলে দ্রুত হাসপাতালে যেতে হবে।",
+      "answer_en": "For a burn, hold the spot under cool (not ice) running water for a while; this eases the burning. Do not pop blisters, and if the burn is large or on the face or hands, go to hospital quickly."
+    },
+    {
+      "category": "স্বাস্থ্য ও শরীর",
+      "lesson": 18,
+      "question": "নাক দিয়ে রক্ত পড়লে কী করতে হয়?",
+      "phrasings": [
+        "নাক দিয়ে রক্ত পড়লে কী করতে হয়?",
+        "নাক দিয়ে রক্ত পড়লে",
+        "nak diye rokto porle ki korte hoy",
+        "what to do for a nosebleed",
+        "নাকের রক্ত বন্ধ করা"
+      ],
+      "answer_bn": "নাক দিয়ে রক্ত পড়লে বসে সামনের দিকে একটু ঝুঁকে নাকের নরম অংশ চেপে ধরে রাখো প্রায় ১০ মিনিট; পেছনে হেলান দেবে না। রক্ত না থামলে বা বারবার হলে ডাক্তার দেখাতে হবে।",
+      "answer_en": "For a nosebleed, sit down, lean slightly forward, and pinch the soft part of the nose for about 10 minutes; do not lean back. If bleeding does not stop or happens often, see a doctor."
+    },
+    {
+      "category": "স্বাস্থ্য ও শরীর",
+      "lesson": 18,
+      "question": "ডেঙ্গু থেকে বাঁচতে মশা কীভাবে ঠেকাবে?",
+      "phrasings": [
+        "ডেঙ্গু থেকে বাঁচতে মশা কীভাবে ঠেকাবে?",
+        "ডেঙ্গু থেকে বাঁচা",
+        "dengue theke bacha upay",
+        "how to prevent dengue mosquitoes",
+        "মশারি কেন ব্যবহার করে"
+      ],
+      "answer_bn": "ডেঙ্গু ছড়ায় মশার কামড়ে, আর মশা জন্মায় জমে থাকা পরিষ্কার পানিতে। তাই টব, বালতি বা ছাদের জমা পানি ফেলে দাও, আর ঘুমানোর সময় মশারি ব্যবহার করো। জ্বর বেশি হলে ডাক্তার দেখাতে হবে।",
+      "answer_en": "Dengue spreads through mosquito bites, and mosquitoes breed in standing clean water. So empty standing water from pots, buckets and roofs, and sleep under a mosquito net. With a high fever, see a doctor."
+    },
+    {
+      "category": "স্বাস্থ্য ও শরীর",
+      "lesson": 18,
+      "question": "গরমে হিটস্ট্রোক হলে কী করতে হয়?",
+      "phrasings": [
+        "গরমে হিটস্ট্রোক হলে কী করতে হয়?",
+        "হিটস্ট্রোক হলে কী করবো",
+        "heatstroke hole ki korte hoy",
+        "what to do for heatstroke",
+        "রোদে মাথা ঘুরলে করণীয়"
+      ],
+      "answer_bn": "প্রচণ্ড গরমে শরীর অতিরিক্ত গরম হয়ে গেলে হিটস্ট্রোক হতে পারে। তখন ছায়ায় বা ঠান্ডা জায়গায় যাও, পানি খাও, ভেজা কাপড়ে শরীর মোছো। অজ্ঞান হলে, বমি হলে বা শরীর খুব গরম থাকলে দ্রুত হাসপাতালে নিতে হবে।",
+      "answer_en": "In extreme heat the body can overheat, causing heatstroke. Move to shade or a cool place, drink water, and wipe the body with a wet cloth. If the person faints, vomits, or stays very hot, take them to hospital quickly."
+    },
+    {
+      "category": "স্বাস্থ্য ও শরীর",
+      "lesson": 18,
+      "question": "খাবার ঢেকে রাখা কেন জরুরি?",
+      "phrasings": [
+        "খাবার ঢেকে রাখা কেন জরুরি?",
+        "খাবার ঢেকে রাখা কেন",
+        "khabar dheke rakha keno joruri",
+        "why cover food",
+        "বাসি খাবার খেলে কী হয়"
+      ],
+      "answer_bn": "খোলা খাবারে মাছি বসে জীবাণু ছড়ায়, আর ধুলো পড়ে। খাবার ঢেকে রাখলে তা নিরাপদ থাকে। বাসি বা পচা গন্ধের খাবার খেলে পেটের অসুখ হতে পারে, তাই সন্দেহ হলে সেই খাবার খাবে না।",
+      "answer_en": "Flies land on uncovered food and spread germs, and dust settles on it. Covering food keeps it safe. Stale or bad-smelling food can cause stomach illness, so if in doubt, do not eat it."
     }
   ],
   "conversation": {
