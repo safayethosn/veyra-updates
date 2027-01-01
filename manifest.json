@@ -1,8 +1,8 @@
 {
-  "version": "1.0.22",
-  "bundle": "bundle-1.0.22.html",
-  "sha256": "760aa6ab5a49c7145e8e43423263e6ee49d26c5ca1d71dd5e88b5040f059f16b",
-  "size": 834308,
-  "notes_en": "Lesson 21: Coding CSS part 1 (CSS with HTML, selectors, class vs id, color and background-color, font-size and text-align, margin vs padding) plus ethical hacking and safety part 2 (screen lock, official app stores, QR payment checks, recovery email/phone, privacy settings, responsible disclosure). Veyra now knows 469 things. Quiz Level 21 added.",
-  "notes_bn": "পাঠ ২১: কোডিং CSS ১ম অংশ (HTML-এর সঙ্গে CSS, selector, class বনাম id, color ও background-color, font-size ও text-align, margin বনাম padding) আর নৈতিক হ্যাকিং ও নিরাপত্তা ২য় অংশ (screen lock, অফিসিয়াল স্টোর থেকে অ্যাপ, QR পেমেন্টে যাচাই, recovery email/phone, privacy setting, দায়িত্বশীলভাবে bug জানানো)। Veyra এখন ৪৬৯টা জিনিস জানে। Quiz-এ Level 21 যোগ হয়েছে।"
+  "version": "1.0.23",
+  "bundle": "bundle-1.0.23.html",
+  "sha256": "a634ac029e29c550cfbe764dbb0e530e550bd2d947cf2add947cf86686a9cc3b",
+  "size": 853036,
+  "notes_en": "Lesson 22: Coding CSS part 2 (display block/inline/inline-block/none, width/height/max-width and px vs %, border and border-radius, Flexbox basics, position static/relative/absolute, media queries for phone screens) plus ethical hacking and safety part 3 (backups, checking app permissions in Settings, fake public Wi-Fi hotspots and auto-connect, why software updates matter, free diamond/gift traps, input validation in safe code). Veyra now knows 481 things. Quiz Level 22 added.",
+  "notes_bn": "পাঠ ২২: কোডিং CSS ২য় অংশ (display block/inline/inline-block/none, width/height/max-width ও px বনাম %, border ও border-radius, Flexbox শুরু, position static/relative/absolute, ফোনের পর্দার জন্য media query) আর নৈতিক হ্যাকিং ও নিরাপত্তা ৩য় অংশ (ব্যাকআপ, Settings থেকে অ্যাপের permission যাচাই, ভুয়া পাবলিক Wi-Fi ও auto-connect, সফটওয়্যার আপডেট কেন জরুরি, ফ্রি ডায়মন্ড/উপহারের ফাঁদ, নিরাপদ কোডে input validation)। Veyra এখন ৪৮১টা জিনিস জানে। Quiz-এ Level 22 যোগ হয়েছে।"
 }

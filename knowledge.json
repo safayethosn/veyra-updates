@@ -1,9 +1,9 @@
 {
   "name": "Veyra AI knowledge base",
   "company": "Qeyora",
-  "bundle_version": "1.0.22",
-  "total_items": 469,
-  "total_phrasings": 2073,
+  "bundle_version": "1.0.23",
+  "total_items": 481,
+  "total_phrasings": 2133,
   "lesson1_items": 121,
   "lesson2_items": 120,
   "lesson3_items": 12,
@@ -25,6 +25,7 @@
   "lesson19_items": 12,
   "lesson20_items": 12,
   "lesson21_items": 12,
+  "lesson22_items": 12,
   "categories": [
     {
       "category": "পরিচয় ও ভদ্রতা",
@@ -92,11 +93,11 @@
     },
     {
       "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
-      "count": 12
+      "count": 18
     },
     {
       "category": "কোডিং CSS",
-      "count": 6
+      "count": 12
     }
   ],
   "items": [
@@ -6393,6 +6394,174 @@
       ],
       "answer_bn": "নিজের বা অন্যের অ্যাপে bug বা দুর্বলতা চোখে পড়লে সেটা দিয়ে ঢোকার চেষ্টা না করে মালিককে জানানোই সৎ পথ — একে বলে responsible disclosure। ভদ্রভাবে লেখো: কোথায় সমস্যাটা দেখেছো, কিভাবে দেখা যায়, আর ঠিক করার সময় দাও; সবার সামনে প্রকাশ করার আগে মালিককে জানাও। অনুমতি ছাড়া অন্যের সিস্টেমে ঢোকা অপরাধ, কিন্তু জানিয়ে দিলে তুমি রক্ষাকারী হলে।",
       "answer_en": "If you spot a bug or weakness in your own or someone else's app, the honest path is to tell the owner instead of trying to break in — this is called responsible disclosure. Write politely: where you saw the problem, how it can be seen, and give them time to fix it; tell the owner before saying it publicly. Entering someone else's system without permission is a crime, but reporting it makes you a protector."
+    },
+    {
+      "category": "কোডিং CSS",
+      "lesson": 22,
+      "question": "CSS-এ display: block, inline, inline-block আর none-এর পার্থক্য কী?",
+      "phrasings": [
+        "CSS-এ display: block, inline, inline-block আর none-এর পার্থক্য কী?",
+        "display block inline পার্থক্য",
+        "display block inline inline-block none",
+        "difference between block and inline in css",
+        "display none মানে লুকানো"
+      ],
+      "answer_bn": "display বলে দেয় একটা জিনিস পেজে কিভাবে বসবে। block পুরো লাইনের জায়গা নেয়, পরের জিনিস নতুন লাইনে যায় — যেমন div আর p। inline লেখার মাঝে বসে, শুধু নিজের জায়গাটুকু নেয় — যেমন span আর a। inline-block পাশাপাশি বসে কিন্তু width/height দেওয়া যায় — বাটনের জন্য ভালো। none মানে জিনিসটা একদম লুকিয়ে ফেলা। উদাহরণ: .btn { display: inline-block; } লিখলে বাটনগুলো পাশাপাশি বসবে।",
+      "answer_en": "display says how an element sits on the page. block takes the whole line, so the next thing goes to a new line — like div and p. inline sits inside the text and takes only its own space — like span and a. inline-block sits side by side but accepts width and height — good for buttons. none hides the element completely. Example: .btn { display: inline-block; } makes buttons sit next to each other."
+    },
+    {
+      "category": "কোডিং CSS",
+      "lesson": 22,
+      "question": "CSS-এ width, height, max-width আর px বনাম % কী?",
+      "phrasings": [
+        "CSS-এ width, height, max-width আর px বনাম % কী?",
+        "width height max-width css",
+        "px ar percent parthokko css width",
+        "px vs percent width css phone",
+        "max-width দিলে ফোনে কাটে না"
+      ],
+      "answer_bn": "width মানে চওড়া, height মানে লম্বা (উচ্চতা)। px হলো নির্দিষ্ট মাপ — সব পর্দায় একই থাকে। % হলো পাশের জায়গার ভাগ — পর্দা ছোট হলে জিনিসটাও ছোট হয়। ফোনের ছোট পর্দায় বড় px দিলে জিনিস পাশে কেটে যায়, তাই ছবি বা কার্ডে max-width: 100% দিলে তা পর্দার চেয়ে বড় হবে না। উদাহরণ: img { max-width: 100%; } — ছবি কখনো পর্দা ছাড়িয়ে যাবে না।",
+      "answer_en": "width means how wide, height means how tall. px is a fixed size — the same on every screen. % is a share of the available space — when the screen is smaller, the element shrinks too. On a small phone screen, a big px width gets cut off at the side, so max-width: 100% on an image or card stops it growing wider than the screen. Example: img { max-width: 100%; } — the image never spills past the screen."
+    },
+    {
+      "category": "কোডিং CSS",
+      "lesson": 22,
+      "question": "CSS-এ border আর border-radius কী করে?",
+      "phrasings": [
+        "CSS-এ border আর border-radius কী করে?",
+        "border border-radius css",
+        "border radius gol kona card",
+        "how to make rounded corners css",
+        "গোল কোণার বাটন css"
+      ],
+      "answer_bn": "border হলো বাক্সের চারপাশের রেখা — মোটা কত, ধরন কী (solid মানে টানা রেখা), রং কী, এই তিনটা বলতে হয়। border-radius কোণাগুলো গোল করে — সংখ্যা যত বড়, কোণা তত গোল। উদাহরণ: .card { border: 2px solid green; border-radius: 16px; } — সবুজ রেখাওয়ালা গোল কোণার কার্ড হবে। বাটনে border-radius: 999px দিলে পুরোপুরি গোল ধারের বাটন হয়।",
+      "answer_en": "border is the line around a box — you say how thick, what style (solid means a plain line), and what colour. border-radius rounds the corners — a bigger number means rounder corners. Example: .card { border: 2px solid green; border-radius: 16px; } — a card with a green outline and rounded corners. On a button, border-radius: 999px makes fully round pill-shaped edges."
+    },
+    {
+      "category": "কোডিং CSS",
+      "lesson": 22,
+      "question": "Flexbox কী, display: flex দিয়ে পাশাপাশি সাজাই কিভাবে?",
+      "phrasings": [
+        "Flexbox কী, display: flex দিয়ে পাশাপাশি সাজাই কিভাবে?",
+        "flexbox কী display flex",
+        "flexbox ki gap justify-content align-items",
+        "how to use flexbox css side by side",
+        "flex দিয়ে পাশাপাশি সাজানো"
+      ],
+      "answer_bn": "Flexbox হলো জিনিস পাশাপাশি বা উপর-নিচে সুন্দর করে সাজানোর উপায়। বাবা-বাক্সে display: flex দিলে ভেতরের জিনিসগুলো পাশাপাশি বসে। gap দিয়ে মাঝের ফাঁক, justify-content দিয়ে বাম-ডান সাজানো (center মানে মাঝখানে), আর align-items দিয়ে উপর-নিচ মেলানো হয়। উদাহরণ: .row { display: flex; gap: 12px; justify-content: center; align-items: center; } — জিনিসগুলো ফাঁক রেখে মাঝখানে বসবে।",
+      "answer_en": "Flexbox is a way to arrange elements neatly side by side or top to bottom. Putting display: flex on the parent box makes the things inside sit next to each other. gap sets the space between them, justify-content arranges left-to-right (center means in the middle), and align-items lines them up top-to-bottom. Example: .row { display: flex; gap: 12px; justify-content: center; align-items: center; } — the items sit centred with gaps between them."
+    },
+    {
+      "category": "কোডিং CSS",
+      "lesson": 22,
+      "question": "CSS position: static, relative আর absolute-এর পার্থক্য কী?",
+      "phrasings": [
+        "CSS position: static, relative আর absolute-এর পার্থক্য কী?",
+        "position relative absolute পার্থক্য",
+        "css position ki relative absolute parthokko",
+        "difference between relative and absolute position css",
+        "absolute দিলে কোথায় বসে"
+      ],
+      "answer_bn": "static হলো স্বাভাবিক অবস্থা — জিনিস যেখানে থাকার কথা সেখানেই থাকে। relative দিলে জিনিসটা নিজের জায়গা থেকে একটু সরানো যায় (top, left দিয়ে), আর তার জায়গাটা খালি থাকে। absolute দিলে জিনিসটা স্বাভাবিক সারি থেকে বেরিয়ে কাছের relative বাবা-বাক্সের কোণা অনুযায়ী বসে — যেমন ছবির উপর স্কোরের ব্যাজ। সাবধান: absolute বেশি ব্যবহার করলে ছোট পর্দায় জিনিস এলোমেলো হয়ে যেতে পারে। উদাহরণ: .badge { position: absolute; top: 8px; right: 8px; }",
+      "answer_en": "static is the normal state — the element stays where it belongs. relative lets you nudge it from its own spot (with top and left), and its original space stays reserved. absolute takes it out of the normal flow and places it by the corner of the nearest relative parent — like a score badge on top of a picture. Careful: using absolute too much can make things messy on small screens. Example: .badge { position: absolute; top: 8px; right: 8px; }"
+    },
+    {
+      "category": "কোডিং CSS",
+      "lesson": 22,
+      "question": "Media query কী, ফোনের জন্য আলাদা স্টাইল কিভাবে দিই?",
+      "phrasings": [
+        "Media query কী, ফোনের জন্য আলাদা স্টাইল কিভাবে দিই?",
+        "media query কী ফোনের স্টাইল",
+        "media query ki max-width 600px",
+        "what is a media query css phone",
+        "@media ছোট পর্দার জন্য"
+      ],
+      "answer_bn": "Media query দিয়ে পর্দার আকার অনুযায়ী আলাদা স্টাইল দেওয়া যায় — বড় পর্দায় একরকম, ফোনের ছোট পর্দায় আরেকরকম। লিখতে হয় @media (max-width: 600px) { ... } — মানে পর্দা 600px বা তার চেয়ে ছোট হলে ভেতরের স্টাইল চলবে। উদাহরণ: @media (max-width: 600px) { h1 { font-size: 22px; } } — ফোনে শিরোনাম ছোট হবে, যাতে লাইন ভেঙে বিশ্রী না লাগে।",
+      "answer_en": "A media query gives different styles for different screen sizes — one look on a big screen, another on a small phone screen. You write @media (max-width: 600px) { ... } — meaning the styles inside apply when the screen is 600px or narrower. Example: @media (max-width: 600px) { h1 { font-size: 22px; } } — on a phone the heading becomes smaller so it does not break awkwardly."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 22,
+      "question": "ব্যাকআপ মানে কী, কেন রাখতে হয়?",
+      "phrasings": [
+        "ব্যাকআপ মানে কী, কেন রাখতে হয়?",
+        "ব্যাকআপ মানে কী কেন রাখতে হয়",
+        "backup mane ki file chobi copy",
+        "what is a backup why keep one",
+        "ফোন হারালে ছবি বাঁচানো backup"
+      ],
+      "answer_bn": "ব্যাকআপ মানে গুরুত্বপূর্ণ ফাইল বা ছবির আরেকটা কপি অন্য জায়গায় রাখা — যেমন মেমোরি কার্ডে, কম্পিউটারে বা অনলাইন স্টোরেজে। ফোন হারিয়ে গেলে, ভেঙে গেলে বা নষ্ট হলে আসল কপি শেষ, কিন্তু ব্যাকআপ থাকলে ছবি আর ফাইল ফেরত পাওয়া যায়। মনে রাখো: এক জায়গায় থাকা জিনিস নিরাপদ নয় — অন্তত দুই জায়গায় রাখো, আর মাঝে মাঝে নতুন ব্যাকআপ নাও।",
+      "answer_en": "A backup means keeping another copy of important files or photos somewhere else — like a memory card, a computer, or online storage. If the phone is lost, broken or damaged, the original copy is gone, but with a backup the photos and files can come back. Remember: something kept in only one place is not safe — keep it in at least two places, and take a fresh backup from time to time."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 22,
+      "question": "অ্যাপের permission Settings থেকে যাচাই ও বন্ধ করি কিভাবে?",
+      "phrasings": [
+        "অ্যাপের permission Settings থেকে যাচাই ও বন্ধ করি কিভাবে?",
+        "permission settings থেকে বন্ধ করা",
+        "app permission settings theke bondho korbo kivabe",
+        "how to turn off app permissions settings",
+        "only while using permission মানে"
+      ],
+      "answer_bn": "ফোনের Settings → Apps → অ্যাপের নাম → Permissions-এ গেলে দেখা যায় অ্যাপটা ক্যামেরা, মাইক বা লোকেশনের অনুমতি পেয়েছে কিনা, আর সেখান থেকেই বন্ধ করা যায়। টর্চ অ্যাপ যদি কন্টাক্টের অনুমতি চায়, সেটা সন্দেহজনক — কাজের জন্য দরকার নেই এমন অনুমতি বন্ধ রাখো। ক্যামেরা বা লোকেশনে 'Only while using the app' বেছে নিলে অ্যাপ বন্ধ থাকলে অনুমতি কাজ করে না — এটা বেশি নিরাপদ।",
+      "answer_en": "In the phone's Settings → Apps → the app's name → Permissions, you can see whether the app has camera, microphone or location permission, and turn it off right there. If a torch app asks for contacts permission, that is suspicious — keep permissions off when the app does not need them for its job. Choosing 'Only while using the app' for camera or location means the permission does not work while the app is closed — that is safer."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 22,
+      "question": "পাবলিক Wi-Fi-তে ভুয়া hotspot আর auto-connect থেকে বাঁচি কিভাবে?",
+      "phrasings": [
+        "পাবলিক Wi-Fi-তে ভুয়া hotspot আর auto-connect থেকে বাঁচি কিভাবে?",
+        "ভুয়া hotspot wifi সাবধানতা",
+        "public wifi fake hotspot auto connect bondho",
+        "fake wifi hotspot danger auto join",
+        "wifi auto connect বন্ধ রাখা"
+      ],
+      "answer_bn": "পাবলিক জায়গায় আসল দোকানের নামের মতো নামে ভুয়া Wi-Fi থাকতে পারে — তাতে যোগ দিলে তোমার তথ্য অন্যের হাতে যেতে পারে। যোগ দেওয়ার আগে দোকান থেকে আসল Wi-Fi-এর নামটা জেনে নাও, আর ফোনের auto-connect বন্ধ রাখো যাতে ফোন নিজে নিজে অচেনা Wi-Fi-তে যোগ না দেয়। ব্যাংক বা গুরুত্বপূর্ণ লগইনের কাজ পাবলিক Wi-Fi-তে নয় — নিজের মোবাইল ডেটা ব্যবহার করো, সেটা বেশি নিরাপদ।",
+      "answer_en": "In public places there can be fake Wi-Fi with a name like the real shop's — joining it can put your information in someone else's hands. Before joining, ask the shop for the real Wi-Fi name, and keep the phone's auto-connect off so it does not join unknown Wi-Fi by itself. Never do banking or important logins on public Wi-Fi — use your own mobile data, which is safer."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 22,
+      "question": "সফটওয়্যার আপডেট কেন জরুরি, auto-update চালু রাখবো?",
+      "phrasings": [
+        "সফটওয়্যার আপডেট কেন জরুরি, auto-update চালু রাখবো?",
+        "সফটওয়্যার আপডেট কেন জরুরি",
+        "software update keno joruri auto update",
+        "why software updates matter security",
+        "auto-update চালু রাখা নিরাপত্তা"
+      ],
+      "answer_bn": "প্রতিটা আপডেটে শুধু নতুন জিনিস আসে না — আগের সংস্করণের নিরাপত্তার ফাঁকগুলোও বন্ধ করা হয়। আপডেট না দিলে সেই ফাঁক দিয়ে ভাইরাস বা অপরাধী ঢুকতে পারে, কারণ ফাঁকটা সবার জানা হয়ে যায়। তাই ফোন আর অ্যাপের auto-update চালু রাখো, আর আপডেট এলে দেরি না করে দিয়ে দাও — অফিসিয়াল স্টোর থেকেই আপডেট নাও।",
+      "answer_en": "Every update does not only bring new features — it also closes security holes in the older version. If you skip updates, viruses or criminals can enter through those holes, because the holes become known to everyone. So keep auto-update on for the phone and apps, install updates without delay when they arrive, and take updates only from the official store."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 22,
+      "question": "ফ্রি ডায়মন্ড বা ফ্রি উপহারের অফার কি ফাঁদ হতে পারে?",
+      "phrasings": [
+        "ফ্রি ডায়মন্ড বা ফ্রি উপহারের অফার কি ফাঁদ হতে পারে?",
+        "ফ্রি উপহারের অফার কি ফাঁদ",
+        "free diamond gift offer trap ki sotti",
+        "are free diamond gift offers real or trap",
+        "লোভনীয় অফার মানেই সন্দেহ"
+      ],
+      "answer_bn": "খুব লোভনীয় অফার মানেই সন্দেহ করো — 'ফ্রি ডায়মন্ড', 'ফ্রি উপহার' বলে অচেনা পেজ বা মেসেজ এলে বেশিরভাগই ফাঁদ, যেখানে পাসওয়ার্ড বা OTP চেয়ে অ্যাকাউন্ট চুরি করা হয়। আসল উপহার শুধু গেমের ভেতরের অফিসিয়াল ইভেন্ট থেকে আসে, বাইরের লিংক থেকে নয়। মনে রাখো: অফিসিয়াল জায়গা ছাড়া বিশ্বাস নয়, আর পাসওয়ার্ড বা OTP কখনো কাউকে নয় — উপহারের নামে চাইলেও নয়।",
+      "answer_en": "A very tempting offer should make you suspicious — unknown pages or messages promising 'free diamonds' or 'free gifts' are usually traps that ask for your password or OTP to steal the account. Real gifts come only from official events inside the game, never from outside links. Remember: trust nothing outside the official place, and never give your password or OTP to anyone — even when they ask in the name of a gift."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 22,
+      "question": "নিরাপদ কোডে input validation মানে কী?",
+      "phrasings": [
+        "নিরাপদ কোডে input validation মানে কী?",
+        "input validation মানে কী নিরাপদ কোড",
+        "input validation ki",
+        "what is input validation secure coding",
+        "ব্যবহারকারীর ইনপুট যাচাই করা"
+      ],
+      "answer_bn": "Input validation মানে ব্যবহারকারীর দেওয়া তথ্য বিশ্বাস না করে আগে যাচাই করে নেওয়া। যেমন বয়সের ঘরে সংখ্যা আসা উচিত, অক্ষর নয়; নামের ঘরে অস্বাভাবিক লম্বা লেখা বা অদ্ভুত চিহ্ন এলে তা থামিয়ে দেওয়া। নিজের অ্যাপে type (কী ধরনের তথ্য) আর length (কত লম্বা) যাচাই করলে ভুল বা ক্ষতিকর ইনপুট অ্যাপ ভাঙতে পারে না। এটা নিজের অ্যাপ রক্ষার প্রথম ধাপ — অনুমতি নিয়ে নিজের জিনিস পরীক্ষা করাই সৎ পথ।",
+      "answer_en": "Input validation means not trusting what the user types in, and checking it first. For example, an age box should receive a number, not letters; and a name box should reject strangely long text or odd symbols. In your own app, checking the type (what kind of data) and length (how long) stops wrong or harmful input from breaking the app. It is the first step in protecting your own app — testing your own things with permission is the honest path."
     }
   ],
   "conversation": {
