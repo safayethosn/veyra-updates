@@ -1,8 +1,8 @@
 {
-  "version": "1.0.19",
-  "bundle": "bundle-1.0.19.html",
-  "sha256": "dccb159aa5032071b121fcb1e9f7dc2615e176857c34bdc78a1f207aa000acd0",
-  "size": 787492,
-  "notes_en": "Lesson 18: Health and body — brushing teeth, fever, ORS for diarrhea, the 20-20-20 eye rule, exercise, balanced diet, cuts, burns, nosebleeds, dengue prevention, heatstroke, and covering food. Veyra now knows 433 things. Quiz Level 18 added.",
-  "notes_bn": "পাঠ ১৮: স্বাস্থ্য ও শরীর — দাঁত ব্রাশ, জ্বর, ডায়রিয়ায় ওরস্যালাইন, চোখের 20-20-20 নিয়ম, ব্যায়াম, সুষম খাবার, কেটে গেলে ও পুড়ে গেলে করণীয়, নাকের রক্ত, ডেঙ্গু থেকে বাঁচা, হিটস্ট্রোক আর খাবার ঢেকে রাখা। Veyra এখন ৪৩৩টা জিনিস জানে। Quiz-এ Level 18 যোগ হয়েছে।"
+  "version": "1.0.21",
+  "bundle": "bundle-1.0.21.html",
+  "sha256": "f0c93f65c526124efef8e9d100a78c5e87015e63cb320b30173b616ec13a2d73",
+  "size": 817882,
+  "notes_en": "Lessons 19+20: Coding HTML parts 1-2 (page structure, headings, links, images, lists, buttons, forms, labels, input types, tables, semantic tags, viewport) plus ethical hacking and safety (permission-based testing, refusing harmful hacking, phishing, logged-in devices, 2-step verification, keeping secrets out of code). Veyra now knows 457 things. Quiz Levels 19 and 20 added.",
+  "notes_bn": "পাঠ ১৯+২০: কোডিং HTML ১ম ও ২য় অংশ (পেজের কাঠামো, heading, লিংক, ছবি, তালিকা, বাটন, form, label, input type, table, semantic ট্যাগ, viewport) আর নৈতিক হ্যাকিং ও নিরাপত্তা (অনুমতি নিয়ে নিজের সিস্টেম পরীক্ষা, ক্ষতিকর হ্যাকিংয়ে না বলা, phishing চেনা, লগইন ডিভাইস যাচাই, 2-step verification, কোডে secret না রাখা)। Veyra এখন ৪৫৭টা জিনিস জানে। Quiz-এ Level 19 ও 20 যোগ হয়েছে।"
 }

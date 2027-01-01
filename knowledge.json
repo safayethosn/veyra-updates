@@ -1,9 +1,9 @@
 {
   "name": "Veyra AI knowledge base",
   "company": "Qeyora",
-  "bundle_version": "1.0.19",
-  "total_items": 433,
-  "total_phrasings": 1893,
+  "bundle_version": "1.0.21",
+  "total_items": 457,
+  "total_phrasings": 2013,
   "lesson1_items": 121,
   "lesson2_items": 120,
   "lesson3_items": 12,
@@ -22,6 +22,8 @@
   "lesson16_items": 12,
   "lesson17_items": 12,
   "lesson18_items": 12,
+  "lesson19_items": 12,
+  "lesson20_items": 12,
   "categories": [
     {
       "category": "পরিচয় ও ভদ্রতা",
@@ -82,6 +84,14 @@
     {
       "category": "স্বাস্থ্য ও শরীর",
       "count": 12
+    },
+    {
+      "category": "কোডিং HTML",
+      "count": 18
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "count": 6
     }
   ],
   "items": [
@@ -5874,6 +5884,342 @@
       ],
       "answer_bn": "খোলা খাবারে মাছি বসে জীবাণু ছড়ায়, আর ধুলো পড়ে। খাবার ঢেকে রাখলে তা নিরাপদ থাকে। বাসি বা পচা গন্ধের খাবার খেলে পেটের অসুখ হতে পারে, তাই সন্দেহ হলে সেই খাবার খাবে না।",
       "answer_en": "Flies land on uncovered food and spread germs, and dust settles on it. Covering food keeps it safe. Stale or bad-smelling food can cause stomach illness, so if in doubt, do not eat it."
+    },
+    {
+      "category": "কোডিং HTML",
+      "lesson": 19,
+      "question": "HTML ফাইলের মূল কাঠামো কেমন হয়?",
+      "phrasings": [
+        "HTML ফাইলের মূল কাঠামো কেমন হয়?",
+        "html ফাইলের কাঠামো",
+        "html file structure kemon",
+        "basic structure of an html file",
+        "doctype html head body কী"
+      ],
+      "answer_bn": "প্রতিটা HTML ফাইলের মূল কাঠামো এমন: প্রথম লাইনে <!DOCTYPE html> ব্রাউজারকে বলে এটা HTML5 পেজ। <html> হলো পুরো পেজ, তার ভেতরে <head>-এ থাকে পেজের তথ্য (যেমন title), আর <body>-তে থাকে যা স্ক্রিনে দেখা যায়। উদাহরণ: <!DOCTYPE html> <html> <head><title>আমার পেজ</title></head> <body><p>হ্যালো!</p></body> </html>",
+      "answer_en": "Every HTML file has this basic structure: <!DOCTYPE html> on the first line tells the browser it is an HTML5 page. <html> is the whole page; inside it, <head> holds page information (like the title) and <body> holds what shows on screen. Example: <!DOCTYPE html> <html> <head><title>My page</title></head> <body><p>Hello!</p></body> </html>"
+    },
+    {
+      "category": "কোডিং HTML",
+      "lesson": 19,
+      "question": "<title> ট্যাগ কী কাজ করে?",
+      "phrasings": [
+        "<title> ট্যাগ কী কাজ করে?",
+        "title ট্যাগ কী কাজ করে",
+        "title tag ki kaj kore html",
+        "what does the title tag do",
+        "ব্রাউজার ট্যাবে নাম কিভাবে দেয়"
+      ],
+      "answer_bn": "<title> ট্যাগ পেজের নাম দেয় — এই নাম ব্রাউজারের ট্যাবের উপরে দেখা যায়, পেজের ভেতরে নয়। এটা <head>-এর ভেতরে লিখতে হয়। উদাহরণ: <head><title>ঢাকা বাস ড্রাইভার</title></head> — তাহলে ট্যাবে 'ঢাকা বাস ড্রাইভার' লেখা দেখাবে।",
+      "answer_en": "The <title> tag names the page — that name shows on the browser tab, not inside the page. It goes inside <head>. Example: <head><title>Dhaka Bus Driver</title></head> — the tab then shows 'Dhaka Bus Driver'."
+    },
+    {
+      "category": "কোডিং HTML",
+      "lesson": 19,
+      "question": "Heading ট্যাগ h1 থেকে h6 কী?",
+      "phrasings": [
+        "Heading ট্যাগ h1 থেকে h6 কী?",
+        "heading ট্যাগ h1 h6",
+        "h1 theke h6 ki",
+        "what are heading tags h1 to h6",
+        "বড় শিরোনাম কিভাবে লেখে html"
+      ],
+      "answer_bn": "Heading মানে শিরোনাম। HTML-এ ছয়টা heading ট্যাগ আছে: <h1> সবচেয়ে বড় ও গুরুত্বপূর্ণ, তারপর <h2>, <h3>... <h6> সবচেয়ে ছোট। এক পেজে সাধারণত একটা <h1> থাকে। উদাহরণ: <h1>আমার গেম</h1> <h2>কিভাবে খেলবে</h2>",
+      "answer_en": "Headings are titles. HTML has six heading tags: <h1> is the biggest and most important, then <h2>, <h3>... and <h6> is the smallest. A page usually has one <h1>. Example: <h1>My Game</h1> <h2>How to play</h2>"
+    },
+    {
+      "category": "কোডিং HTML",
+      "lesson": 19,
+      "question": "<p> আর <br> ট্যাগের কাজ কী?",
+      "phrasings": [
+        "<p> আর <br> ট্যাগের কাজ কী?",
+        "p আর br ট্যাগ",
+        "paragraph tag p br ki",
+        "what do p and br tags do",
+        "লাইন ভাঙা html কিভাবে"
+      ],
+      "answer_bn": "<p> দিয়ে অনুচ্ছেদ (paragraph) লেখা হয় — প্রতিটা <p> নতুন লাইন থেকে শুরু হয় আর নিচে একটু ফাঁক থাকে। <br> দিলে একই অনুচ্ছেদের ভেতরে লাইন ভেঙে পরের লাইনে যায়; <br>-এর closing ট্যাগ লাগে না। উদাহরণ: <p>আমি সাফায়েত।<br>আমি গেম বানাই।</p>",
+      "answer_en": "<p> makes a paragraph — each <p> starts on a new line with a little space below. <br> breaks the line inside the same paragraph; <br> needs no closing tag. Example: <p>I am Safayet.<br>I make games.</p>"
+    },
+    {
+      "category": "কোডিং HTML",
+      "lesson": 19,
+      "question": "HTML দিয়ে লিংক কিভাবে বানায়, href কী?",
+      "phrasings": [
+        "HTML দিয়ে লিংক কিভাবে বানায়, href কী?",
+        "html দিয়ে লিংক কিভাবে বানায়",
+        "link kivabe banay html href",
+        "how to make a link in html href",
+        "html এ লিংক কিভাবে বানায়"
+      ],
+      "answer_bn": "লিংক বানাতে <a> ট্যাগ লাগে। href হলো একটা attribute — ক্লিক করলে কোথায় যাবে, সেই ঠিকানা href-এ লেখা হয়। উদাহরণ: <a href=\"https://www.youtube.com\">YouTube-এ যাও</a> — 'YouTube-এ যাও' লেখাটায় ক্লিক করলেই ওই ঠিকানায় যাবে।",
+      "answer_en": "Links use the <a> tag. href is an attribute — it holds the address the click goes to. Example: <a href=\"https://www.youtube.com\">Go to YouTube</a> — clicking the words 'Go to YouTube' opens that address."
+    },
+    {
+      "category": "কোডিং HTML",
+      "lesson": 19,
+      "question": "HTML দিয়ে ছবি কিভাবে বসায়, src আর alt কী?",
+      "phrasings": [
+        "HTML দিয়ে ছবি কিভাবে বসায়, src আর alt কী?",
+        "html দিয়ে ছবি কিভাবে বসায়",
+        "chobi kivabe bosay html img",
+        "how to add an image in html src alt",
+        "html এ ছবি কিভাবে বসায়"
+      ],
+      "answer_bn": "ছবি বসাতে <img> ট্যাগ লাগে, closing ট্যাগ লাগে না। src attribute-এ ছবির ঠিকানা বা ফাইলের নাম থাকে। alt-এ ছবির বর্ণনা লেখা হয় — ছবি না এলে এই লেখা দেখায়, আর যারা চোখে দেখতে পায় না তাদের সফটওয়্যার এই লেখা পড়ে শোনায়, তাই alt জরুরি। উদাহরণ: <img src=\"bus.png\" alt=\"লাল বাস\">",
+      "answer_en": "Images use the <img> tag, with no closing tag. The src attribute holds the image address or file name. alt holds a description of the image — it shows if the image fails to load, and screen readers read it aloud for people who cannot see, so alt matters. Example: <img src=\"bus.png\" alt=\"A red bus\">"
+    },
+    {
+      "category": "কোডিং HTML",
+      "lesson": 19,
+      "question": "<ul>, <ol> আর <li> দিয়ে তালিকা কিভাবে বানায়?",
+      "phrasings": [
+        "<ul>, <ol> আর <li> দিয়ে তালিকা কিভাবে বানায়?",
+        "তালিকা কিভাবে বানায় ul ol",
+        "list kivabe banay html ul ol",
+        "how to make a list in html ul ol li",
+        "বুলেট তালিকা নম্বর তালিকা"
+      ],
+      "answer_bn": "তালিকার প্রতিটা আইটেম <li> দিয়ে লেখা হয়। আইটেমগুলো <ul>-এর ভেতরে রাখলে বুলেট (•) তালিকা হয়, আর <ol>-এর ভেতরে রাখলে নম্বর (1, 2, 3) তালিকা হয়। উদাহরণ: <ul><li>ভাত</li><li>ডাল</li></ul> আর <ol><li>প্রথম ধাপ</li><li>দ্বিতীয় ধাপ</li></ol>",
+      "answer_en": "Each list item is written with <li>. Items inside <ul> make a bullet (•) list, and items inside <ol> make a numbered (1, 2, 3) list. Example: <ul><li>Rice</li><li>Lentils</li></ul> and <ol><li>First step</li><li>Second step</li></ol>"
+    },
+    {
+      "category": "কোডিং HTML",
+      "lesson": 19,
+      "question": "HTML দিয়ে বাটন কিভাবে বানায়?",
+      "phrasings": [
+        "HTML দিয়ে বাটন কিভাবে বানায়?",
+        "html দিয়ে বাটন কিভাবে বানায়",
+        "button kivabe banay html",
+        "how to make a button in html",
+        "html এ বাটন কিভাবে বানায়"
+      ],
+      "answer_bn": "বাটন বানাতে <button> ট্যাগ লাগে, ট্যাগের ভেতরের লেখাটাই বাটনের উপর দেখায়। উদাহরণ: <button>খেলা শুরু করো</button> — এতে 'খেলা শুরু করো' লেখা একটা বাটন তৈরি হবে। ক্লিক করলে কী হবে, সেটা পরে JavaScript দিয়ে ঠিক করা হয়।",
+      "answer_en": "Buttons use the <button> tag, and the text inside the tag shows on the button. Example: <button>Start game</button> — this makes a button labelled 'Start game'. What happens on click is decided later with JavaScript."
+    },
+    {
+      "category": "কোডিং HTML",
+      "lesson": 19,
+      "question": "<div> আর <span> কী, block আর inline মানে কী?",
+      "phrasings": [
+        "<div> আর <span> কী, block আর inline মানে কী?",
+        "div আর span কী html",
+        "div span parthokko ki",
+        "what is the difference between div and span",
+        "block inline মানে কী html"
+      ],
+      "answer_bn": "<div> হলো একটা বাক্স — পেজের একটা অংশকে আলাদা করে রাখতে ব্যবহার হয়; এটা block, মানে পুরো লাইনের জায়গা নিয়ে নতুন লাইন থেকে শুরু হয়। <span> হলো ছোট অংশের জন্য; এটা inline, মানে লাইনের ভেতরেই থাকে, লাইন ভাঙে না। উদাহরণ: <div><p>এই অংশটা একটা বাক্সে</p></div> আর <p>আমার নাম <span>সাফায়েত</span></p>",
+      "answer_en": "<div> is a box used to separate one part of the page; it is block, meaning it takes the whole line and starts on a new line. <span> is for a small piece; it is inline, meaning it stays inside the line without breaking it. Example: <div><p>This part is in a box</p></div> and <p>My name is <span>Safayet</span></p>"
+    },
+    {
+      "category": "কোডিং HTML",
+      "lesson": 19,
+      "question": "<input> দিয়ে লেখার ঘর কিভাবে বানায়, placeholder কী?",
+      "phrasings": [
+        "<input> দিয়ে লেখার ঘর কিভাবে বানায়, placeholder কী?",
+        "লেখার ঘর কিভাবে বানায় input placeholder",
+        "input box kivabe banay html",
+        "how to make an input box in html placeholder",
+        "নাম লেখার ঘর কোড html"
+      ],
+      "answer_bn": "<input> ট্যাগ দিয়ে লেখার ঘর বানানো হয়, closing ট্যাগ লাগে না। placeholder attribute-এ হালকা করে দেখানো ইঙ্গিত লেখা থাকে — ঘরে লেখা শুরু করলেই তা মুছে যায়। উদাহরণ: <input placeholder=\"তোমার নাম লেখো\"> — ঘরের ভেতরে হালকা করে 'তোমার নাম লেখো' দেখাবে।",
+      "answer_en": "The <input> tag makes a typing box, with no closing tag. The placeholder attribute holds a faint hint inside the box — it disappears as soon as typing starts. Example: <input placeholder=\"Write your name\"> — the box shows the faint words 'Write your name'."
+    },
+    {
+      "category": "কোডিং HTML",
+      "lesson": 19,
+      "question": "HTML কোডে কমেন্ট কিভাবে লেখে?",
+      "phrasings": [
+        "HTML কোডে কমেন্ট কিভাবে লেখে?",
+        "html কোডে কমেন্ট কিভাবে লেখে",
+        "html comment kivabe lekhe",
+        "how to write a comment in html",
+        "html এ কমেন্ট কিভাবে লেখে"
+      ],
+      "answer_bn": "HTML-এ কমেন্ট লেখা হয় <!-- আর --> এর মাঝখানে। কমেন্ট পেজে দেখা যায় না, শুধু কোড পড়ার সময় মানুষের জন্য নোট হিসেবে থাকে। উদাহরণ: <!-- এখানে বাটন শুরু --> <button>খেলো</button>",
+      "answer_en": "In HTML, a comment is written between <!-- and -->. A comment never shows on the page; it is only a note for people reading the code. Example: <!-- button starts here --> <button>Play</button>"
+    },
+    {
+      "category": "কোডিং HTML",
+      "lesson": 19,
+      "question": "id আর class attribute কী, দুটোর পার্থক্য কী?",
+      "phrasings": [
+        "id আর class attribute কী, দুটোর পার্থক্য কী?",
+        "id আর class attribute html",
+        "id class parthokko ki html",
+        "difference between id and class in html",
+        "css দিয়ে ধরার নাম id class"
+      ],
+      "answer_bn": "id আর class দিয়ে HTML অংশকে নাম দেওয়া হয়, যাতে পরে CSS দিয়ে সাজানো বা JavaScript দিয়ে ধরা যায়। id একটা অংশের একার নাম — এক পেজে একই id দুবার ব্যবহার করা যায় না। class অনেক অংশের একই নাম হতে পারে। উদাহরণ: <p id=\"score\">স্কোর: 10</p> আর <button class=\"big-btn\">খেলো</button> — পরে CSS-এ #score আর .big-btn লিখে এদের ধরা হয়।",
+      "answer_en": "id and class give names to HTML parts so CSS can style them or JavaScript can grab them later. An id is one part's own name — the same id cannot be used twice on one page. A class can be shared by many parts. Example: <p id=\"score\">Score: 10</p> and <button class=\"big-btn\">Play</button> — later, CSS grabs them with #score and .big-btn."
+    },
+    {
+      "category": "কোডিং HTML",
+      "lesson": 20,
+      "question": "<form> ট্যাগ কী, action আর method মানে কী?",
+      "phrasings": [
+        "<form> ট্যাগ কী, action আর method মানে কী?",
+        "form ট্যাগ action method",
+        "form tag ki action method",
+        "what is the form tag action method",
+        "ফর্ম জমা কোথায় যায় html"
+      ],
+      "answer_bn": "<form> দিয়ে ফর্ম বানানো হয় — নাম, পাসওয়ার্ড লেখার ঘর আর জমা দেওয়ার বাটন এর ভেতরে থাকে। action বলে ফর্ম জমা দিলে তথ্য কোথায় যাবে, আর method বলে কিভাবে যাবে: GET হলে তথ্য ঠিকানার (URL) ভেতরে দেখা যায়, POST হলে তথ্য লুকানোভাবে পাঠানো হয় — পাসওয়ার্ডের মতো গোপন তথ্যে সবসময় POST। উদাহরণ: <form action=\"/save\" method=\"post\">...</form>",
+      "answer_en": "The <form> tag makes a form — typing boxes for name or password and a submit button go inside it. action says where the data goes when submitted, and method says how: with GET the data shows inside the address (URL), with POST it is sent hidden — always use POST for secret data like passwords. Example: <form action=\"/save\" method=\"post\">...</form>"
+    },
+    {
+      "category": "কোডিং HTML",
+      "lesson": 20,
+      "question": "<label>-এর for আর <input>-এর id মিলিয়ে দিলে কী হয়?",
+      "phrasings": [
+        "<label>-এর for আর <input>-এর id মিলিয়ে দিলে কী হয়?",
+        "label for input id মিলিয়ে",
+        "label for id keno milate hoy",
+        "why connect label for with input id",
+        "নামে চাপ দিলে লেখার ঘর সক্রিয়"
+      ],
+      "answer_bn": "<label> হলো লেখার ঘরের নাম-ফলক। label-এর for আর input-এর id একই নাম হলে দুটো যুক্ত হয়ে যায়: তখন নামের লেখায় চাপ দিলেও ঘরটা সক্রিয় হয় (মোবাইলে চাপ দেওয়া সহজ হয়), আর যারা চোখে দেখতে পায় না, তাদের স্ক্রিন রিডার ঘরটার নাম পড়ে শোনাতে পারে। উদাহরণ: <label for=\"name\">নাম</label> <input id=\"name\">",
+      "answer_en": "A <label> is the name plate of a typing box. When the label's for and the input's id share the same name, the two connect: tapping the name also activates the box (easier on a phone), and screen readers can read the box's name aloud for people who cannot see. Example: <label for=\"name\">Name</label> <input id=\"name\">"
+    },
+    {
+      "category": "কোডিং HTML",
+      "lesson": 20,
+      "question": "<input>-এর type: text, email, number, password কী কী?",
+      "phrasings": [
+        "<input>-এর type: text, email, number, password কী কী?",
+        "input type text email number password",
+        "input type gulo ki ki",
+        "what are input types text email number password",
+        "type password দিলে কী হয়"
+      ],
+      "answer_bn": "type দিয়ে ঠিক করা হয় ঘরে কী ধরনের লেখা যাবে: type=\"text\" সাধারণ লেখা, type=\"email\" ইমেইলের জন্য (মোবাইলে @ চিহ্নসহ কিবোর্ড আসে), type=\"number\" শুধু সংখ্যার জন্য, আর type=\"password\" লেখা বিন্দু (•••) দিয়ে লুকিয়ে দেখায় যাতে পাশের মানুষ পড়তে না পারে। মনে রাখো: বিন্দু দিয়ে লুকানো মানেই নিরাপত্তা নয় — আসল নিরাপত্তা আসে HTTPS আর সার্ভারের যত্ন থেকে। উদাহরণ: <input type=\"email\" placeholder=\"ইমেইল\"> <input type=\"password\" placeholder=\"পাসওয়ার্ড\">",
+      "answer_en": "The type decides what kind of writing a box takes: type=\"text\" is plain text, type=\"email\" is for email (phones show a keyboard with @), type=\"number\" is for numbers only, and type=\"password\" hides the writing as dots (•••) so people nearby cannot read it. Remember: hiding with dots is not security by itself — real security comes from HTTPS and careful server handling. Example: <input type=\"email\" placeholder=\"Email\"> <input type=\"password\" placeholder=\"Password\">"
+    },
+    {
+      "category": "কোডিং HTML",
+      "lesson": 20,
+      "question": "HTML দিয়ে টেবিল কিভাবে বানায়, tr, th, td কী?",
+      "phrasings": [
+        "HTML দিয়ে টেবিল কিভাবে বানায়, tr, th, td কী?",
+        "html টেবিল tr th td",
+        "table kivabe banay html tr th td",
+        "how to make a table in html tr th td",
+        "সারি কলাম টেবিল কোড"
+      ],
+      "answer_bn": "টেবিল বানাতে <table> ট্যাগ লাগে। তার ভেতরে প্রতিটা সারি (row) হলো <tr>, সারির ভেতরে শিরোনামের ঘর <th> (মোটা লেখা হয়), আর সাধারণ তথ্যের ঘর <td>। উদাহরণ: <table> <tr><th>নাম</th><th>স্কোর</th></tr> <tr><td>সাফায়েত</td><td>100</td></tr> </table> — এতে নাম আর স্কোরের একটা ছোট টেবিল হবে।",
+      "answer_en": "Tables use the <table> tag. Inside it, each row is <tr>, a heading cell is <th> (shown bold), and a normal data cell is <td>. Example: <table> <tr><th>Name</th><th>Score</th></tr> <tr><td>Safayet</td><td>100</td></tr> </table> — this makes a small name-and-score table."
+    },
+    {
+      "category": "কোডিং HTML",
+      "lesson": 20,
+      "question": "Semantic ট্যাগ header, nav, main, footer কী?",
+      "phrasings": [
+        "Semantic ট্যাগ header, nav, main, footer কী?",
+        "semantic ট্যাগ header nav main footer",
+        "semantic tag ki html",
+        "what are semantic tags header nav main footer",
+        "শুধু div না দিয়ে header footer কেন"
+      ],
+      "answer_bn": "Semantic মানে 'অর্থবহ'। সব জায়গায় শুধু <div> না দিয়ে অর্থ বোঝায় এমন ট্যাগ ব্যবহার করা ভালো: <header> পেজের উপরের অংশ, <nav> মেনু/লিংকের জায়গা, <main> পেজের মূল লেখা, <footer> নিচের অংশ। এতে কোড পড়া সহজ হয়, স্ক্রিন রিডার আর সার্চ ইঞ্জিনও পেজটা ভালো বোঝে। উদাহরণ: <header>আমার গেম</header> <main>খেলার কথা</main> <footer>© Qeyora</footer>",
+      "answer_en": "Semantic means 'meaningful'. Instead of using <div> everywhere, use tags that say what the part is: <header> is the top part, <nav> holds menus and links, <main> is the page's main content, and <footer> is the bottom part. This makes code easier to read, and screen readers and search engines understand the page better. Example: <header>My Game</header> <main>About the game</main> <footer>© Qeyora</footer>"
+    },
+    {
+      "category": "কোডিং HTML",
+      "lesson": 20,
+      "question": "<meta name=\"viewport\"> কেন লাগে?",
+      "phrasings": [
+        "<meta name=\"viewport\"> কেন লাগে?",
+        "meta viewport কেন লাগে",
+        "meta viewport keno lage",
+        "what does meta viewport do",
+        "মোবাইলে পেজ ছোট দেখায় কেন"
+      ],
+      "answer_bn": "viewport মেটা ট্যাগ মোবাইল ব্রাউজারকে বলে: 'পেজটা ফোনের পর্দার মাপে দেখাও।' এটা না থাকলে ফোন পেজটাকে বড় কম্পিউটারের পেজ ভেবে ছোট করে দেখায়, লেখা পড়া যায় না। তাই প্রতিটা পেজের <head>-এ এটা রাখতে হয়। উদাহরণ: <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">",
+      "answer_en": "The viewport meta tag tells a mobile browser: 'show this page at the phone screen's size.' Without it, the phone treats the page as a big computer page and shrinks it, making text unreadable. So every page keeps it inside <head>. Example: <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 20,
+      "question": "Ethical hacking মানে কী?",
+      "phrasings": [
+        "Ethical hacking মানে কী?",
+        "ethical hacking মানে কী",
+        "ethical hacking ki",
+        "what is ethical hacking",
+        "নৈতিক হ্যাকিং কাকে বলে"
+      ],
+      "answer_bn": "Ethical hacking মানে মালিকের লিখিত অনুমতি নিয়ে নিজের বা নিজের প্রতিষ্ঠানের সিস্টেমের দুর্বলতা খুঁজে বের করে ঠিক করা — যাতে আসল অপরাধী ঢুকতে না পারে। অনুমতি ছাড়া অন্যের অ্যাকাউন্ট, গেম বা ডিভাইসে ঢোকা হ্যাকিং অপরাধ, সেটা আমি শেখাই না। নিজের জিনিস রক্ষা করা আর অনুমতি নিয়ে নিজের সিস্টেম পরীক্ষা করাই নিরাপদ ও সৎ পথ।",
+      "answer_en": "Ethical hacking means finding and fixing weaknesses in your own or your organisation's system with the owner's written permission, so real criminals cannot get in. Entering someone else's account, game or device without permission is a hacking crime, and I do not teach that. Protecting your own things and testing your own system with permission is the safe and honest path."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 20,
+      "question": "অন্যের অ্যাকাউন্ট হ্যাক বা পাসওয়ার্ড চুরি করতে চাইলে কী হবে?",
+      "phrasings": [
+        "অন্যের অ্যাকাউন্ট হ্যাক বা পাসওয়ার্ড চুরি করতে চাইলে কী হবে?",
+        "অ্যাকাউন্ট হ্যাক করে দাও",
+        "account hack kore dao password churi",
+        "how to hack someone account password",
+        "গেমের cheat mod বানিয়ে দাও"
+      ],
+      "answer_bn": "না, এটা আমি করবো না আর শেখাবোও না। অন্যের অ্যাকাউন্ট হ্যাক করা, পাসওয়ার্ড চুরি করা বা গেমে cheat/mod ব্যবহার করা অন্যের ক্ষতি করে, অ্যাকাউন্ট ব্যান হয়, আর এটা অপরাধও হতে পারে। নিরাপদ পথ হলো: নিজের অ্যাকাউন্ট শক্ত পাসওয়ার্ড আর 2-step verification দিয়ে রক্ষা করো; নিজের অ্যাকাউন্টে ঢুকতে না পারলে অফিসিয়াল recovery (Forgot password) ব্যবহার করো; আর কেউ প্রতারণা করলে সেই অ্যাকাউন্ট/পেজ রিপোর্ট করো।",
+      "answer_en": "No, I will not do that or teach it. Hacking someone else's account, stealing passwords, or using cheats/mods in a game harms others, gets accounts banned, and can be a crime. The safe path is: protect your own account with a strong password and 2-step verification; if you cannot enter your own account, use the official recovery (Forgot password); and if someone is scamming, report that account or page."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 20,
+      "question": "Phishing চিনবো কিভাবে, লগইনের আগে কী দেখবো?",
+      "phrasings": [
+        "Phishing চিনবো কিভাবে, লগইনের আগে কী দেখবো?",
+        "phishing চিনবো কিভাবে",
+        "phishing chena upay domain",
+        "how to spot phishing before login",
+        "ভুয়া লগইন পেজ চেনা"
+      ],
+      "answer_bn": "Phishing হলো ভুয়া পেজ বানিয়ে তোমার পাসওয়ার্ড চুরির ফাঁদ। লগইনের আগে তিনটা জিনিস দেখো: ১) লিংকের আসল domain মিলিয়ে দেখো — আসল নামের বানান এক অক্ষর বদলে দেওয়া থাকে (যেমন faceb00k); ২) 'এখনই করো, না হলে অ্যাকাউন্ট বন্ধ!' ধরনের তাড়াহুড়ো বা ভয় দেখানো বার্তায় সন্দেহ করো; ৩) লিংকে চাপ না দিয়ে নিজে অফিসিয়াল অ্যাপ বা সাইট খুলে ঢোকো। সন্দেহ হলে লগইন করো না।",
+      "answer_en": "Phishing is a fake page made to steal your password. Before logging in, check three things: 1) match the link's real domain — fake names change one letter of the real name (like faceb00k); 2) distrust messages that rush or scare you, like 'act now or your account closes!'; 3) do not tap the link — open the official app or site yourself. If in doubt, do not log in."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 20,
+      "question": "অ্যাকাউন্টে কোথায় কোথায় লগইন আছে, কিভাবে যাচাই করবো?",
+      "phrasings": [
+        "অ্যাকাউন্টে কোথায় কোথায় লগইন আছে, কিভাবে যাচাই করবো?",
+        "লগইন করা ডিভাইস তালিকা যাচাই",
+        "logged in devices check account",
+        "where am i logged in devices list",
+        "অচেনা ডিভাইস লগআউট করা"
+      ],
+      "answer_bn": "বেশিরভাগ অ্যাকাউন্টের Settings-এ Security অংশে 'logged-in devices' বা 'where you're logged in' তালিকা থাকে — সেখানে কোন কোন ফোন/কম্পিউটার থেকে অ্যাকাউন্টে ঢোকা আছে দেখা যায়। মাঝে মাঝে তালিকাটা যাচাই করো; অচেনা ডিভাইস দেখলে সেটা log out করে দাও আর সঙ্গে সঙ্গে পাসওয়ার্ড বদলে ফেলো। এতে চুরি হওয়া লগইন ধরা পড়ে।",
+      "answer_en": "Most accounts have a 'logged-in devices' or 'where you're logged in' list in Settings under Security — it shows which phones or computers are signed in. Check that list from time to time; if you see an unknown device, log it out and change your password right away. This catches stolen logins."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 20,
+      "question": "2-step verification চালু করবো কিভাবে, কেন দরকার?",
+      "phrasings": [
+        "2-step verification চালু করবো কিভাবে, কেন দরকার?",
+        "2-step verification চালু কিভাবে",
+        "2 step verification chalu korbo kivabe",
+        "how to turn on 2-step verification",
+        "দুই ধাপের যাচাই চালু করা"
+      ],
+      "answer_bn": "2-step verification চালু থাকলে পাসওয়ার্ড জানলেও দ্বিতীয় ধাপ (ফোনে আসা কোড বা অ্যাপের অনুমতি) ছাড়া কেউ ঢুকতে পারে না — তাই পাসওয়ার্ড ফাঁস হলেও অ্যাকাউন্ট বাঁচে। চালু করতে সাধারণত অ্যাকাউন্টের Settings → Security → 2-step verification (বা two-factor authentication) অংশে গিয়ে ফোন নম্বর বা authenticator অ্যাপ যোগ করতে হয়। Google, Facebook, YouTube — সব গুরুত্বপূর্ণ অ্যাকাউন্টে এটা চালু রাখো।",
+      "answer_en": "With 2-step verification on, even someone who knows your password cannot enter without the second step (a code on your phone or an app approval) — so the account survives even if the password leaks. To turn it on, usually go to the account's Settings → Security → 2-step verification (or two-factor authentication) and add your phone number or an authenticator app. Keep it on for every important account: Google, Facebook, YouTube."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 20,
+      "question": "নিরাপদ কোড: API key বা password কোডে রাখা যাবে?",
+      "phrasings": [
+        "নিরাপদ কোড: API key বা password কোডে রাখা যাবে?",
+        "api key github এ রাখা যাবে",
+        "secret key code e rakha nirapod",
+        "never put api key in github code",
+        "key ফাঁস হলে rotate করা"
+      ],
+      "answer_bn": "না। API key বা password পাবলিক কোডে বা GitHub-এ রাখলে যে কেউ তা নিয়ে তোমার নামে ব্যবহার করতে পারে। Secret সবসময় কোডের বাইরে আলাদা নিরাপদ জায়গায় রাখো (যেমন environment variable বা সার্ভারের গোপন সেটিংস), আর কোডে শুধু তার নামটা ব্যবহার করো। ভুলে ফাঁস হয়ে গেলে শুধু মুছে ফেললেই হবে না — key-টা বাতিল (revoke) করে নতুন key নিতে হয়, একে বলে rotate করা।",
+      "answer_en": "No. If an API key or password sits in public code or on GitHub, anyone can take it and use it in your name. Always keep secrets outside the code in a separate safe place (like an environment variable or the server's secret settings), and use only its name in code. If one leaks by mistake, deleting it is not enough — revoke the key and get a new one; that is called rotating."
     }
   ],
   "conversation": {
