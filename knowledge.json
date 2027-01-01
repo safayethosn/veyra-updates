@@ -1,9 +1,9 @@
 {
   "name": "Veyra AI knowledge base",
   "company": "Qeyora",
-  "bundle_version": "1.0.21",
-  "total_items": 457,
-  "total_phrasings": 2013,
+  "bundle_version": "1.0.22",
+  "total_items": 469,
+  "total_phrasings": 2073,
   "lesson1_items": 121,
   "lesson2_items": 120,
   "lesson3_items": 12,
@@ -24,6 +24,7 @@
   "lesson18_items": 12,
   "lesson19_items": 12,
   "lesson20_items": 12,
+  "lesson21_items": 12,
   "categories": [
     {
       "category": "পরিচয় ও ভদ্রতা",
@@ -91,6 +92,10 @@
     },
     {
       "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "count": 12
+    },
+    {
+      "category": "কোডিং CSS",
       "count": 6
     }
   ],
@@ -6220,6 +6225,174 @@
       ],
       "answer_bn": "না। API key বা password পাবলিক কোডে বা GitHub-এ রাখলে যে কেউ তা নিয়ে তোমার নামে ব্যবহার করতে পারে। Secret সবসময় কোডের বাইরে আলাদা নিরাপদ জায়গায় রাখো (যেমন environment variable বা সার্ভারের গোপন সেটিংস), আর কোডে শুধু তার নামটা ব্যবহার করো। ভুলে ফাঁস হয়ে গেলে শুধু মুছে ফেললেই হবে না — key-টা বাতিল (revoke) করে নতুন key নিতে হয়, একে বলে rotate করা।",
       "answer_en": "No. If an API key or password sits in public code or on GitHub, anyone can take it and use it in your name. Always keep secrets outside the code in a separate safe place (like an environment variable or the server's secret settings), and use only its name in code. If one leaks by mistake, deleting it is not enough — revoke the key and get a new one; that is called rotating."
+    },
+    {
+      "category": "কোডিং CSS",
+      "lesson": 21,
+      "question": "CSS আর HTML-এর সম্পর্ক কী?",
+      "phrasings": [
+        "CSS আর HTML-এর সম্পর্ক কী?",
+        "css html সম্পর্ক",
+        "css ki html er sathe somporko",
+        "how does css work with html",
+        "html কাঠামো css সাজ"
+      ],
+      "answer_bn": "HTML পেজের কাঠামো বানায় — কোথায় heading, কোথায় লেখা, কোথায় বাটন। CSS সেই কাঠামোকে সাজায় — রং, আকার, ফাঁক, জায়গা। বাড়ির উদাহরণে: HTML হলো ইট-সিমেন্টের কাঠামো, CSS হলো রং আর সাজসজ্জা। CSS-এর নিয়ম লেখা হয় এমনভাবে: কাকে সাজাবো, তারপর { }-এর ভেতরে কী সাজ দেবো। উদাহরণ: h1 { color: blue; } — মানে সব h1 heading-এর লেখা নীল হবে।",
+      "answer_en": "HTML builds the page's structure — where the heading, text and buttons go. CSS styles that structure — colours, sizes, spacing and position. Like a house: HTML is the brick-and-cement frame, CSS is the paint and decoration. A CSS rule says who to style, then the styling inside { }. Example: h1 { color: blue; } — every h1 heading's text becomes blue."
+    },
+    {
+      "category": "কোডিং CSS",
+      "lesson": 21,
+      "question": "CSS-এ selector কী?",
+      "phrasings": [
+        "CSS-এ selector কী?",
+        "css selector কী",
+        "selector ki css",
+        "what is a selector in css",
+        "element class id selector"
+      ],
+      "answer_bn": "Selector বলে দেয় CSS-এর সাজটা কার উপর লাগবে। তিন রকমের মূল selector: ১) element selector — ট্যাগের নাম, যেমন p { color: green; } সব অনুচ্ছেদ সবুজ হবে; ২) class selector — নামের আগে ডট, যেমন .big { font-size: 24px; }; ৩) id selector — নামের আগে #, যেমন #title { color: red; }। উদাহরণ: .score { color: gold; } লিখলে class=\"score\" থাকা সব জিনিস সোনালি হবে।",
+      "answer_en": "A selector says who the CSS styling applies to. Three basic kinds: 1) element selector — the tag name, like p { color: green; } makes every paragraph green; 2) class selector — a dot before the name, like .big { font-size: 24px; }; 3) id selector — a # before the name, like #title { color: red; }. Example: .score { color: gold; } makes everything with class=\"score\" gold."
+    },
+    {
+      "category": "কোডিং CSS",
+      "lesson": 21,
+      "question": "class আর id-এর পার্থক্য কী?",
+      "phrasings": [
+        "class আর id-এর পার্থক্য কী?",
+        "class id পার্থক্য",
+        "class ar id er parthokko",
+        "difference between class and id",
+        "class অনেক জায়গায় id একটায়"
+      ],
+      "answer_bn": "class একই নামে অনেক জায়গায় ব্যবহার করা যায় — যেমন সব স্কোরের লেখায় class=\"score\"। id একটা পেজে শুধু একটা জিনিসের জন্য — যেমন মূল শিরোনামে id=\"title\"। মনে রাখার উপায়: class হলো স্কুলের ইউনিফর্ম (অনেকে পরে), id হলো রোল নম্বর (একজনেরই থাকে)। উদাহরণ: <p class=\"score\">100</p> অনেকবার চলবে, কিন্তু id=\"title\" একবারই।",
+      "answer_en": "A class can be reused in many places with the same name — like class=\"score\" on every score text. An id is for only one thing on a page — like id=\"title\" on the main heading. Easy way to remember: a class is a school uniform (many wear it), an id is a roll number (only one person has it). Example: <p class=\"score\">100</p> can repeat many times, but id=\"title\" only once."
+    },
+    {
+      "category": "কোডিং CSS",
+      "lesson": 21,
+      "question": "color আর background-color-এর পার্থক্য কী?",
+      "phrasings": [
+        "color আর background-color-এর পার্থক্য কী?",
+        "color background-color পার্থক্য",
+        "color ar background color parthokko",
+        "difference between color and background-color",
+        "লেখার রং পেছনের রং css"
+      ],
+      "answer_bn": "color বদলায় লেখার রং, আর background-color বদলায় জিনিসটার পেছনের রং। উদাহরণ: .score { color: white; background-color: green; } — লেখা সাদা, পেছনে সবুজ, তাই পড়া সহজ। রং বাছার সময় খেয়াল রাখো: লেখা আর পেছনের রং কাছাকাছি হলে পড়া যায় না — গাঢ় পেছনে হালকা লেখা, হালকা পেছনে গাঢ় লেখা ভালো।",
+      "answer_en": "color changes the text colour, and background-color changes the colour behind the element. Example: .score { color: white; background-color: green; } — white text on green, easy to read. When choosing colours, remember: if text and background are too similar, nobody can read it — light text on a dark background, dark text on a light background works best."
+    },
+    {
+      "category": "কোডিং CSS",
+      "lesson": 21,
+      "question": "font-size আর text-align কী করে?",
+      "phrasings": [
+        "font-size আর text-align কী করে?",
+        "font-size text-align কী",
+        "font size text align ki kore",
+        "what do font-size and text-align do",
+        "লেখার আকার মাঝখানে সাজানো css"
+      ],
+      "answer_bn": "font-size লেখার আকার ঠিক করে, px দিয়ে মাপা হয় — বড় সংখ্যা মানে বড় লেখা। text-align লেখা কোন দিকে সাজানো থাকবে তা ঠিক করে: left বামে, center মাঝখানে, right ডানে। উদাহরণ: h1 { font-size: 32px; text-align: center; } — শিরোনাম বড় হবে আর পেজের মাঝখানে থাকবে।",
+      "answer_en": "font-size sets how big the text is, measured in px — a bigger number means bigger text. text-align sets which side the text lines up on: left, center, or right. Example: h1 { font-size: 32px; text-align: center; } — the heading becomes large and sits in the middle of the page."
+    },
+    {
+      "category": "কোডিং CSS",
+      "lesson": 21,
+      "question": "margin আর padding-এর পার্থক্য কী?",
+      "phrasings": [
+        "margin আর padding-এর পার্থক্য কী?",
+        "margin padding পার্থক্য",
+        "margin ar padding parthokko",
+        "difference between margin and padding",
+        "বাইরের ফাঁক ভেতরের ফাঁক css"
+      ],
+      "answer_bn": "padding হলো বাক্সের ভেতরের ফাঁক — লেখা আর বাক্সের কিনারার মাঝের জায়গা। margin হলো বাক্সের বাইরের ফাঁক — এই বাক্স আর পাশের জিনিসের মাঝের জায়গা। উদাহরণ: .card { padding: 16px; margin: 12px; } — কার্ডের ভেতরে লেখার চারপাশে 16px ফাঁক, আর কার্ডের বাইরে অন্য জিনিস থেকে 12px দূরত্ব। মনে রাখো: padding ভেতরে, margin বাইরে।",
+      "answer_en": "padding is the space inside a box — between the text and the box's edge. margin is the space outside the box — between this box and the things next to it. Example: .card { padding: 16px; margin: 12px; } — 16px of space around the text inside the card, and 12px of distance from other things outside it. Remember: padding inside, margin outside."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 21,
+      "question": "ফোনের screen lock কেন জরুরি?",
+      "phrasings": [
+        "ফোনের screen lock কেন জরুরি?",
+        "screen lock কেন জরুরি",
+        "screen lock keno joruri fingerprint",
+        "why is a phone screen lock important",
+        "fingerprint face lock ফোনে"
+      ],
+      "answer_bn": "ফোন হারিয়ে গেলে বা অন্যের হাতে পড়লে screen lock-ই তোমার ছবি, চ্যাট আর অ্যাকাউন্ট বাঁচায় — lock না থাকলে যে কেউ ফোন খুলে সব দেখতে পারে। শক্ত PIN বা pattern দাও (জন্মতারিখের মতো সহজ নয়), আর fingerprint বা face lock চালু রাখলে খোলা সহজ কিন্তু অন্যের জন্য কঠিন। ফোন হাতছাড়া হলেও lock থাকলে চোর ভেতরে ঢুকতে পারে না।",
+      "answer_en": "If your phone is lost or falls into someone else's hands, the screen lock is what protects your photos, chats and accounts — without it, anyone can open the phone and see everything. Use a strong PIN or pattern (not something easy like your birth date), and turn on fingerprint or face lock so opening is easy for you but hard for others. Even if the phone is stolen, the lock keeps the thief out."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 21,
+      "question": "অ্যাপ কোথা থেকে নামানো নিরাপদ?",
+      "phrasings": [
+        "অ্যাপ কোথা থেকে নামানো নিরাপদ?",
+        "অ্যাপ অফিসিয়াল স্টোর থেকে নামানো",
+        "app official store theke namano nirapod",
+        "download apps only from official store publisher",
+        "publisher যাচাই করে অ্যাপ নামানো"
+      ],
+      "answer_bn": "অ্যাপ শুধু অফিসিয়াল স্টোর (Google Play Store) থেকে নামাও। অচেনা ওয়েবসাইটের APK ফাইলে ভাইরাস বা চুরির কোড লুকানো থাকতে পারে। নামানোর আগে publisher-এর নাম যাচাই করো — আসল কোম্পানির নামের বানান মিলিয়ে দেখো, কারণ নকল অ্যাপ একই নাম-ছবি ব্যবহার করে। ডাউনলোড সংখ্যা আর রিভিউ দেখলেও বোঝা যায় অ্যাপটা আসল কিনা।",
+      "answer_en": "Download apps only from the official store (Google Play Store). APK files from unknown websites can hide viruses or stealing code. Before downloading, check the publisher's name — match the spelling of the real company, because fake apps copy the same name and picture. Download counts and reviews also help tell whether an app is real."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 21,
+      "question": "QR code স্ক্যান করে টাকা পাঠানোর আগে কী দেখবো?",
+      "phrasings": [
+        "QR code স্ক্যান করে টাকা পাঠানোর আগে কী দেখবো?",
+        "qr code টাকা পাঠানোর আগে যাচাই",
+        "qr code scan taka pathanor age naam poriman",
+        "check name and amount before qr payment",
+        "qr ফাঁদ থেকে বাঁচা"
+      ],
+      "answer_bn": "QR code স্ক্যান করলে টাকা যাওয়ার আগেই পর্দায় প্রাপকের নাম আর পরিমাণ দেখায় — পাঠানোর বোতাম চাপার আগে দুটোই মিলিয়ে দেখো: নামটা যাকে পাঠাতে চাও তারই কিনা, পরিমাণ ঠিক আছে কিনা। মনে রাখো: টাকা পাওয়ার জন্য কখনো QR স্ক্যান করে PIN দিতে হয় না — কেউ 'টাকা পেতে QR স্ক্যান করো' বললে সেটা ফাঁদ, তোমার টাকাই যাবে।",
+      "answer_en": "When you scan a QR code, the screen shows the receiver's name and the amount before money moves — check both before pressing send: is the name really the person you want to pay, and is the amount right? Remember: you never scan a QR and enter a PIN to receive money — if someone says 'scan this QR to get money', it is a trap and your money will go instead."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 21,
+      "question": "recovery email আর phone নম্বর কেন হালনাগাদ রাখবো?",
+      "phrasings": [
+        "recovery email আর phone নম্বর কেন হালনাগাদ রাখবো?",
+        "recovery email phone হালনাগাদ",
+        "recovery email phone number update rakha",
+        "why keep recovery email and phone updated",
+        "অ্যাকাউন্ট ফেরত পেতে recovery"
+      ],
+      "answer_bn": "পাসওয়ার্ড ভুলে গেলে বা অ্যাকাউন্টে ঢুকতে না পারলে recovery email/phone-এই ফেরত পাওয়ার কোড যায়। পুরনো নম্বর বা অন্যের ইমেইল দেওয়া থাকলে নিজের অ্যাকাউন্ট নিজেই ফেরত পাবে না, আর পুরনো নম্বর অন্য কেউ পেলে সে ঢুকতেও পারে। তাই নম্বর বদলালে সব গুরুত্বপূর্ণ অ্যাকাউন্টে recovery তথ্য হালনাগাদ করে দাও।",
+      "answer_en": "If you forget your password or cannot enter your account, the recovery code goes to your recovery email or phone. If an old number or someone else's email is saved there, you cannot get your own account back — and if another person gets your old number, they might enter instead. So whenever your number changes, update the recovery info on every important account."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 21,
+      "question": "প্রোফাইলের privacy setting কেন জরুরি?",
+      "phrasings": [
+        "প্রোফাইলের privacy setting কেন জরুরি?",
+        "privacy setting প্রোফাইল public না রাখা",
+        "profile privacy setting public rakha uchit na",
+        "why privacy settings matter profile posts",
+        "সবকিছু public রাখলে বিপদ"
+      ],
+      "answer_bn": "সবকিছু public থাকলে অচেনা মানুষ তোমার ছবি, স্কুল, জায়গা আর প্রতিদিনের খবর দেখতে পারে — এতে প্রতারণা আর হয়রানির ঝুঁকি বাড়ে। Privacy setting-এ পোস্ট শুধু বন্ধুদের জন্য রাখো, ফোন নম্বর আর ঠিকানা public করো না, আর অচেনা মানুষের friend request নেওয়ার আগে ভাবো। যা একবার ইন্টারনেটে যায়, তা পুরোপুরি মুছে ফেলা কঠিন।",
+      "answer_en": "If everything is public, strangers can see your photos, school, location and daily life — that raises the risk of scams and harassment. In privacy settings, keep posts for friends only, do not make your phone number or address public, and think before accepting friend requests from strangers. Once something goes on the internet, it is hard to remove completely."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 21,
+      "question": "অ্যাপে bug বা দুর্বলতা পেলে কী করা উচিত?",
+      "phrasings": [
+        "অ্যাপে bug বা দুর্বলতা পেলে কী করা উচিত?",
+        "bug পেলে দায়িত্বশীলভাবে জানানো",
+        "bug pele responsible disclosure ki",
+        "what is responsible disclosure report bug",
+        "দুর্বলতা পেলে মালিককে জানানো"
+      ],
+      "answer_bn": "নিজের বা অন্যের অ্যাপে bug বা দুর্বলতা চোখে পড়লে সেটা দিয়ে ঢোকার চেষ্টা না করে মালিককে জানানোই সৎ পথ — একে বলে responsible disclosure। ভদ্রভাবে লেখো: কোথায় সমস্যাটা দেখেছো, কিভাবে দেখা যায়, আর ঠিক করার সময় দাও; সবার সামনে প্রকাশ করার আগে মালিককে জানাও। অনুমতি ছাড়া অন্যের সিস্টেমে ঢোকা অপরাধ, কিন্তু জানিয়ে দিলে তুমি রক্ষাকারী হলে।",
+      "answer_en": "If you spot a bug or weakness in your own or someone else's app, the honest path is to tell the owner instead of trying to break in — this is called responsible disclosure. Write politely: where you saw the problem, how it can be seen, and give them time to fix it; tell the owner before saying it publicly. Entering someone else's system without permission is a crime, but reporting it makes you a protector."
     }
   ],
   "conversation": {

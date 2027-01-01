@@ -1,8 +1,8 @@
 {
-  "version": "1.0.21",
-  "bundle": "bundle-1.0.21.html",
-  "sha256": "f0c93f65c526124efef8e9d100a78c5e87015e63cb320b30173b616ec13a2d73",
-  "size": 817882,
-  "notes_en": "Lessons 19+20: Coding HTML parts 1-2 (page structure, headings, links, images, lists, buttons, forms, labels, input types, tables, semantic tags, viewport) plus ethical hacking and safety (permission-based testing, refusing harmful hacking, phishing, logged-in devices, 2-step verification, keeping secrets out of code). Veyra now knows 457 things. Quiz Levels 19 and 20 added.",
-  "notes_bn": "পাঠ ১৯+২০: কোডিং HTML ১ম ও ২য় অংশ (পেজের কাঠামো, heading, লিংক, ছবি, তালিকা, বাটন, form, label, input type, table, semantic ট্যাগ, viewport) আর নৈতিক হ্যাকিং ও নিরাপত্তা (অনুমতি নিয়ে নিজের সিস্টেম পরীক্ষা, ক্ষতিকর হ্যাকিংয়ে না বলা, phishing চেনা, লগইন ডিভাইস যাচাই, 2-step verification, কোডে secret না রাখা)। Veyra এখন ৪৫৭টা জিনিস জানে। Quiz-এ Level 19 ও 20 যোগ হয়েছে।"
+  "version": "1.0.22",
+  "bundle": "bundle-1.0.22.html",
+  "sha256": "760aa6ab5a49c7145e8e43423263e6ee49d26c5ca1d71dd5e88b5040f059f16b",
+  "size": 834308,
+  "notes_en": "Lesson 21: Coding CSS part 1 (CSS with HTML, selectors, class vs id, color and background-color, font-size and text-align, margin vs padding) plus ethical hacking and safety part 2 (screen lock, official app stores, QR payment checks, recovery email/phone, privacy settings, responsible disclosure). Veyra now knows 469 things. Quiz Level 21 added.",
+  "notes_bn": "পাঠ ২১: কোডিং CSS ১ম অংশ (HTML-এর সঙ্গে CSS, selector, class বনাম id, color ও background-color, font-size ও text-align, margin বনাম padding) আর নৈতিক হ্যাকিং ও নিরাপত্তা ২য় অংশ (screen lock, অফিসিয়াল স্টোর থেকে অ্যাপ, QR পেমেন্টে যাচাই, recovery email/phone, privacy setting, দায়িত্বশীলভাবে bug জানানো)। Veyra এখন ৪৬৯টা জিনিস জানে। Quiz-এ Level 21 যোগ হয়েছে।"
 }
