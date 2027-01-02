@@ -1,9 +1,9 @@
 {
   "name": "Veyra AI knowledge base",
   "company": "Qeyora",
-  "bundle_version": "1.0.40",
-  "total_items": 614,
-  "total_phrasings": 2800,
+  "bundle_version": "1.0.41",
+  "total_items": 626,
+  "total_phrasings": 2860,
   "lesson1_items": 122,
   "lesson2_items": 120,
   "lesson3_items": 12,
@@ -37,6 +37,7 @@
   "lesson31_items": 12,
   "lesson32_items": 12,
   "lesson33_items": 12,
+  "lesson34_items": 12,
   "categories": [
     {
       "category": "পরিচয় ও ভদ্রতা",
@@ -104,7 +105,7 @@
     },
     {
       "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
-      "count": 84
+      "count": 90
     },
     {
       "category": "কোডিং CSS",
@@ -125,6 +126,10 @@
     {
       "category": "কোডিং অ্যাপ ও ওয়েব",
       "count": 12
+    },
+    {
+      "category": "কোডিং API ও ডেটাবেস",
+      "count": 6
     }
   ],
   "items": [
@@ -8453,6 +8458,174 @@
       ],
       "answer_bn": "অনেক ওয়েবসাইট নিজের সার্ভারে না রেখে CDN (অন্যের সার্ভার) থেকে script ফাইল নেয় — দ্রুত লোড হয় বলে। ঝুঁকি: ওই CDN-এর ফাইল কোনোভাবে বদলে গেলে বা হ্যাক হলে, বদলানো খারাপ script তোমার পেজেও চলবে, তোমার ব্যবহারকারীদের ক্ষতি হবে। Subresource Integrity (SRI) এর রক্ষা: script ট্যাগে integrity ঘরে আসল ফাইলের hash (আঙুলের ছাপের মতো একটা মান) লিখে দাও, যেমন <script src=\"https://cdn.example.com/lib.js\" integrity=\"sha384-...\"></script>। ব্রাউজার ফাইলটা নামিয়ে hash মিলিয়ে দেখে — ফাইল এক অক্ষর বদলালেও hash মিলবে না, আর ব্রাউজার script-টা চালাতেই অস্বীকার করবে। মনে রাখো: বাইরে থেকে আনা কোডে SRI মানে \"যে ফাইলটা আমি যাচাই করেছি, ঠিক সেটাই চলবে, অন্য কিছু নয়\"।",
       "answer_en": "Many websites load script files from a CDN (someone else's server) instead of their own, because it loads faster. The risk: if that CDN's file is changed somehow or hacked, the changed bad script runs on your page too, harming your users. Subresource Integrity (SRI) is the protection: in the script tag's integrity attribute, write the real file's hash (a value like a fingerprint), such as <script src=\"https://cdn.example.com/lib.js\" integrity=\"sha384-...\"></script>. The browser downloads the file and compares the hash — if even one character of the file changed, the hash will not match, and the browser refuses to run the script at all. Remember: SRI on code brought from outside means \"exactly the file I checked will run, nothing else\"."
+    },
+    {
+      "category": "কোডিং API ও ডেটাবেস",
+      "lesson": 34,
+      "question": "Foreign key দিয়ে দুটো table জোড়া লাগাই কিভাবে, যেমন users আর orders?",
+      "phrasings": [
+        "Foreign key দিয়ে দুটো table জোড়া লাগাই কিভাবে, যেমন users আর orders?",
+        "foreign key দিয়ে দুটো table জোড়া users orders",
+        "foreign key diye duto table jora users orders",
+        "foreign key link two tables users orders relation",
+        "এক টেবিলের id অন্য টেবিলে রেখে সম্পর্ক বানানো"
+      ],
+      "answer_bn": "দুটো table-এর মধ্যে সম্পর্ক বানানোর উপায় হলো foreign key: এক table-এর row-এর id অন্য table-এ রেখে দেওয়া। উদাহরণ: users table-এ প্রতিটা ব্যবহারকারীর id আছে (1, 2, 3)। orders table-এ প্রতিটা অর্ডারের পাশে user_id ঘর থাকে — অর্ডারটা কার, সেটা ওই user_id বলেই দেয়। যেমন orders-এর একটা row: id 10, user_id 7, item \"বাস গেম\" — মানে ১০ নম্বর অর্ডারটা ৭ নম্বর ব্যবহারকারীর। এই user_id-ই foreign key, কারণ এটা অন্য table-এর primary key-এর দিকে ইশারা করে। সুবিধা: ব্যবহারকারীর নাম এক জায়গাতেই থাকে, অর্ডারে শুধু নম্বরটা থাকে — নাম বদলালে সব অর্ডারে আপনাআপনি ঠিক নাম দেখায়, বারবার লিখতে হয় না।",
+      "answer_en": "The way to connect two tables is a foreign key: keeping one table's row id inside another table. Example: the users table has an id for every user (1, 2, 3). The orders table has a user_id column beside every order — that user_id says whose order it is. For example, one orders row: id 10, user_id 7, item \"Bus Game\" — meaning order number 10 belongs to user number 7. This user_id is the foreign key, because it points at another table's primary key. The advantage: the user's name lives in only one place and the order keeps just the number — if the name changes, every order shows the right name automatically, with no rewriting."
+    },
+    {
+      "category": "কোডিং API ও ডেটাবেস",
+      "lesson": 34,
+      "question": "API pagination কী, limit আর offset দিয়ে বড় list ভাগে ভাগে আনি কিভাবে?",
+      "phrasings": [
+        "API pagination কী, limit আর offset দিয়ে বড় list ভাগে ভাগে আনি কিভাবে?",
+        "api pagination limit আর offset দিয়ে বড় list",
+        "api pagination limit offset boro list bhage bhage ana",
+        "api pagination limit offset fetch big list in pages",
+        "একবারে সব না এনে পৃষ্ঠা ধরে তথ্য আনা api"
+      ],
+      "answer_bn": "তালিকা বড় হলে একবারে সব পাঠানো ধীর আর ভারী — ১০,০০০ ভিডিও একসাথে পাঠালে ফোনও আটকে যাবে, নেটও খরচ হবে। Pagination মানে তালিকাটা পৃষ্ঠা ধরে ধরে আনা। দুটো সংখ্যা দিয়ে হয়: limit মানে একবারে কয়টা, offset মানে কয়টা বাদ দিয়ে শুরু। উদাহরণ: GET /videos?limit=20&offset=0 মানে প্রথম ২০টা; পরের পৃষ্ঠা GET /videos?limit=20&offset=20 মানে ২০টা বাদ দিয়ে পরের ২০টা। ব্যবহারকারী নিচে স্ক্রল করলেই পরের পৃষ্ঠা আনা হয় — YouTube বা Facebook-এর ফিড এভাবেই চলে। আরেকটা ধরন cursor pagination, যেখানে শেষ দেখা জিনিসের id ধরে পরেরগুলো আনা হয়; তালিকা মাঝখানে বদলালেও এতে জিনিস বাদ পড়ে না বা দুবার আসে না।",
+      "answer_en": "When a list is big, sending everything at once is slow and heavy — sending 10,000 videos together would freeze the phone and waste data. Pagination means bringing the list page by page. It uses two numbers: limit means how many at a time, offset means how many to skip before starting. Example: GET /videos?limit=20&offset=0 means the first 20; the next page, GET /videos?limit=20&offset=20, means skip 20 and give the next 20. As the user scrolls down, the next page is fetched — YouTube and Facebook feeds work exactly this way. Another kind is cursor pagination, where the id of the last seen item is used to fetch the next ones; even if the list changes in the middle, nothing is skipped or shown twice."
+    },
+    {
+      "category": "কোডিং API ও ডেটাবেস",
+      "lesson": 34,
+      "question": "SQL SELECT দিয়ে WHERE ORDER BY LIMIT ব্যবহার করে দরকারি row আনি কিভাবে?",
+      "phrasings": [
+        "SQL SELECT দিয়ে WHERE ORDER BY LIMIT ব্যবহার করে দরকারি row আনি কিভাবে?",
+        "sql select where order by limit দরকারি row আনা",
+        "sql select where order by limit dorkari row ana",
+        "sql select where order by limit fetch needed rows",
+        "শর্ত দিয়ে সাজিয়ে সীমিত সংখ্যক সারি আনা sql"
+      ],
+      "answer_bn": "ডেটাবেস থেকে তথ্য আনার নির্দেশ হলো SELECT। তিনটা অংশ সবচেয়ে বেশি লাগে: WHERE দিয়ে শর্ত (কোন row গুলো চাই), ORDER BY দিয়ে সাজানো (কোন ক্রমে), LIMIT দিয়ে সংখ্যা (কয়টা)। ছোট উদাহরণ: SELECT name, score FROM players WHERE score > 100 ORDER BY score DESC LIMIT 10; — মানে players table থেকে নাম আর স্কোর আনো, শুধু যাদের স্কোর ১০০-এর বেশি, স্কোর বড় থেকে ছোট সাজিয়ে, প্রথম ১০টা। এটাই leaderboard বানানোর মূল query। মনে রাখো ক্রমটা: SELECT কোন ঘর, FROM কোন table, WHERE শর্ত, ORDER BY সাজানো, LIMIT কয়টা। ব্যবহারকারীর লেখা WHERE-এ বসালে parameterized query ব্যবহার করবে — সেটা আগের পাঠে শিখেছো, SQL injection ঠেকাতে।",
+      "answer_en": "SELECT is the instruction for fetching information from a database. Three parts are used most: WHERE for the condition (which rows), ORDER BY for sorting (in what order), and LIMIT for the count (how many). A small example: SELECT name, score FROM players WHERE score > 100 ORDER BY score DESC LIMIT 10; — meaning bring name and score from the players table, only those with score above 100, sorted from biggest score to smallest, the first 10. This is the core query for making a leaderboard. Remember the order: SELECT which columns, FROM which table, WHERE the condition, ORDER BY the sorting, LIMIT how many. When user text goes into WHERE, use a parameterized query — you learned that in an earlier lesson, to stop SQL injection."
+    },
+    {
+      "category": "কোডিং API ও ডেটাবেস",
+      "lesson": 34,
+      "question": "SQL INSERT UPDATE DELETE কিভাবে লিখি, UPDATE/DELETE-এ WHERE না দিলে কী বিপদ?",
+      "phrasings": [
+        "SQL INSERT UPDATE DELETE কিভাবে লিখি, UPDATE/DELETE-এ WHERE না দিলে কী বিপদ?",
+        "sql insert update delete where না দিলে বিপদ সব row",
+        "sql insert update delete where na dile bipod sob row",
+        "sql insert update delete danger without where clause",
+        "where ছাড়া update delete করলে সব সারি বদলে মুছে যাওয়া"
+      ],
+      "answer_bn": "তিনটা নির্দেশ তথ্য বদলায়: INSERT নতুন row যোগ করে — INSERT INTO players (name, score) VALUES (\"Rafi\", 250); UPDATE আগের row বদলায় — UPDATE players SET score = 300 WHERE id = 7; DELETE row মোছে — DELETE FROM players WHERE id = 7;। সবচেয়ে বড় বিপদ: UPDATE বা DELETE-এ WHERE না দিলে নির্দেশটা সব row-এর উপর চলবে! UPDATE players SET score = 0; লিখলে সবার স্কোর ০ হয়ে যাবে, আর DELETE FROM players; লিখলে পুরো table খালি। তাই নিয়ম: UPDATE/DELETE লেখার আগে WHERE অংশটা আগে ভাবো, আর চালানোর আগে একই WHERE দিয়ে SELECT করে দেখে নাও ঠিক কোন row গুলো বদলাবে। ভুল হয়ে গেলে ফেরত আনা কঠিন — backup থাকলে তবেই বাঁচা যায়।",
+      "answer_en": "Three instructions change information: INSERT adds a new row — INSERT INTO players (name, score) VALUES (\"Rafi\", 250); UPDATE changes an existing row — UPDATE players SET score = 300 WHERE id = 7; DELETE removes a row — DELETE FROM players WHERE id = 7;. The biggest danger: if UPDATE or DELETE has no WHERE, the instruction runs on every row! UPDATE players SET score = 0; sets everyone's score to 0, and DELETE FROM players; empties the whole table. So the rule: before writing UPDATE or DELETE, think of the WHERE part first, and before running it, SELECT with the same WHERE to see exactly which rows will change. Once the mistake runs, undoing it is hard — only a backup can save you."
+    },
+    {
+      "category": "কোডিং API ও ডেটাবেস",
+      "lesson": 34,
+      "question": "Database index কেন খোঁজা দ্রুত করে, কিন্তু লেখা ধীর আর জায়গা বেশি লাগে কেন?",
+      "phrasings": [
+        "Database index কেন খোঁজা দ্রুত করে, কিন্তু লেখা ধীর আর জায়গা বেশি লাগে কেন?",
+        "database index কেন খোঁজা দ্রুত করে",
+        "database index khoja druto lekha dhir jayga beshi",
+        "database index faster search slower writes more space",
+        "সূচিপত্রের মতো index দিয়ে তথ্য তাড়াতাড়ি পাওয়া"
+      ],
+      "answer_bn": "Index হলো ডেটাবেসের সূচিপত্র — বইয়ের শেষে যেমন শব্দ দেখে পৃষ্ঠা নম্বর পাওয়া যায়, index থাকলে ডেটাবেস পুরো table না ঘেঁটে সরাসরি ঠিক row-তে পৌঁছে যায়। যেমন email দিয়ে ব্যবহারকারী খুঁজতে হলে email ঘরে index দিলে লাখ লাখ row-এর মধ্যেও খোঁজা মুহূর্তে হয়। কিন্তু এর খরচও আছে, যাকে বলে trade-off (একদিকে লাভ, অন্যদিকে ক্ষতি): প্রতিবার INSERT বা UPDATE হলে index-টাও হালনাগাদ করতে হয়, তাই লেখা একটু ধীর হয়; আর index নিজে আলাদা জায়গা নেয়, ফলে ডেটাবেস বড় হয়। তাই সব ঘরে index নয় — যে ঘর দিয়ে বারবার খোঁজা বা সাজানো হয়, শুধু সেখানেই index দাও।",
+      "answer_en": "An index is the database's table of contents — just as a book's index gives the page number for a word, with an index the database reaches the right row directly instead of scanning the whole table. For example, if users are looked up by email, an index on the email column makes the search instant even among lakhs of rows. But it has a cost, called a trade-off (gain on one side, loss on the other): every INSERT or UPDATE must also update the index, so writing becomes a little slower; and the index itself takes extra space, making the database bigger. So do not index every column — only the columns searched or sorted by again and again."
+    },
+    {
+      "category": "কোডিং API ও ডেটাবেস",
+      "lesson": 34,
+      "question": "API versioning-এ /api/v1/ কেন রাখা হয়, পুরনো app না ভেঙে নতুন version আনি কিভাবে?",
+      "phrasings": [
+        "API versioning-এ /api/v1/ কেন রাখা হয়, পুরনো app না ভেঙে নতুন version আনি কিভাবে?",
+        "api versioning api v1 পুরনো app না ভেঙে নতুন version",
+        "api versioning api v1 purono app na bhenge notun version",
+        "api versioning v1 v2 old app backward compatibility",
+        "ঠিকানায় সংস্করণ নম্বর রাখলে পুরনো অ্যাপ চলতে থাকে"
+      ],
+      "answer_bn": "API বদলালে পুরনো app ভেঙে যেতে পারে — যেমন উত্তর থেকে একটা ঘর সরিয়ে দিলে পুরনো app সেই ঘর খুঁজে না পেয়ে crash করবে। তাই ঠিকানায় version নম্বর রাখা হয়: /api/v1/videos মানে প্রথম সংস্করণ। বড় বদল আনতে হলে নতুন ঠিকানা /api/v2/videos বানাও, আর পুরনো v1 চালু রাখো — পুরনো app v1 দিয়েই চলতে থাকবে, নতুন app v2 ব্যবহার করবে। একে বলে backward compatibility: নতুন ব্যবস্থা পুরনোর সাথে মানিয়ে চলতে পারে। ছোট বদল (নতুন ঘর যোগ করা) সাধারণত একই version-এ করা যায়, কারণ পুরনো app বাড়তি ঘর উপেক্ষা করে। কিন্তু ঘর মোছা, নাম বদলানো বা অর্থ বদলানো — এসব বড় বদলে নতুন version-ই নিরাপদ।",
+      "answer_en": "Changing an API can break old apps — for example, if a field is removed from the response, an old app looking for that field may crash. That is why a version number is kept in the address: /api/v1/videos means the first version. To bring a big change, make a new address /api/v2/videos and keep the old v1 running — old apps keep working through v1, new apps use v2. This is called backward compatibility: the new system can still work along with the old. Small changes (adding a new field) can usually stay in the same version, because old apps ignore the extra field. But removing a field, renaming it, or changing its meaning — for such big changes, a new version is the safe way."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 34,
+      "question": "SSRF থেকে নিজের server রক্ষা করি কিভাবে, user-এর দেওয়া URL allowlist ছাড়া খুলবো না কেন?",
+      "phrasings": [
+        "SSRF থেকে নিজের server রক্ষা করি কিভাবে, user-এর দেওয়া URL allowlist ছাড়া খুলবো না কেন?",
+        "ssrf থেকে নিজের server রক্ষা করি কিভাবে",
+        "ssrf rokkha server user deoa url allowlist chara noy",
+        "prevent ssrf server must not open user supplied url allowlist",
+        "সার্ভারকে দিয়ে ভেতরের ঠিকানা খোলানোর ফাঁদ ঠেকানো"
+      ],
+      "answer_bn": "কিছু অ্যাপে ব্যবহারকারী একটা URL দেয় আর server সেটা খুলে তথ্য আনে — যেমন ছবির লিংক দিলে server ছবিটা নামিয়ে রাখে। SSRF ফাঁদ হলো: আক্রমণকারী বাইরের ঠিকানার বদলে server-এর ভেতরের ঠিকানা দেয় (যেমন নিজের নেটওয়ার্কের গোপন সার্ভিস), আর server নিজেই সেই গোপন জায়গায় ঢুকে তথ্য এনে দেয় — বাইরে থেকে যেখানে ঢোকা যেত না। নিজের server রক্ষার নিয়ম: ব্যবহারকারীর দেওয়া যেকোনো URL server খুলবে না — শুধু allowlist-এ থাকা নির্দিষ্ট ঠিকানা (যেমন শুধু নির্দিষ্ট কিছু domain) খুলবে। তার সাথে ভেতরের/ব্যক্তিগত IP ঠিকানা সবসময় বাতিল করো, আর redirect হয়ে ঠিকানা বদলে গেলেও আবার যাচাই করো। সহজ মনে রাখো: server-এর হাতে অচেনা ঠিকানা তুলে দেওয়া মানে নিজের ঘরের ভেতরে অচেনা লোককে ঘুরতে দেওয়া।",
+      "answer_en": "In some apps the user gives a URL and the server opens it to fetch information — such as an image link that the server downloads and stores. The SSRF trap is this: instead of an outside address, the attacker gives an address inside the server's own network (such as a private internal service), and the server itself walks into that secret place and brings back information — somewhere that could not be reached from outside. The rule for protecting your own server: the server must not open just any URL the user gives — only specific addresses on an allowlist (such as only certain domains). Along with that, always reject internal/private IP addresses, and check again if a redirect changes the address. Remember it simply: handing an unknown address to your server means letting a stranger wander inside your own house."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 34,
+      "question": "Idempotency key আর atomic transaction দিয়ে একই top-up দুবার যোগ হওয়া ঠেকাই কিভাবে?",
+      "phrasings": [
+        "Idempotency key আর atomic transaction দিয়ে একই top-up দুবার যোগ হওয়া ঠেকাই কিভাবে?",
+        "idempotency key atomic transaction একই top-up দুবার যোগ ঠেকানো",
+        "idempotency key atomic transaction eki top-up dubar jog thekano",
+        "idempotency key atomic transaction prevent double top-up credit",
+        "নেট আটকে আবার পাঠালে diamond দুবার না বাড়া"
+      ],
+      "answer_bn": "নেট আটকে গেলে app একই অনুরোধ দুবার পাঠাতে পারে — যেমন top-up-এর অনুরোধ server-এ পৌঁছেছে, কিন্তু উত্তর আসার আগেই নেট কেটে গেল, app আবার পাঠালো। রক্ষা না থাকলে diamond দুবার যোগ হয়ে যাবে। দুটো ব্যবস্থা একসাথে কাজ করে। এক, idempotency key: প্রতিটা অনুরোধের সাথে একটা আলাদা চাবি (যেমন order নম্বর) থাকে; server মনে রাখে কোন চাবির কাজ হয়ে গেছে — একই চাবি আবার এলে নতুন করে যোগ না করে আগের ফলটাই ফেরত দেয়। দুই, atomic transaction: টাকা কাটা আর diamond যোগ করা একসাথে হয় — দুটোই সফল হবে, নয়তো একটাও নয়; মাঝপথে server বন্ধ হলেও অর্ধেক কাজ জমে থাকে না। নিজের game/app-এ এই দুটো রাখলেই দ্বিগুণ যোগ হওয়ার ভয় থাকে না।",
+      "answer_en": "When the network stalls, an app may send the same request twice — for example, a top-up request reached the server but the network cut before the reply arrived, so the app sent it again. Without protection, the diamonds get added twice. Two measures work together. One, the idempotency key: each request carries a unique key (such as an order number); the server remembers which keys are already done — if the same key arrives again, it returns the previous result instead of adding again. Two, the atomic transaction: taking the money and adding the diamonds happen together — both succeed, or neither does; even if the server stops midway, no half-finished work is left behind. Keeping these two in your own game or app removes the fear of double credit."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 34,
+      "question": "Login করা user-এর private data cache করা যাবে না কেন, Cache-Control no-store কেন দেবো?",
+      "phrasings": [
+        "Login করা user-এর private data cache করা যাবে না কেন, Cache-Control no-store কেন দেবো?",
+        "private data cache করা যাবে না কেন cache control no store",
+        "private data cache noy cache-control no-store login user",
+        "never cache private data cache-control no-store logged in user",
+        "ব্যক্তিগত তথ্য জমা রাখলে অন্যের কাছে যাওয়ার ঝুঁকি"
+      ],
+      "answer_bn": "Cache মানে উত্তর জমা রেখে পরের বার জমা থেকেই দেখানো — সবার জন্য একই তথ্যে (যেমন হোম পেজের ছবি) এটা দ্রুত আর নিরাপদ। কিন্তু login করা ব্যবহারকারীর ব্যক্তিগত তথ্য — তার profile, balance, message — cache করলে বিপদ: জমা উত্তরটা ভুল করে অন্য ব্যবহারকারীকে দেখিয়ে দেওয়া হতে পারে, তখন একজন অন্যের ব্যক্তিগত তথ্য দেখে ফেলবে। রক্ষার উপায়: ব্যক্তিগত তথ্যের উত্তরে header-এ লিখে দাও Cache-Control: no-store — মানে \"এই উত্তর কোথাও জমা রেখো না\"। ব্রাউজার আর মাঝখানের cache সার্ভার দুটোই এই নির্দেশ মানে। নিয়ম সহজ: সবার তথ্য cache করা যায়, একজনের ব্যক্তিগত তথ্য কখনো নয়।",
+      "answer_en": "Caching means storing a response and showing the stored copy next time — for information that is the same for everyone (such as a home page image) this is fast and safe. But caching a logged-in user's private information — their profile, balance, messages — is dangerous: the stored response may be shown to a different user by mistake, and then one person sees another's private information. The protection: on responses with private information, write the header Cache-Control: no-store — meaning \"do not store this response anywhere\". Both the browser and cache servers in between obey this instruction. The rule is simple: everyone's information may be cached; one person's private information, never."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 34,
+      "question": "নিজের domain-এর email ভুয়া রোধে SPF DKIM DMARC কী করে, সহজ ভাষায়?",
+      "phrasings": [
+        "নিজের domain-এর email ভুয়া রোধে SPF DKIM DMARC কী করে, সহজ ভাষায়?",
+        "spf dkim dmarc নিজের domain email ভুয়া রোধ",
+        "spf dkim dmarc nijer domain email bhua rodh",
+        "spf dkim dmarc stop fake email from my domain",
+        "আমার নামে ভুয়া ইমেইল পাঠানো ঠেকানোর তিন ব্যবস্থা"
+      ],
+      "answer_bn": "যে কেউ তোমার domain-এর নামে ভুয়া email পাঠাতে পারে — যেমন support@তোমার-domain সেজে ব্যবহারকারীদের ঠকানো। তিনটা ব্যবস্থা মিলে এটা ঠেকায়, তিনটাই domain-এর DNS-এ লিখে রাখতে হয়। SPF বলে দেয় কোন কোন server তোমার domain-এর হয়ে email পাঠাতে পারবে — তালিকার বাইরের server থেকে এলে সন্দেহ। DKIM হলো email-এর গায়ে ডিজিটাল সিল: আসল server প্রতিটা email-এ একটা signature বসিয়ে দেয়, পাওয়ার দিক সেটা মিলিয়ে দেখে email-টা পথে বদলায়নি আর আসল জায়গা থেকেই এসেছে। DMARC হলো নিয়ম: SPF বা DKIM মিল না খেলে email-টা ফেলে দাও বা spam-এ পাঠাও, আর আমাকে রিপোর্ট পাঠাও কারা ভুয়া পাঠাচ্ছে। সহজ মনে রাখো: SPF = কে পাঠাতে পারবে, DKIM = সিল মিললো কিনা, DMARC = না মিললে কী হবে।",
+      "answer_en": "Anyone can send fake email in your domain's name — such as pretending to be support@your-domain to cheat your users. Three measures together stop this, and all three are written in the domain's DNS. SPF says which servers are allowed to send email for your domain — mail from a server outside the list is suspicious. DKIM is a digital seal on the email: the real server puts a signature on every email, and the receiving side checks it to confirm the email was not changed on the way and truly came from the real place. DMARC is the rule: if SPF or DKIM does not match, reject the email or send it to spam, and send me a report of who is sending fakes. Remember it simply: SPF = who may send, DKIM = does the seal match, DMARC = what happens if it does not."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 34,
+      "question": "App/APK-র ভেতরে রাখা secret আসলে secret নয় কেন, আসল নিয়ম server-এ কেন রাখতে হয়?",
+      "phrasings": [
+        "App/APK-র ভেতরে রাখা secret আসলে secret নয় কেন, আসল নিয়ম server-এ কেন রাখতে হয়?",
+        "app apk ভেতরে secret আসলে secret নয় server নিয়ম",
+        "app apk bhetore secret asole secret noy server niyom",
+        "secret inside app apk is not secret keep rules on server",
+        "অ্যাপের ভেতরের গোপন চাবি যে কেউ বের করতে পারে"
+      ],
+      "answer_bn": "App বা APK ব্যবহারকারীর ফোনে থাকে — মানে ফাইলটা তার হাতেই আছে। ভেতরে কোনো secret key বা গোপন নিয়ম রাখলে যে কেউ ফাইলটা খুলে সেটা বের করে ফেলতে পারে; লুকিয়ে রাখা (obfuscation) শুধু একটু সময় বাড়ায়, থামায় না। তাই নিয়ম: আসল গোপন জিনিস আর আসল সিদ্ধান্ত server-এ রাখো। যেমন diamond যোগ হবে কিনা, দাম কত, কে admin — এসব server ঠিক করবে, app শুধু অনুরোধ পাঠাবে আর ফল দেখাবে। App-এর ভেতরে রাখা যায় শুধু এমন জিনিস যা ফাঁস হলেও ক্ষতি নেই — যেমন প্রকাশ্য পরিচয় নম্বর। সহজ মনে রাখো: ফোনে যা আছে তা ব্যবহারকারীর, server-এ যা আছে তা তোমার।",
+      "answer_en": "An app or APK lives on the user's phone — meaning the file itself is in their hands. If a secret key or a hidden rule is kept inside it, anyone can open the file and pull it out; hiding it (obfuscation) only adds a little time, it does not stop anyone. So the rule: keep real secrets and real decisions on the server. For example, whether diamonds get added, what the price is, who is an admin — the server decides these; the app only sends the request and shows the result. Only things that cause no harm if leaked may live inside the app — such as a public identity number. Remember it simply: what is on the phone belongs to the user; what is on the server belongs to you."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 34,
+      "question": "Subdomain takeover থেকে রক্ষা পেতে ব্যবহার না করা subdomain-এর DNS record মুছতে হয় কেন?",
+      "phrasings": [
+        "Subdomain takeover থেকে রক্ষা পেতে ব্যবহার না করা subdomain-এর DNS record মুছতে হয় কেন?",
+        "subdomain takeover রক্ষা ব্যবহার না করা dns record মোছা",
+        "subdomain takeover rokkha bebohar na kora dns record mochha",
+        "prevent subdomain takeover delete unused dns record",
+        "ফেলে রাখা subdomain অন্যে দখল করে নেওয়ার ঝুঁকি"
+      ],
+      "answer_bn": "ধরো তোমার একটা subdomain ছিল old.তোমার-domain, যেটা বাইরের একটা সার্ভিসের দিকে ইশারা করতো (DNS record)। সার্ভিসটা বন্ধ করে দিলে কিন্তু DNS record-টা ফেলে রাখলে, ওই ঠিকানাটা খালি পড়ে থাকে — আক্রমণকারী একই নামে ওই সার্ভিসে নিজের অ্যাকাউন্ট খুলে ঠিকানাটা দখল করে নিতে পারে। তখন old.তোমার-domain খুললে আক্রমণকারীর পেজ আসবে, কিন্তু ঠিকানায় তোমার domain-এর নাম — ব্যবহারকারী বিশ্বাস করে password বা তথ্য দিয়ে ফেলতে পারে। একে বলে subdomain takeover। রক্ষা সহজ: যে subdomain আর ব্যবহার করো না, তার DNS record মুছে ফেলো; আর মাঝে মাঝে নিজের সব subdomain-এর তালিকা দেখে নাও কোনটা কোথায় ইশারা করছে। ফেলে রাখা ঠিকানা মানেই অন্যের দখলের সুযোগ।",
+      "answer_en": "Suppose you had a subdomain, old.your-domain, pointing to an outside service (a DNS record). If you shut down that service but leave the DNS record behind, the address sits empty — an attacker can open their own account on that service under the same name and take over the address. Then opening old.your-domain shows the attacker's page, but the address carries your domain's name — users may trust it and hand over passwords or information. This is called subdomain takeover. The protection is simple: delete the DNS record of any subdomain you no longer use, and from time to time review your list of subdomains to see where each one points. An abandoned address is an invitation for someone else to take it."
     }
   ],
   "conversation": {

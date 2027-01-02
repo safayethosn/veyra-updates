@@ -1,8 +1,8 @@
 {
-  "version": "1.0.40",
-  "bundle": "bundle-1.0.40.html",
-  "sha256": "153ada39b05a89efdab5aeb3c58cfb9067cfdaec61330c623b75cda78e780a3e",
-  "size": 1232035,
-  "notes_en": "Server API Keys in Owner mode: Veyra's server-house is live, and Safayet can now create real server keys from the app (API Keys page, Owner mode only). He pastes the ADMIN_SECRET once (kept only on his phone, masked), creates a key with a name and daily limit, copies it once, and outside apps like his API key checker can call POST /api/chat with the Bearer veyra_ key. Server status with knowledge count, masked key list with usage, revoke, and a copyable calling example are included. Wrong secret shows a clear error. User mode shows none of this. Lessons (614 items), token plans, External AI, tools and everything else unchanged.",
-  "notes_bn": "Owner mode-এ সার্ভার API Key: Veyra-র সার্ভার-ঘর লাইভ, এখন অ্যাপ থেকেই আসল সার্ভার key বানানো যাবে (API Keys পর্দা, শুধু Owner mode-এ)। ADMIN_SECRET একবার বসালেই হবে (শুধু ফোনেই থাকবে, masked), নাম আর দৈনিক সীমা দিয়ে key বানিয়ে একবার কপি করলেই checker অ্যাপের মতো বাইরের অ্যাপ Bearer veyra_ key দিয়ে POST /api/chat-এ ডাকতে পারবে। সার্ভারের অবস্থা ও জ্ঞান সংখ্যা, masked key তালিকা ও ব্যবহার, revoke, আর কপি করার মতো ডাকার উদাহরণ আছে। ভুল secret-এ পরিষ্কার error দেখাবে। User mode-এ এসবের কিছুই দেখা যাবে না। পাঠ (৬১৪টা বিষয়), টোকেন প্ল্যান, বাইরের AI, টুলস আর বাকি সব আগের মতোই।"
+  "version": "1.0.41",
+  "bundle": "bundle-1.0.41.html",
+  "sha256": "ec00d01f7c29a2bc715d747e56bba3d9da7f8a9b273c130d5d7595a1c846dd05",
+  "size": 1262852,
+  "notes_en": "Lesson 34 (626 items): API & database — foreign keys, pagination, SQL SELECT/INSERT/UPDATE/DELETE, database index trade-offs, API versioning — plus defensive safety: SSRF allowlists, idempotency keys with atomic transactions, Cache-Control no-store for private data, SPF/DKIM/DMARC, why secrets inside an APK are not secret, and subdomain takeover protection. Quiz Level 34 added. Also includes the Server API Keys from 1.0.40 (Owner mode only): create real server keys from the app, masked list with usage, revoke, calling example. User mode, token plans, External AI, tools and everything else unchanged.",
+  "notes_bn": "Lesson 34 (৬২৬টা বিষয়): API ও ডেটাবেস — foreign key, pagination, SQL SELECT/INSERT/UPDATE/DELETE, database index-এর সুবিধা-অসুবিধা, API versioning — সাথে রক্ষামূলক নিরাপত্তা: SSRF allowlist, idempotency key ও atomic transaction, ব্যক্তিগত তথ্যে Cache-Control no-store, SPF/DKIM/DMARC, APK-র ভেতরের secret কেন secret নয়, আর subdomain takeover রক্ষা। Quiz Level 34 যোগ হয়েছে। সাথে 1.0.40-এর Server API Keys-ও আছে (শুধু Owner mode-এ): অ্যাপ থেকেই আসল সার্ভার key বানানো, masked তালিকা ও ব্যবহার, revoke, ডাকার উদাহরণ। User mode, টোকেন প্ল্যান, বাইরের AI, টুলস আর বাকি সব আগের মতোই।"
 }
