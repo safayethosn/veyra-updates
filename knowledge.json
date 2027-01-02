@@ -1,9 +1,9 @@
 {
   "name": "Veyra AI knowledge base",
   "company": "Qeyora",
-  "bundle_version": "1.0.38",
-  "total_items": 602,
-  "total_phrasings": 2740,
+  "bundle_version": "1.0.39",
+  "total_items": 614,
+  "total_phrasings": 2800,
   "lesson1_items": 122,
   "lesson2_items": 120,
   "lesson3_items": 12,
@@ -36,6 +36,7 @@
   "lesson30_items": 12,
   "lesson31_items": 12,
   "lesson32_items": 12,
+  "lesson33_items": 12,
   "categories": [
     {
       "category": "পরিচয় ও ভদ্রতা",
@@ -103,7 +104,7 @@
     },
     {
       "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
-      "count": 78
+      "count": 84
     },
     {
       "category": "কোডিং CSS",
@@ -123,7 +124,7 @@
     },
     {
       "category": "কোডিং অ্যাপ ও ওয়েব",
-      "count": 6
+      "count": 12
     }
   ],
   "items": [
@@ -8284,6 +8285,174 @@
       ],
       "answer_bn": "Session id হলো login-এর পর সার্ভারের দেওয়া পরিচয়-নম্বর, যা cookie-তে থাকে। বিপদটা হলো session fixation ফাঁদ: আক্রমণকারী আগে থেকে একটা session id ঠিক করে তোমাকে সেই id দিয়ে login করাতে পারলে, login-এর পরেও id-টা তার জানা থাকে — ফলে সে তোমার login করা অ্যাকাউন্টে ঢুকতে পারে। নিজের সাইট রক্ষার নিয়ম সহজ: login সফল হওয়ার সাথে সাথে পুরনো session id বাতিল করে একদম নতুন একটা id বানিয়ে দাও। তখন আগে থেকে ঠিক করা id অকেজো হয়ে যায়, আর নতুন id শুধু তোমার ব্রাউজারই জানে। একইভাবে password বদলানো বা বড় কোনো ক্ষমতার কাজের পরেও session নতুন করা ভালো অভ্যাস। মনে রাখো: login-এর আগের পরিচয় আর পরের পরিচয় এক থাকা উচিত নয়।",
       "answer_en": "A session id is the identity number the server gives after login, kept in a cookie. The danger is the session fixation trap: if an attacker fixes a session id in advance and gets you to log in with that id, the id stays known to them even after login — so they can enter your logged-in account. The rule for protecting your own site is simple: the moment login succeeds, throw away the old session id and create a completely new one. Then the pre-fixed id becomes useless, and only your browser knows the new id. Renewing the session after a password change or any powerful action is also a good habit. Remember: the identity before login and after login should never be the same."
+    },
+    {
+      "category": "কোডিং অ্যাপ ও ওয়েব",
+      "lesson": 33,
+      "question": "REST API-র method GET POST PUT PATCH DELETE কোনটা কখন ব্যবহার হয়?",
+      "phrasings": [
+        "REST API-র method GET POST PUT PATCH DELETE কোনটা কখন ব্যবহার হয়?",
+        "rest api method get post put patch delete কোনটা কখন",
+        "rest api method get post put patch delete konta kokhon",
+        "rest api methods get post put patch delete when to use",
+        "api অনুরোধের ধরন পড়া তৈরি বদলানো মোছা"
+      ],
+      "answer_bn": "REST API-তে প্রতিটা অনুরোধের একটা method থাকে, যা বলে কাজটা কী ধরনের। GET মানে পড়া/আনা: GET /videos মানে ভিডিওর তালিকা দাও, এতে কিছু বদলায় না। POST মানে নতুন তৈরি করা: POST /videos মানে নতুন ভিডিও যোগ করো। PUT মানে পুরোটা বদলে দেওয়া, PATCH মানে শুধু একটা অংশ বদলানো — যেমন শুধু ভিডিওর নাম বদলাতে PATCH। DELETE মানে মুছে ফেলা: DELETE /videos/5 মানে ৫ নম্বর ভিডিও মোছো। সহজ মনে রাখা: GET = দেখা, POST = বানানো, PUT/PATCH = বদলানো, DELETE = মোছা। ঠিক method ব্যবহার করলে সার্ভার আর অন্য প্রোগ্রামার দুজনেই সহজে বোঝে অনুরোধটা কী করতে চায়।",
+      "answer_en": "In a REST API every request has a method that says what kind of work it is. GET means read/fetch: GET /videos means give me the video list, and it changes nothing. POST means create something new: POST /videos means add a new video. PUT means replace the whole thing, PATCH means change only one part — such as PATCH to change only a video's title. DELETE means remove: DELETE /videos/5 means delete video number 5. An easy way to remember: GET = look, POST = make, PUT/PATCH = change, DELETE = remove. Using the right method lets both the server and other programmers understand easily what a request wants to do."
+    },
+    {
+      "category": "কোডিং অ্যাপ ও ওয়েব",
+      "lesson": 33,
+      "question": "fetch async await দিয়ে API থেকে ডেটা আনা, loading আর error দেখানো কিভাবে?",
+      "phrasings": [
+        "fetch async await দিয়ে API থেকে ডেটা আনা, loading আর error দেখানো কিভাবে?",
+        "fetch async await দিয়ে api থেকে ডেটা আনা loading error",
+        "fetch async await diye api theke data ana loading error",
+        "fetch data from api with async await loading error state",
+        "api ডেটা আসার আগে loading ব্যর্থ হলে error দেখানো"
+      ],
+      "answer_bn": "API থেকে ডেটা আনতে fetch() ব্যবহার হয়, আর ডেটা আসতে সময় লাগে বলে async/await দিয়ে অপেক্ষা করা হয়। ছোট উদাহরণ: async function loadVideos() { showLoading(); try { const res = await fetch(\"/api/videos\"); const data = await res.json(); showVideos(data); } catch { showError(\"ডেটা আনা যায়নি\"); } } — এখানে await মানে \"উত্তর না আসা পর্যন্ত এখানে থামো, কিন্তু পেজ আটকে রেখো না\"। দুটো অবস্থা দেখানো জরুরি: ডেটা আসার আগে loading (ঘূর্ণি বা \"লোড হচ্ছে...\" লেখা), যাতে ব্যবহারকারী বোঝে কাজ চলছে; আর ব্যর্থ হলে error বার্তা, যাতে পেজ ফাঁকা পড়ে না থাকে। try/catch দিয়ে error ধরলে নেট না থাকলেও অ্যাপ ভেঙে পড়ে না, সুন্দর করে জানিয়ে দেয়।",
+      "answer_en": "fetch() is used to bring data from an API, and because data takes time to arrive, async/await is used to wait for it. A small example: async function loadVideos() { showLoading(); try { const res = await fetch(\"/api/videos\"); const data = await res.json(); showVideos(data); } catch { showError(\"Could not load data\"); } } — here await means \"pause here until the answer arrives, but do not freeze the page\". Showing two states matters: loading before the data arrives (a spinner or \"Loading...\" text), so the user knows work is happening; and an error message if it fails, so the page does not sit blank. Catching the error with try/catch means even with no network the app does not break — it politely explains."
+    },
+    {
+      "category": "কোডিং অ্যাপ ও ওয়েব",
+      "lesson": 33,
+      "question": "CRUD মানে কী, Create Read Update Delete বাস্তবে কোথায় দেখা যায়?",
+      "phrasings": [
+        "CRUD মানে কী, Create Read Update Delete বাস্তবে কোথায় দেখা যায়?",
+        "crud মানে কী create read update delete",
+        "crud mane ki create read update delete bastobe",
+        "what is crud create read update delete example",
+        "তথ্য তৈরি পড়া বদলানো মোছা চার কাজ"
+      ],
+      "answer_bn": "CRUD হলো তথ্য নিয়ে করা চারটা মূল কাজের সংক্ষেপ: Create (তৈরি করা), Read (পড়া/দেখা), Update (বদলানো), Delete (মোছা)। প্রায় সব অ্যাপই এই চার কাজের উপর দাঁড়িয়ে। বাস্তব উদাহরণ — একটা নোট অ্যাপে: নতুন নোট লেখা = Create, নোটের তালিকা দেখা = Read, নোট ঠিক করা = Update, নোট মুছে ফেলা = Delete। YouTube-এও তাই: ভিডিও আপলোড Create, ভিডিও দেখা Read, নাম বদলানো Update, ভিডিও মোছা Delete। আগের পাঠের REST method-এর সাথে মিলিয়ে মনে রাখো: POST ≈ Create, GET ≈ Read, PUT/PATCH ≈ Update, DELETE ≈ Delete। নিজের অ্যাপ বানানোর সময় আগে ভাবো এই চার কাজের কোনটা কোনটা লাগবে — তাহলেই অ্যাপের গঠন পরিষ্কার হয়ে যায়।",
+      "answer_en": "CRUD is short for the four main things done with information: Create, Read, Update, Delete. Almost every app stands on these four actions. A real example — in a notes app: writing a new note = Create, seeing the list of notes = Read, fixing a note = Update, removing a note = Delete. YouTube is the same: uploading a video is Create, watching is Read, changing the title is Update, deleting the video is Delete. Match it with the REST methods from before: POST ≈ Create, GET ≈ Read, PUT/PATCH ≈ Update, DELETE ≈ Delete. When building your own app, first think which of these four actions it needs — the app's structure becomes clear at once."
+    },
+    {
+      "category": "কোডিং অ্যাপ ও ওয়েব",
+      "lesson": 33,
+      "question": "Database-এর table row column আর primary key কী?",
+      "phrasings": [
+        "Database-এর table row column আর primary key কী?",
+        "database table row column primary key কী",
+        "database table row column primary key ki",
+        "database table row column primary key explained",
+        "ডেটাবেসের টেবিল সারি কলাম প্রধান চাবি"
+      ],
+      "answer_bn": "ডেটাবেসে তথ্য থাকে table-এ — অনেকটা খাতার ছকের মতো। Table হলো এক ধরনের তথ্যের পুরো ছক, যেমন users table-এ সব ব্যবহারকারী। Column হলো ছকের একটা ঘরের ধরন, যেমন নাম, ইমেইল, স্কোর — প্রতিটা column এক ধরনের তথ্য রাখে। Row হলো একজনের পুরো তথ্যের সারি — একজন ব্যবহারকারীর নাম, ইমেইল, স্কোর মিলে একটা row। Primary key হলো প্রতিটা row-এর আলাদা পরিচয়-নম্বর, যেমন id = 1, 2, 3 — দুটো row-এর primary key কখনো এক হয় না, তাই এই নম্বর দিয়েই ঠিক row-টা খুঁজে পাওয়া যায়। উদাহরণ: users table-এ id 7 মানে ঠিক ওই একজন ব্যবহারকারী, নাম এক হলেও id আলাদা বলে গুলিয়ে যায় না।",
+      "answer_en": "In a database, information lives in tables — much like a chart in a notebook. A table is the whole chart for one kind of information, such as a users table holding all users. A column is one kind of box in the chart, such as name, email, score — each column holds one kind of information. A row is one person's complete line of information — one user's name, email and score together make one row. The primary key is each row's unique identity number, such as id = 1, 2, 3 — two rows never share the same primary key, so this number finds exactly the right row. Example: id 7 in the users table means exactly that one user; even if two names match, the different ids keep them from being mixed up."
+    },
+    {
+      "category": "কোডিং অ্যাপ ও ওয়েব",
+      "lesson": 33,
+      "question": "Reusable component function দিয়ে একই UI বারবার বানাই কিভাবে, যেমন card?",
+      "phrasings": [
+        "Reusable component function দিয়ে একই UI বারবার বানাই কিভাবে, যেমন card?",
+        "reusable component function দিয়ে একই ui বারবার card",
+        "reusable component function diye eki ui barbar card banano",
+        "reusable component function make card ui again and again",
+        "একই নকশার কার্ড অনেকগুলো function দিয়ে বানানো"
+      ],
+      "answer_bn": "একই নকশার UI অনেক জায়গায় লাগলে প্রতিবার হাতে লেখা বোকামি — একটা component function বানিয়ে বারবার ডাকলেই হয়। Component function হলো এমন function যা তথ্য নিয়ে তৈরি UI ফেরত দেয়। ছোট উদাহরণ: function videoCard(title, views) { return `<div class=\"card\"><h3>${title}</h3><p>${views} views</p></div>`; } — তারপর videoCard(\"বাস গেম\", 1200) আর videoCard(\"ভূতের গল্প\", 850) ডাকলেই একই নকশার দুটো আলাদা কার্ড তৈরি। সুবিধা দুটো: কোড ছোট থাকে, আর নকশা বদলাতে হলে শুধু function-এর ভেতরটা এক জায়গায় বদলালেই সব কার্ড বদলে যায়। ভিডিও তালিকা, পণ্যের কার্ড, খেলোয়াড়ের প্রোফাইল — যেখানে একই নকশা বারবার, সেখানেই component।",
+      "answer_en": "When the same UI design is needed in many places, writing it by hand every time is wasteful — make one component function and call it again and again. A component function takes information and returns finished UI. A small example: function videoCard(title, views) { return `<div class=\"card\"><h3>${title}</h3><p>${views} views</p></div>`; } — then calling videoCard(\"Bus Game\", 1200) and videoCard(\"Ghost Story\", 850) makes two different cards with the same design. Two advantages: the code stays short, and to change the design you edit inside the function in one place and every card changes. Video lists, product cards, player profiles — wherever the same design repeats, a component belongs there."
+    },
+    {
+      "category": "কোডিং অ্যাপ ও ওয়েব",
+      "lesson": 33,
+      "question": "Search/filter করে list render করি কিভাবে, ছোট কোডসহ?",
+      "phrasings": [
+        "Search/filter করে list render করি কিভাবে, ছোট কোডসহ?",
+        "search filter করে list render করা কোড",
+        "search filter kore list render kori kivabe code",
+        "search and filter a list and render it code",
+        "খোঁজার লেখা অনুযায়ী তালিকা ছেঁকে দেখানো"
+      ],
+      "answer_bn": "বড় তালিকায় খোঁজার ব্যবস্থা তিন ধাপে হয়: ব্যবহারকারীর লেখা নেওয়া, তালিকা ছাঁকা (filter), ছাঁকা ফল পেজে দেখানো (render)। ছোট উদাহরণ: const games = [\"বাস গেম\", \"ভূতের গল্প\", \"ব্যাটল রয়্যাল\"]; function search(word) { const found = games.filter(g => g.includes(word)); listEl.innerHTML = found.map(g => `<li>${g}</li>`).join(\"\"); } — এখানে filter শুধু মিলে যাওয়া নামগুলো রাখে, map প্রতিটাকে <li> বানায়, join সেগুলো জোড়া দেয়। খোঁজার ঘরে টাইপ হলেই search() ডাকলে তালিকা সাথে সাথে বদলে যায়। দুটো খেয়াল: খোঁজা খালি থাকলে পুরো তালিকা দেখাও, আর কিছু না মিললে \"কিছু পাওয়া যায়নি\" লিখে দাও — ফাঁকা পেজ দেখালে ব্যবহারকারী ভাববে অ্যাপ ভেঙেছে।",
+      "answer_en": "Searching a big list takes three steps: take what the user typed, filter the list, and render the filtered result on the page. A small example: const games = [\"Bus Game\", \"Ghost Story\", \"Battle Royale\"]; function search(word) { const found = games.filter(g => g.includes(word)); listEl.innerHTML = found.map(g => `<li>${g}</li>`).join(\"\"); } — here filter keeps only the matching names, map turns each into an <li>, and join sticks them together. Calling search() as the user types in the search box makes the list change instantly. Two things to watch: when the search is empty, show the whole list; and when nothing matches, write \"Nothing found\" — a blank page makes the user think the app is broken."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 33,
+      "question": "Open redirect থেকে নিজের সাইট রক্ষা করি কিভাবে, redirect URL allowlist দিয়ে যাচাই কেন?",
+      "phrasings": [
+        "Open redirect থেকে নিজের সাইট রক্ষা করি কিভাবে, redirect URL allowlist দিয়ে যাচাই কেন?",
+        "open redirect থেকে রক্ষা redirect url allowlist যাচাই",
+        "open redirect theke rokkha redirect url allowlist jachai",
+        "prevent open redirect validate redirect url allowlist",
+        "লগইনের পর অন্য সাইটে পাঠানোর ফাঁদ ঠেকানো"
+      ],
+      "answer_bn": "অনেক সাইটে login-এর পর ব্যবহারকারীকে একটা ঠিকানায় পাঠানো হয়, যেমন ?next=/dashboard। Open redirect ফাঁদ হলো: আক্রমণকারী লিংকে next-এর জায়গায় নিজের ভুয়া সাইটের ঠিকানা বসিয়ে দেয় — তুমি আসল সাইটে login করে সাথে সাথে ভুয়া সাইটে পৌঁছে যাও, আর ভাবো এটাই আসল সাইট, ফলে আবার password দিতে পারো। নিজের সাইট রক্ষার উপায়: redirect ঠিকানা কখনো হুবহু বিশ্বাস করবে না — allowlist দিয়ে যাচাই করো, মানে আগে থেকে ঠিক করা নিরাপদ ঠিকানার তালিকায় থাকলেই শুধু সেখানে পাঠাও, না থাকলে নিজের হোম পেজে পাঠাও। সবচেয়ে সহজ নিয়ম: শুধু নিজের সাইটের ভেতরের পথ (/ দিয়ে শুরু) গ্রহণ করো, বাইরের পুরো ঠিকানা (https://অন্য-সাইট) কখনো নয়।",
+      "answer_en": "Many sites send the user to an address after login, such as ?next=/dashboard. The open redirect trap is this: an attacker puts their own fake site's address in place of next in a link — you log in on the real site and land instantly on the fake site, think it is still the real site, and may type your password again. The way to protect your own site: never trust a redirect address as given — validate it with an allowlist, meaning only send the user there if the address is on your pre-decided list of safe addresses; otherwise send them to your own home page. The simplest rule: accept only paths inside your own site (starting with /), never a full outside address (https://another-site)."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 33,
+      "question": "Client থেকে আসা price বা role বিশ্বাস করা যাবে না কেন, server-এ হিসাব/যাচাই কেন জরুরি?",
+      "phrasings": [
+        "Client থেকে আসা price বা role বিশ্বাস করা যাবে না কেন, server-এ হিসাব/যাচাই কেন জরুরি?",
+        "client থেকে আসা price role বিশ্বাস না করা server যাচাই",
+        "client theke asa price role biswas na kora server jachai",
+        "never trust price or role from client check on server mass assignment",
+        "দাম আর অধিকার ব্রাউজার থেকে এলে বদলে দেওয়ার ঝুঁকি"
+      ],
+      "answer_bn": "ব্রাউজার থেকে যা আসে, ব্যবহারকারী তা বদলে দিতে পারে — তাই price (দাম) বা role (অধিকার, যেমন admin কিনা) client থেকে এলে বিশ্বাস করা যাবে না। উদাহরণ: কেনার সময় পেজ যদি দাম পাঠায়, কেউ দাম ৫০০ থেকে বদলে ১ করে পাঠাতে পারে; আবার profile বদলানোর ফর্মে লুকিয়ে role=admin যোগ করে দিলে সাধারণ ব্যবহারকারী admin হয়ে যেতে পারে — একে বলে mass assignment ফাঁদ। নিজের অ্যাপের নিয়ম: দাম server নিজে ডেটাবেস থেকে নিয়ে হিসাব করবে, client শুধু বলবে কোন জিনিসটা কিনতে চায়; আর কোন কোন ঘর বদলানো যাবে তার তালিকা server-এ ঠিক থাকবে, role-এর মতো সংবেদনশীল ঘর সেই তালিকায় থাকবে না। মনে রাখো: client-এর কথা অনুরোধ, server-এর যাচাইই সিদ্ধান্ত।",
+      "answer_en": "Whatever comes from the browser, the user can change it — so a price or a role (such as whether someone is an admin) coming from the client must never be trusted. Example: if the page sends the price at checkout, someone can change 500 to 1 before sending; and by secretly adding role=admin to a profile-edit form, an ordinary user could become an admin — this is called the mass assignment trap. The rule for your own app: the server looks up the price from its own database and calculates the total itself, while the client only says which item it wants; and the list of fields that may be changed is fixed on the server, with sensitive fields like role never on that list. Remember: what the client says is a request; the server's check is the decision."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 33,
+      "question": "Webhook signature যাচাই করা কেন জরুরি, আসল পাঠানো নিশ্চিত হয় কিভাবে?",
+      "phrasings": [
+        "Webhook signature যাচাই করা কেন জরুরি, আসল পাঠানো নিশ্চিত হয় কিভাবে?",
+        "webhook signature যাচাই আসল পাঠানো নিশ্চিত",
+        "webhook signature jachai asol pathano nischit kivabe",
+        "verify webhook signature confirm real sender",
+        "পেমেন্টের খবর ভুয়া কিনা signature দিয়ে ধরা"
+      ],
+      "answer_bn": "Webhook হলো অন্য সার্ভিসের পাঠানো খবর তোমার সার্ভারে আসা — যেমন পেমেন্ট সফল হলে পেমেন্ট কোম্পানি তোমার সার্ভারকে জানিয়ে দেয় \"টাকা পেয়েছি\"। বিপদ: তোমার webhook ঠিকানা জানলে যে কেউ ভুয়া খবর পাঠাতে পারে — টাকা না দিয়েই \"পেমেন্ট সফল\" বলে পণ্য নিয়ে নিতে পারে। রক্ষার উপায় signature যাচাই: আসল পাঠানো সার্ভিস আর তুমি একটা গোপন চাবি ভাগ করে রাখো; প্রতিটা খবরের সাথে সেই চাবি দিয়ে বানানো একটা signature আসে। তোমার সার্ভার খবরটা পেয়ে একই হিসাব করে দেখে signature মেলে কিনা — মিললে খবর আসল, না মিললে ফেলে দাও। গোপন চাবি না জানলে ভুয়া signature বানানো যায় না, তাই ভুয়া খবর ধরা পড়ে। নিয়ম: signature যাচাই না করে webhook-এর কথায় কখনো টাকা বা পণ্য ছাড়বে না।",
+      "answer_en": "A webhook is news sent by another service to your server — such as a payment company telling your server \"payment received\" when a payment succeeds. The danger: anyone who knows your webhook address can send fake news — claiming \"payment successful\" without paying and taking the product. The protection is signature verification: the real sending service and you share a secret key; each message arrives with a signature made using that key. Your server receives the message, does the same calculation, and checks whether the signature matches — if it matches, the news is real; if not, throw it away. Without knowing the secret key, a fake signature cannot be made, so fake news is caught. The rule: never release money or goods on a webhook's word without verifying the signature first."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 33,
+      "question": "Path traversal ফাঁদ থেকে নিজের অ্যাপের file download রক্ষা করি কিভাবে?",
+      "phrasings": [
+        "Path traversal ফাঁদ থেকে নিজের অ্যাপের file download রক্ষা করি কিভাবে?",
+        "path traversal ফাঁদ file download রক্ষা নিজের অ্যাপ",
+        "path traversal fad file download rokkha nijer app",
+        "prevent path traversal protect file download my own app",
+        "ফাইলের নামে ../ দিয়ে গোপন ফাইলে পৌঁছানো ঠেকানো"
+      ],
+      "answer_bn": "অ্যাপে file download থাকলে ব্যবহারকারী ফাইলের নাম দেয়, যেমন report.pdf। Path traversal ফাঁদ হলো নামের জায়গায় ../ লিখে ফোল্ডারের বাইরে উঠে যাওয়া — যেমন ../../secret.txt দিলে অ্যাপ ভুল করে গোপন ফাইলটাই দিয়ে দিতে পারে, যেটা কারো দেখার কথা নয়। নিজের অ্যাপ রক্ষার উপায় তিনটা: এক, নামে / বা .. থাকলে সরাসরি বাতিল করো; দুই, ফাইল শুধু একটা নির্দিষ্ট download ফোল্ডার থেকেই দাও এবং শেষ ঠিকানাটা ওই ফোল্ডারের ভেতরেই আছে কিনা যাচাই করো; তিন, সবচেয়ে নিরাপদ — ব্যবহারকারীকে ফাইলের নামই দিতে দিও না, শুধু একটা id দাও, আর server সেই id দেখে নিজের তালিকা থেকে ফাইল বেছে দিক। মনে রাখো: ফাইলের পথ ব্যবহারকারীর হাতে ছেড়ে দেওয়া মানে ঘরের সব দরজা খুলে দেওয়া।",
+      "answer_en": "When an app has file downloads, the user gives a file name, such as report.pdf. The path traversal trap is writing ../ in place of the name to climb out of the folder — such as ../../secret.txt, which can trick the app into handing over a secret file nobody was meant to see. There are three ways to protect your own app: one, reject any name containing / or .. outright; two, serve files only from one fixed download folder and check that the final path is still inside that folder; three, safest of all — do not let the user give a file name at all, only an id, and let the server pick the file from its own list by that id. Remember: leaving the file path in the user's hands means opening every door of the house."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 33,
+      "question": "নিজের অ্যাপের security/audit log কেন দেখবো, ব্যর্থ login আর admin কাজের রেকর্ড কেন জরুরি?",
+      "phrasings": [
+        "নিজের অ্যাপের security/audit log কেন দেখবো, ব্যর্থ login আর admin কাজের রেকর্ড কেন জরুরি?",
+        "নিজের অ্যাপের security audit log ব্যর্থ login admin রেকর্ড",
+        "nijer app er security audit log byartho login admin record",
+        "security audit log failed logins admin actions my own app",
+        "কে কখন লগইন চেষ্টা করলো রেকর্ড দেখে বিপদ ধরা"
+      ],
+      "answer_bn": "Security/audit log হলো নিজের অ্যাপের নিরাপত্তা-দিনলিপি: কে, কখন, কী করলো তার রেকর্ড — সফল আর ব্যর্থ login, password বদলানো, admin-এর কাজ (কাউকে মুছে দেওয়া, সেটিংস বদলানো) এসব লিখে রাখা হয়। এটা দেখা জরুরি কারণ বিপদ আগেভাগে ধরা পড়ে: একটা অ্যাকাউন্টে অল্প সময়ে অনেক ব্যর্থ login মানে কেউ password অনুমান করার চেষ্টা করছে; অচেনা সময়ে admin কাজ মানে হয়তো অ্যাকাউন্ট হাতে চলে গেছে। কিছু ঘটে গেলে এই রেকর্ড দেখেই বোঝা যায় কখন, কোন অ্যাকাউন্ট থেকে, কী হয়েছিল। দুটো নিয়ম: log-এ ঘটনা লিখবে, কিন্তু password বা token কখনো নয়; আর log যেন সাধারণ ব্যবহারকারী বদলাতে বা মুছতে না পারে — রেকর্ড মুছে ফেলা গেলে প্রমাণই থাকে না।",
+      "answer_en": "A security/audit log is your own app's safety diary: a record of who did what, and when — successful and failed logins, password changes, and admin actions (deleting someone, changing settings) are written down. Watching it matters because danger is caught early: many failed logins on one account in a short time means someone is guessing passwords; an admin action at an unfamiliar time may mean the account has been taken over. If something does happen, this record shows when it happened, from which account, and what was done. Two rules: log the event, but never a password or token; and make sure ordinary users cannot change or delete the log — if the record can be erased, no proof remains."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 33,
+      "question": "CDN থেকে নেওয়া script-এ Subresource Integrity (SRI) hash কেন দেবো?",
+      "phrasings": [
+        "CDN থেকে নেওয়া script-এ Subresource Integrity (SRI) hash কেন দেবো?",
+        "cdn script subresource integrity sri hash কেন",
+        "cdn script subresource integrity sri hash keno dibo",
+        "subresource integrity sri hash cdn script file changed",
+        "cdn-এর script ফাইল বদলে গেলে ব্রাউজার ধরবে কিভাবে"
+      ],
+      "answer_bn": "অনেক ওয়েবসাইট নিজের সার্ভারে না রেখে CDN (অন্যের সার্ভার) থেকে script ফাইল নেয় — দ্রুত লোড হয় বলে। ঝুঁকি: ওই CDN-এর ফাইল কোনোভাবে বদলে গেলে বা হ্যাক হলে, বদলানো খারাপ script তোমার পেজেও চলবে, তোমার ব্যবহারকারীদের ক্ষতি হবে। Subresource Integrity (SRI) এর রক্ষা: script ট্যাগে integrity ঘরে আসল ফাইলের hash (আঙুলের ছাপের মতো একটা মান) লিখে দাও, যেমন <script src=\"https://cdn.example.com/lib.js\" integrity=\"sha384-...\"></script>। ব্রাউজার ফাইলটা নামিয়ে hash মিলিয়ে দেখে — ফাইল এক অক্ষর বদলালেও hash মিলবে না, আর ব্রাউজার script-টা চালাতেই অস্বীকার করবে। মনে রাখো: বাইরে থেকে আনা কোডে SRI মানে \"যে ফাইলটা আমি যাচাই করেছি, ঠিক সেটাই চলবে, অন্য কিছু নয়\"।",
+      "answer_en": "Many websites load script files from a CDN (someone else's server) instead of their own, because it loads faster. The risk: if that CDN's file is changed somehow or hacked, the changed bad script runs on your page too, harming your users. Subresource Integrity (SRI) is the protection: in the script tag's integrity attribute, write the real file's hash (a value like a fingerprint), such as <script src=\"https://cdn.example.com/lib.js\" integrity=\"sha384-...\"></script>. The browser downloads the file and compares the hash — if even one character of the file changed, the hash will not match, and the browser refuses to run the script at all. Remember: SRI on code brought from outside means \"exactly the file I checked will run, nothing else\"."
     }
   ],
   "conversation": {

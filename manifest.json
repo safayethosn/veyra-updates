@@ -1,8 +1,8 @@
 {
-  "version": "1.0.38",
-  "bundle": "bundle-1.0.38.html",
-  "sha256": "5fdf51e746419c65fc5b20474ea95bac5703a5f13679aeecae3d1499c999db61",
-  "size": 1180190,
-  "notes_en": "Lesson 32 taught: app/web coding part 1 (frontend vs backend, HTTP status codes, form validation on client and server, PWA and service worker, static hosting with GitHub Pages, Git push) plus ethical hacking and safety part 13 (secrets in .env with .gitignore, short JWT expiry, never log passwords or tokens, HSTS, clickjacking protection, renewing the session id after login). 12 new items, 602 items and 2,740 phrasings in total, Quiz Level 32 added. User/Owner mode, token plans, External AI API Key, Learning review, tools and everything else unchanged.",
-  "notes_bn": "পাঠ ৩২ শেখানো হয়েছে: অ্যাপ/ওয়েব কোডিং পর্ব ১ (Frontend বনাম Backend, HTTP status code, ক্লায়েন্ট ও সার্ভারে form validation, PWA ও service worker, GitHub Pages দিয়ে static hosting, Git push) আর নৈতিক হ্যাকিং ও নিরাপত্তা পর্ব ১৩ (.env-এ secret ও .gitignore, JWT-এর ছোট মেয়াদ, log-এ password/token না লেখা, HSTS, clickjacking থেকে রক্ষা, login-এর পর session id নতুন করা)। ১২টা নতুন আইটেম, মোট ৬০২ আইটেম ও ২,৭৪০ প্রশ্নের ধরন, Quiz Level 32 যোগ হয়েছে। User/Owner মোড, টোকেন প্ল্যান, External AI API Key, Learning review, টুলস আর বাকি সব আগের মতোই।"
+  "version": "1.0.39",
+  "bundle": "bundle-1.0.39.html",
+  "sha256": "162928ca8f03fb9b7cacde863d59afd08ddc5ea345ec786974c46ec1ff8b860d",
+  "size": 1212853,
+  "notes_en": "Lesson 33 taught: app/web coding part 2 (REST API methods GET/POST/PUT/PATCH/DELETE, fetch with async/await plus loading and error states, CRUD, database table/row/column/primary key, reusable component functions, search/filter list rendering) plus ethical hacking and safety part 14 (open redirect protection with an allowlist, never trusting price or role from the client, webhook signature verification, path traversal protection for file downloads, security/audit logs, Subresource Integrity hashes for CDN scripts). 12 new items, 614 items and 2,800 phrasings in total, Quiz Level 33 added. User/Owner mode, token plans, External AI API Key, Learning review, tools and everything else unchanged.",
+  "notes_bn": "পাঠ ৩৩ শেখানো হয়েছে: অ্যাপ/ওয়েব কোডিং পর্ব ২ (REST API-র method GET/POST/PUT/PATCH/DELETE, fetch ও async/await দিয়ে ডেটা আনা আর loading/error দেখানো, CRUD, database-এর table/row/column/primary key, reusable component function, search/filter করে list render) আর নৈতিক হ্যাকিং ও নিরাপত্তা পর্ব ১৪ (allowlist দিয়ে open redirect থেকে রক্ষা, client থেকে আসা price/role বিশ্বাস না করা, webhook signature যাচাই, file download-এ path traversal থেকে রক্ষা, security/audit log, CDN script-এ Subresource Integrity hash)। ১২টা নতুন আইটেম, মোট ৬১৪ আইটেম ও ২,৮০০ প্রশ্নের ধরন, Quiz Level 33 যোগ হয়েছে। User/Owner মোড, টোকেন প্ল্যান, External AI API Key, Learning review, টুলস আর বাকি সব আগের মতোই।"
 }
