@@ -1,9 +1,9 @@
 {
   "name": "Veyra AI knowledge base",
   "company": "Qeyora",
-  "bundle_version": "1.0.42",
-  "total_items": 638,
-  "total_phrasings": 2920,
+  "bundle_version": "1.0.43",
+  "total_items": 650,
+  "total_phrasings": 2980,
   "lesson1_items": 122,
   "lesson2_items": 120,
   "lesson3_items": 12,
@@ -39,6 +39,7 @@
   "lesson33_items": 12,
   "lesson34_items": 12,
   "lesson35_items": 12,
+  "lesson36_items": 12,
   "categories": [
     {
       "category": "পরিচয় ও ভদ্রতা",
@@ -106,7 +107,7 @@
     },
     {
       "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
-      "count": 96
+      "count": 102
     },
     {
       "category": "কোডিং CSS",
@@ -131,6 +132,10 @@
     {
       "category": "কোডিং API ও ডেটাবেস",
       "count": 12
+    },
+    {
+      "category": "কোডিং ডিবাগিং",
+      "count": 6
     }
   ],
   "items": [
@@ -8795,6 +8800,174 @@
       ],
       "answer_bn": "HTTPS-এর তালা চিহ্নের পেছনে থাকে TLS certificate — একটা ডিজিটাল পরিচয়পত্র, যার একটা মেয়াদ থাকে, সাধারণত কয়েক মাস থেকে এক বছর। মেয়াদ শেষ হয়ে গেলে ব্রাউজার ব্যবহারকারীকে বড় সতর্কবার্তা দেখায়: \"এই সাইট নিরাপদ নয়\" — বেশিরভাগ মানুষ তখন ফিরে যায়, আর সাইট ঠিক থাকলেও বিশ্বাস নষ্ট হয়। রক্ষার উপায় তিনটা। এক, auto-renew চালু রাখো: Let's Encrypt-এর মতো ফ্রি certificate সাধারণত নিজে নিজেই নবায়ন হয়, সেই ব্যবস্থা চালু আছে কিনা নিশ্চিত হও। দুই, মেয়াদ শেষের তারিখ মনে রাখো বা calendar-এ লিখে রাখো, যাতে আগেই জানতে পারো। তিন, মাঝে মাঝে নিজের সাইট খুলে তালা চিহ্নে click করে মেয়াদ দেখে নাও। মনে রাখো: certificate-এর মেয়াদ শেষ হওয়া মানে সাইট ভাঙা নয়, কিন্তু ব্যবহারকারীর চোখে সেটা ভাঙার মতোই — তাই আগেভাগে নবায়নই নিরাপদ পথ।",
       "answer_en": "Behind the HTTPS padlock sits a TLS certificate — a digital identity card with an expiry date, usually a few months to a year. When it expires, the browser shows visitors a big warning: \"this site is not safe\" — most people turn back, and even if the site itself is fine, trust is damaged. There are three protections. One, keep auto-renewal on: free certificates such as Let's Encrypt usually renew themselves, so make sure that system is working. Two, remember the expiry date or write it in a calendar so you know in advance. Three, from time to time open your own site, click the padlock, and check the expiry. Remember: an expired certificate does not mean the site is broken, but to visitors it looks just as bad — so renewing early is the safe path."
+    },
+    {
+      "category": "কোডিং ডিবাগিং",
+      "lesson": 36,
+      "question": "Bug reproduce করা মানে কী, সবচেয়ে ছোট উদাহরণ (minimal example) বানানো কেন প্রথম ধাপ?",
+      "phrasings": [
+        "Bug reproduce করা মানে কী, সবচেয়ে ছোট উদাহরণ (minimal example) বানানো কেন প্রথম ধাপ?",
+        "Bug reproduce করা মানে কী, সবচেয়ে ছোট উদাহরণ (minimal example) বানানো কেন প্রথম ধাপ",
+        "bug reproduce minimal example",
+        "reproduce the bug minimal example",
+        "bug reproduce করা"
+      ],
+      "answer_bn": "Bug reproduce করা মানে একই ভুলটা ইচ্ছা করে বারবার ঘটাতে পারা। এটা debugging-এর প্রথম ধাপ, কারণ যে ভুল তুমি নিজে ঘটাতে পারো না, সেটা ঠিক হয়েছে কিনা তুমি পরীক্ষাও করতে পারবে না — অনুমানে বদল করলে ভুলটা লুকিয়ে থাকতে পারে। উপায় হলো minimal example বানানো: বড় app থেকে শুধু সেই ছোট অংশটা আলাদা করা যেখানে ভুলটা ঘটে, বাকি সব বাদ। যেমন গেমে score ভুল হলে পুরো গেম না চালিয়ে শুধু score যোগ করার ছোট function-টা আলাদা ফাইলে চালিয়ে দেখো। ছোট উদাহরণে ভুলটা ঘটলে বুঝবে ভুল ওই অংশেই; না ঘটলে বুঝবে ভুল অন্য কোথাও বা দুই অংশের মিলনে। আরেকটা সুবিধা: ছোট উদাহরণ অন্যকে দেখিয়ে সাহায্য চাওয়াও সহজ। মনে রাখো ক্রম: আগে reproduce, তারপর খোঁজা, তারপর fix, শেষে আবার একই উদাহরণে পরীক্ষা।",
+      "answer_en": "Reproducing a bug means being able to make the same mistake happen again on purpose. It is the first step of debugging, because if you cannot make the bug happen yourself, you also cannot test whether it is fixed — changing things by guesswork may only hide it. The way is to build a minimal example: take only the small part of the big app where the bug happens and leave everything else out. For example, if the score goes wrong in a game, do not run the whole game — run just the small score-adding function in a separate file. If the bug happens in the small example, the mistake is in that part; if it does not, the mistake is elsewhere or in how two parts meet. Another benefit: a small example is easy to show someone when asking for help. Remember the order: reproduce first, then search, then fix, and finally test again with the same example."
+    },
+    {
+      "category": "কোডিং ডিবাগিং",
+      "lesson": 36,
+      "question": "Error message আর stack trace পড়ি কিভাবে, কোন লাইনে ভুল তা বুঝবো কিভাবে?",
+      "phrasings": [
+        "Error message আর stack trace পড়ি কিভাবে, কোন লাইনে ভুল তা বুঝবো কিভাবে?",
+        "Error message আর stack trace পড়ি কিভাবে, কোন লাইনে ভুল তা বুঝবো কিভাবে",
+        "stack trace pora line",
+        "stack trace error message",
+        "stack trace পড়া"
+      ],
+      "answer_bn": "Error message হলো কোডের নিজের বলা কথা: কী ধরনের ভুল হয়েছে আর প্রায়ই কোন লাইনে। Stack trace হলো তার নিচের তালিকা: ভুলটা ঘটার সময় কোন function কোনটাকে ডেকেছিল, সেই শৃঙ্খল। পড়ার নিয়ম তিনটা। এক, প্রথম লাইনটা মন দিয়ে পড়ো — যেমন \"TypeError: score is not a function\" মানে score নামের জিনিসটাকে function ভেবে ডাকা হয়েছে, কিন্তু ওটা function নয়। দুই, stack trace-এ সবার উপরের সেই লাইনটা খোঁজো যেটা তোমার নিজের ফাইলের — library-র ভেতরের লাইন নয়, নিজের কোডের প্রথম লাইনটাই আসল সূত্র, সেখানে ফাইলের নাম আর লাইন নম্বর থাকে, যেমন game.js:42। তিন, ওই লাইনে গিয়ে দেখো কোন মানটা প্রত্যাশার বাইরে। ভয় পাওয়ার কিছু নেই: error message শত্রু নয়, এটা কোডের দেওয়া সবচেয়ে বড় ইঙ্গিত।",
+      "answer_en": "An error message is the code speaking for itself: what kind of mistake happened and often on which line. The stack trace is the list below it: the chain of which function called which when the error happened. There are three rules for reading it. One, read the first line carefully — for example, \"TypeError: score is not a function\" means something named score was called like a function, but it is not one. Two, in the stack trace find the topmost line that belongs to your own file — not a line inside a library; the first line from your own code is the real clue, with the file name and line number, such as game.js:42. Three, go to that line and see which value is not what you expected. There is nothing to fear: an error message is not an enemy, it is the biggest hint the code gives you."
+    },
+    {
+      "category": "কোডিং ডিবাগিং",
+      "lesson": 36,
+      "question": "Breakpoint আর step over/step into কী, কোড থামিয়ে variable-এর মান দেখি কিভাবে?",
+      "phrasings": [
+        "Breakpoint আর step over/step into কী, কোড থামিয়ে variable-এর মান দেখি কিভাবে?",
+        "Breakpoint আর step over/step into কী, কোড থামিয়ে variable-এর মান দেখি কিভাবে",
+        "breakpoint step over into",
+        "breakpoint step over step into debugger",
+        "breakpoint step into"
+      ],
+      "answer_bn": "Breakpoint হলো কোডের একটা লাইনে বসানো থামার চিহ্ন: কোড চালানোর সময় ওই লাইনে পৌঁছালেই প্রোগ্রাম থেমে যায়, আর তখন সব variable-এর তখনকার মান দেখা যায়। ব্রাউজারে DevTools-এর Sources অংশে লাইন নম্বরে click করলেই breakpoint বসে; কোডে debugger; লিখলেও একই কাজ হয়। থামার পর দুটো বোতাম সবচেয়ে কাজের। Step over: বর্তমান লাইনটা পুরো চালিয়ে পরের লাইনে যাও — function ডাকা থাকলেও ভেতরে ঢুকবে না। Step into: লাইনে function ডাকা থাকলে তার ভেতরে ঢুকে লাইন ধরে এগোও। কখন কোনটা: সন্দেহ যে function-টার ভেতরে ভুল, তাহলে step into; function-টা বিশ্বাসযোগ্য হলে step over দিয়ে পেরিয়ে যাও। console.log-এর চেয়ে breakpoint শক্তিশালী, কারণ থামা অবস্থায় সব মান একসাথে দেখা যায়, আগে থেকে ছাপানোর লাইন বসাতে হয় না।",
+      "answer_en": "A breakpoint is a stop sign placed on a line of code: when the running program reaches that line it pauses, and you can see the current values of all variables. In the browser, clicking a line number in the Sources part of DevTools sets a breakpoint; writing debugger; in the code does the same. After pausing, two buttons matter most. Step over: run the current line completely and move to the next line — even if it calls a function, you do not go inside. Step into: if the line calls a function, go inside it and move line by line. Which one when: if you suspect the mistake is inside the function, step into; if the function is trustworthy, step over it. A breakpoint is stronger than console.log because while paused you see every value at once, without placing print lines in advance."
+    },
+    {
+      "category": "কোডিং ডিবাগিং",
+      "lesson": 36,
+      "question": "অর্ধেক করে isolate করা (binary search debugging) দিয়ে bug কোন অংশে তা 좁া করি কিভাবে?",
+      "phrasings": [
+        "অর্ধেক করে isolate করা (binary search debugging) দিয়ে bug কোন অংশে তা 좁া করি কিভাবে?",
+        "অর্ধেক করে isolate করা (binary search debugging) দিয়ে bug কোন অংশে তা 좁া করি কিভাবে",
+        "binary search debugging ordhek",
+        "binary search debugging isolate code",
+        "binary search debugging isolate"
+      ],
+      "answer_bn": "বড় কোডে bug কোথায় বুঝতে না পারলে অর্ধেক করে isolate করার কৌশল কাজে লাগে, যাকে বলে binary search debugging। পদ্ধতি: কোডের মাঝখানে একটা পরীক্ষা বসাও — হয় breakpoint, নয়তো console.log দিয়ে মান ছাপানো — তারপর দেখো মাঝখান পর্যন্ত সব ঠিক আছে কিনা। ঠিক থাকলে bug দ্বিতীয় অর্ধেকে, ভুল থাকলে প্রথম অর্ধেকে। তারপর সেই অর্ধেকটাকে আবার অর্ধেক করো। প্রতিবার সন্দেহের জায়গা অর্ধেক হয়ে যায়, তাই ১০০ লাইনের কোডে মাত্র প্রায় ৭ বার পরীক্ষাতেই এক লাইনে পৌঁছে যাওয়া যায়। একই কৌশল ফাইল বা feature-এর ক্ষেত্রেও চলে: অর্ধেক feature বন্ধ করে দেখো bug থাকে কিনা। শর্ত একটাই: আগে bug-টা reproduce করা যাওয়া চাই, নইলে অর্ধেক পরীক্ষার ফল বিশ্বাস করা যায় না।",
+      "answer_en": "When you cannot tell where a bug is in big code, the technique of isolating by halves helps — it is called binary search debugging. The method: place a test in the middle of the code — either a breakpoint or a console.log printing a value — then check whether everything is correct up to the middle. If it is correct, the bug is in the second half; if it is already wrong, the bug is in the first half. Then halve that half again. Each time the suspect area shrinks by half, so in 100 lines of code only about 7 tests bring you to a single line. The same technique works for files or features: switch off half the features and see whether the bug stays. There is one condition: the bug must be reproducible first, otherwise the results of the halving tests cannot be trusted."
+    },
+    {
+      "category": "কোডিং ডিবাগিং",
+      "lesson": 36,
+      "question": "অনুমান যাচাইয়ে variable-এর আসল মান ও type print করা কেন লাগে, off-by-one ভুল চিনবো কিভাবে?",
+      "phrasings": [
+        "অনুমান যাচাইয়ে variable-এর আসল মান ও type print করা কেন লাগে, off-by-one ভুল চিনবো কিভাবে?",
+        "অনুমান যাচাইয়ে variable-এর আসল মান ও type print করা কেন লাগে, off-by-one ভুল চিনবো কিভাবে",
+        "off-by-one bhul loop",
+        "off-by-one error loop",
+        "off-by-one ভুল"
+      ],
+      "answer_bn": "Debugging-এর সবচেয়ে সাধারণ ফাঁদ হলো অনুমান: \"এই variable-এ নিশ্চয়ই সংখ্যা আছে\" ভেবে বসে থাকা, অথচ আসলে সেখানে লেখা (string) আছে — যেমন form থেকে আসা \"50\" হলো লেখা, সংখ্যা 50 নয়, আর \"50\" + 10 দিলে হয় \"5010\"। তাই অনুমান যাচাইয়ের নিয়ম: সন্দেহের জায়গায় মানের সাথে type-ও ছাপাও — console.log(score, typeof score); — মান আর ধরন দুটোই চোখে দেখলে অনুমান শেষ। আরেকটা চেনা ভুল off-by-one: loop একবার বেশি বা একবার কম চলে। যেমন ৫টা জিনিসের তালিকায় for (let i = 0; i <= 5; i++) লিখলে i যাবে 0 থেকে 5 পর্যন্ত মোট ৬ বার, অথচ তালিকার শেষ জায়গা 4 — শেষবারে মান পাওয়া যাবে না (undefined)। ঠিক রূপ i < 5, কারণ গোনা শুরু 0 থেকে। লক্ষণ চেনো: ফলাফল প্রত্যাশার চেয়ে ঠিক এক বেশি বা এক কম হলে প্রথমে loop-এর সীমানা আর শুরুর মান দেখো।",
+      "answer_en": "The most common debugging trap is assumption: sitting there thinking \"this variable surely holds a number\" while it actually holds text (a string) — for example, \"50\" coming from a form is text, not the number 50, and \"50\" + 10 gives \"5010\". So the rule for checking assumptions: at the suspect place, print the type along with the value — console.log(score, typeof score); — seeing both the value and its kind ends the guessing. Another familiar mistake is off-by-one: a loop runs one time too many or one time too few. For example, with a list of 5 things, for (let i = 0; i <= 5; i++) takes i from 0 to 5, six runs in total, yet the list's last position is 4 — on the last run the value is missing (undefined). The correct form is i < 5, because counting starts at 0. Learn the symptom: if the result is exactly one more or one less than expected, check the loop boundary and starting value first."
+    },
+    {
+      "category": "কোডিং ডিবাগিং",
+      "lesson": 36,
+      "question": "Regression test কী, bug fix-এর পর পুরোনো ঠিক জিনিস ভাঙল কিনা পরীক্ষা করি কিভাবে?",
+      "phrasings": [
+        "Regression test কী, bug fix-এর পর পুরোনো ঠিক জিনিস ভাঙল কিনা পরীক্ষা করি কিভাবে?",
+        "Regression test কী, bug fix-এর পর পুরোনো ঠিক জিনিস ভাঙল কিনা পরীক্ষা করি কিভাবে",
+        "regression test bug fix",
+        "regression test after fix",
+        "regression test করা"
+      ],
+      "answer_bn": "Regression মানে পেছনে ফিরে যাওয়া: নতুন বদল বা bug fix করতে গিয়ে আগে ঠিক চলা জিনিস ভেঙে যাওয়া। Regression test হলো সেই ভাঙন ধরার পরীক্ষা: fix-এর পর শুধু bug-টা ঠিক হলো কিনা নয়, আশেপাশের পুরোনো ঠিক জিনিসগুলোও আবার পরীক্ষা করা। অভ্যাসটা এমন: একবারে একটা মাত্র বদল করো, তারপর reproduce করা ছোট উদাহরণটা চালিয়ে দেখো bug গেছে কিনা, তারপর সম্পর্কিত পুরোনো কাজগুলো একবার করে চালিয়ে দেখো — যেমন score ঠিক করতে গিয়ে game over বা save ভাঙল কিনা। একবারে অনেক বদল করলে কোন বদলে ভাঙল তা বোঝা যায় না। বড় প্রকল্পে এই পরীক্ষাগুলো স্বয়ংক্রিয় test হিসেবে লিখে রাখা হয়, যাতে প্রতিবার এক নির্দেশেই সব চলতে পারে; ছোট প্রকল্পে হাতে লেখা একটা ছোট তালিকাই যথেষ্ট — কোন কোন জিনিস প্রতিবার পরীক্ষা করবে।",
+      "answer_en": "A regression means going backwards: while making a new change or fixing a bug, something that used to work breaks. A regression test is the check that catches that breakage: after a fix, you test not only whether the bug is gone but also whether the nearby old, working things still work. The habit goes like this: make only one change at a time, then run the small reproduction example to see the bug is gone, then run through the related old features once — for example, check that fixing the score did not break game over or saving. Changing many things at once makes it impossible to tell which change caused a break. In big projects these checks are written as automatic tests so they all run with one command; in a small project a short hand-written list is enough — the things you will check every time."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 36,
+      "question": "Account enumeration রক্ষা কী, login আর password reset-এ একই উত্তর দেওয়া কেন নিরাপদ?",
+      "phrasings": [
+        "Account enumeration রক্ষা কী, login আর password reset-এ একই উত্তর দেওয়া কেন নিরাপদ?",
+        "Account enumeration রক্ষা কী, login আর password reset-এ একই উত্তর দেওয়া কেন নিরাপদ",
+        "account enumeration rokkha",
+        "account enumeration protection",
+        "account enumeration রক্ষা"
+      ],
+      "answer_bn": "Account enumeration মানে বাইরে থেকে খুঁজে বের করা কোন email বা username দিয়ে সত্যিই অ্যাকাউন্ট আছে। ফাঁসটা হয় উত্তরের পার্থক্যে: login-এ \"এই email-এ অ্যাকাউন্ট নেই\" আর \"password ভুল\" আলাদা করে বললে আক্রমণকারী বুঝে যায় কোন email আসল, তারপর সেই অ্যাকাউন্টেই মন দেয়। রক্ষার নিয়ম: উত্তর একই রাখো। Login ব্যর্থ হলে সবসময় একই বার্তা: \"Email বা password ভুল\" — কোনটা ভুল তা বলা নয়। Password reset-এও একই: \"যদি এই email-এ অ্যাকাউন্ট থাকে, reset লিংক পাঠানো হয়েছে\" — অ্যাকাউন্ট থাকুক বা না থাকুক, বার্তা হুবহু এক। সাথে reset লিংক শুধু আসল email-এই যায়, পেজে দেখানো হয় না। এতে ব্যবহারকারীর অসুবিধা সামান্য, কিন্তু কোন অ্যাকাউন্ট আছে তা বাইরে থেকে জানার পথ বন্ধ হয়ে যায়। এটা নিজের সাইটের ব্যবহারকারীদের রক্ষা, অন্যের অ্যাকাউন্ট খোঁজা নয়।",
+      "answer_en": "Account enumeration means finding out from outside which emails or usernames truly have accounts. The leak happens through different answers: if login says \"no account with this email\" separately from \"wrong password\", an attacker learns which emails are real and then focuses on those accounts. The protection rule: keep the answer the same. When login fails, always show one message: \"Email or password is wrong\" — never say which one. The same for password reset: \"If an account exists with this email, a reset link has been sent\" — whether the account exists or not, the message is exactly the same. And the reset link goes only to the real email inbox, never shown on the page. The small inconvenience to users closes the path of learning from outside which accounts exist. This protects your own site's users; it is not about hunting for other people's accounts."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 36,
+      "question": "XXE রক্ষা কী, XML parser-এ বাইরের entity বন্ধ রাখা কেন লাগে?",
+      "phrasings": [
+        "XXE রক্ষা কী, XML parser-এ বাইরের entity বন্ধ রাখা কেন লাগে?",
+        "XXE রক্ষা কী, XML parser-এ বাইরের entity বন্ধ রাখা কেন লাগে",
+        "xxe rokkha entity",
+        "xxe external entities",
+        "xxe রক্ষা"
+      ],
+      "answer_bn": "XML ফাইলে entity নামে একটা সুবিধা আছে: ছোট নামের বদলে বড় লেখা বসানো যায়। বিপদ হলো external entity — XML-এর ভেতরে লিখে দেওয়া যায় \"এই জায়গায় server-এর অমুক ফাইলের লেখা বসাও\" বা \"অমুক ঠিকানা থেকে তথ্য আনো\"। Parser যদি সেটা মেনে চলে, তাহলে বাইরে থেকে পাঠানো XML দিয়ে server-এর গোপন ফাইল পড়া বা server-কে দিয়ে অন্য ঠিকানায় অনুরোধ পাঠানো সম্ভব হতে পারে — একেই বলে XXE আক্রমণ। রক্ষা সহজ আর একটাই মূল নিয়ম: XML parser-এ বাইরের entity (external entity) বন্ধ করে দাও, আর সম্ভব হলে DTD-ই বন্ধ রাখো — বেশিরভাগ parser-এ এর জন্য তৈরি setting থাকে। নিজের app-এ XML না লাগলে JSON-এর মতো সহজ format ব্যবহার করো, যেখানে এমন সুবিধাই নেই। অচেনা কারো পাঠানো XML কখনো যাচাই ছাড়া parser-এ দিও না। এটা নিজের server রক্ষার ব্যবস্থা।",
+      "answer_en": "XML files have a feature called entities: a short name can stand in for a longer piece of text. The danger is the external entity — inside the XML one can write \"put the text of such-and-such a server file here\" or \"fetch information from such-and-such an address\". If the parser obeys, XML sent from outside could read the server's private files or make the server send requests to other addresses — this is called an XXE attack. The protection is simple and rests on one main rule: switch off external entities in the XML parser, and if possible switch off DTD entirely — most parsers have a ready setting for this. If your app does not need XML, use a simpler format such as JSON, which has no such feature. Never hand XML from a stranger to a parser without checking it first. This is a protection for your own server."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 36,
+      "question": "Unsafe deserialization কী, বাইরের data যাচাই ছাড়া object বানিয়ে নেওয়া কেন বিপজ্জনক?",
+      "phrasings": [
+        "Unsafe deserialization কী, বাইরের data যাচাই ছাড়া object বানিয়ে নেওয়া কেন বিপজ্জনক?",
+        "Unsafe deserialization কী, বাইরের data যাচাই ছাড়া object বানিয়ে নেওয়া কেন বিপজ্জনক",
+        "unsafe deserialization bipod",
+        "unsafe deserialization outside data",
+        "unsafe deserialization বিপদ"
+      ],
+      "answer_bn": "Serialization মানে object-কে পাঠানো বা সেভ করার মতো লেখায় বদলানো, আর deserialization মানে সেই লেখা থেকে আবার object বানানো। বিপদ তখন, যখন বাইরে থেকে আসা লেখা যাচাই ছাড়াই object বানিয়ে নেওয়া হয়: কিছু format-এ object বানানোর সময় কোডের অংশও চলতে পারে, ফলে আক্রমণকারীর সাজানো data server-এ অচেনা কাজ করিয়ে নিতে পারে — এটাই unsafe deserialization। রক্ষার নিয়ম তিনটা। এক, বাইরের data-র জন্য JSON-এর মতো নিরাপদ format ব্যবহার করো — JSON থেকে শুধু সাধারণ মান (সংখ্যা, লেখা, তালিকা) আসে, কোড চলে না। দুই, object বানানোর পর প্রতিটা ঘর যাচাই করো: ধরন ঠিক আছে কিনা, মান সীমার ভেতরে কিনা। তিন, নিজের সেভ করা data-তেও সই (signature) থাকলে ভালো, যাতে বদলানো data ধরা পড়ে। সহজ মনে রাখো: বাইরের data সবসময় সন্দেহের চোখে — আগে যাচাই, পরে বিশ্বাস।",
+      "answer_en": "Serialization means turning an object into text that can be sent or saved, and deserialization means building the object back from that text. The danger comes when text arriving from outside is turned into an object without checking: in some formats, building the object can also run pieces of code, so data crafted by an attacker could make the server do unexpected things — this is unsafe deserialization. There are three protection rules. One, for outside data use a safe format such as JSON — JSON yields only plain values (numbers, text, lists) and runs no code. Two, after building the object, check every field: is the type right, is the value within limits. Three, for your own saved data a signature helps, so tampered data is caught. Remember it simply: outside data is always viewed with suspicion — check first, trust later."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 36,
+      "question": "Race condition রক্ষা কী, check-then-act-এর বদলে atomic update কেন লাগে?",
+      "phrasings": [
+        "Race condition রক্ষা কী, check-then-act-এর বদলে atomic update কেন লাগে?",
+        "Race condition রক্ষা কী, check-then-act-এর বদলে atomic update কেন লাগে",
+        "race condition atomic update",
+        "race condition atomic update balance",
+        "race condition atomic"
+      ],
+      "answer_bn": "Race condition মানে দুটো কাজ একই সময়ে চলতে গিয়ে ফলাফল সময়ের উপর নির্ভর করে বদলে যাওয়া। চেনা উদাহরণ check-then-act: প্রথমে দেখলে balance যথেষ্ট আছে কিনা, তারপর টাকা কাটলে। কিন্তু একই ব্যবহারকারীর দুটো অনুরোধ একসাথে এলে দুটোই প্রথমে \"balance আছে\" দেখতে পারে, তারপর দুটোই টাকা কেটে ফেলে — একই balance দুবার খরচ হয়ে যায়, যেমন একই diamond দিয়ে দুবার top-up বা একটা কুপন দুবার ব্যবহার। রক্ষার উপায় atomic update: দেখা আর কাটা একটাই অবিভাজ্য ধাপে করা, যাতে মাঝখানে আরেকটা অনুরোধ ঢুকতে না পারে। ডেটাবেসে যেমন: UPDATE users SET balance = balance - 100 WHERE id = ? AND balance >= 100; — শর্ত আর বদল একসাথে, আর কয়টা row বদলালো দেখে বোঝা যায় সফল হলো কিনা। আগের পাঠের transaction-ও এই পরিবারেরই রক্ষা। নিয়ম: টাকা বা সীমিত জিনিসের হিসেবে check আর act আলাদা করো না।",
+      "answer_en": "A race condition means two jobs running at the same time produce a result that changes depending on timing. The familiar example is check-then-act: first you check whether the balance is enough, then you deduct the money. But if two requests from the same user arrive together, both may first see \"balance is enough\" and then both deduct — the same balance gets spent twice, such as one diamond amount used for two top-ups or one coupon used twice. The protection is an atomic update: checking and deducting in one indivisible step, so no other request can slip in between. In a database, for example: UPDATE users SET balance = balance - 100 WHERE id = ? AND balance >= 100; — the condition and the change happen together, and how many rows changed tells you whether it succeeded. The transaction from the last lesson belongs to this same family of protection. The rule: with money or limited things, never separate the check from the act."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 36,
+      "question": "Log injection রক্ষা কী, user-এর লেখা log-এ বসানোর আগে পরিষ্কার করা কেন লাগে?",
+      "phrasings": [
+        "Log injection রক্ষা কী, user-এর লেখা log-এ বসানোর আগে পরিষ্কার করা কেন লাগে?",
+        "Log injection রক্ষা কী, user-এর লেখা log-এ বসানোর আগে পরিষ্কার করা কেন লাগে",
+        "log injection rokkha",
+        "log injection newline",
+        "log injection রক্ষা"
+      ],
+      "answer_bn": "Log হলো server-এর দিনলিপি: কে কখন কী করলো তার নথি, পরে সমস্যা খুঁজতে কাজে লাগে। Log injection মানে ব্যবহারকারীর পাঠানো লেখা সরাসরি log-এ বসিয়ে দেওয়ায় আক্রমণকারী log-এর ভেতরে ভুয়া লাইন ঢুকিয়ে দেওয়া। কৌশলটা সহজ: লেখার ভেতরে newline (নতুন লাইনের চিহ্ন) বসিয়ে দিলে log-এ মনে হবে যেন নতুন একটা ঘটনা ঘটেছে — যেমন ভুয়া \"admin login সফল\" লাইন, যা পরে তদন্তকে ভুল পথে নেয়। রক্ষার নিয়ম: ব্যবহারকারীর লেখা log-এ বসানোর আগে newline আর বিশেষ চিহ্ন পরিষ্কার বা বদলে দাও, অথবা log লেখার তৈরি library ব্যবহার করো যারা এটা নিজে করে। আরেকটা নিয়ম সমান জরুরি: log-এ গোপন তথ্য কখনো লিখো না — password, token, API key log-এ গেলে log ফাইল যার হাতে যাবে, গোপন জিনিসও তার হাতে যাবে। মনে রাখো: log বিশ্বাসের নথি, তাই সেখানে যা ঢুকবে তা যাচাই করা হতে হবে।",
+      "answer_en": "A log is the server's diary: a record of who did what and when, useful later for finding problems. Log injection means that because user-sent text is placed into the log as-is, an attacker can insert fake lines into the log. The trick is simple: putting a newline character inside the text makes the log look as if a new event happened — such as a fake \"admin login succeeded\" line, which later misleads any investigation. The protection rule: before placing user text into a log, clean or replace newlines and special characters, or use a ready-made logging library that does this itself. Another rule is equally important: never write secrets into logs — if a password, token or API key enters the log, whoever gets the log file gets the secret too. Remember: the log is a record of trust, so whatever enters it must be checked first."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 36,
+      "question": "Directory listing বন্ধ আর .git ফোল্ডার প্রকাশ না করা কেন লাগে নিজের server-এ?",
+      "phrasings": [
+        "Directory listing বন্ধ আর .git ফোল্ডার প্রকাশ না করা কেন লাগে নিজের server-এ?",
+        "Directory listing বন্ধ আর .git ফোল্ডার প্রকাশ না করা কেন লাগে নিজের server-এ",
+        "directory listing bondho git",
+        "directory listing git folder",
+        "directory listing বন্ধ"
+      ],
+      "answer_bn": "Directory listing মানে server কোনো ফোল্ডারের ভেতরের সব ফাইলের তালিকা বাইরের মানুষকে দেখিয়ে দেওয়া। এটা চালু থাকলে যে কেউ দেখতে পারে তোমার সাইটে কী কী ফাইল আছে — backup ফাইল, পুরনো version, বা ভুলে রেখে দেওয়া গোপন ফাইলও। আর .git ফোল্ডার প্রকাশ পেলে আরও বড় বিপদ: .git-এর ভেতরে প্রকল্পের পুরো ইতিহাস থাকে, সেখান থেকে পুরো source code, এমনকি আগের commit-এ ভুলে রাখা গোপন চাবিও বের করে নেওয়া যায়। রক্ষার নিয়ম: server-এ directory listing বন্ধ রাখো (বেশিরভাগ hosting-এ এটা setting দিয়ে হয়), আর .git সহ লুকানো ফোল্ডার (.env-এর মতো) যেন বাইরে থেকে খোলা না যায় সেই নিয়ম বসাও। পরীক্ষার উপায় সহজ: নিজের সাইটের ঠিকানার শেষে /.git/ যোগ করে ব্রাউজারে খুলে দেখো — কিছু দেখা গেলে সেটা বন্ধ করতে হবে, \"403 Forbidden\" বা \"404\" এলে ঠিক আছে। এটা নিজের server-এর দরজা বন্ধ রাখা, অন্যের server-এ উঁকি দেওয়া নয়।",
+      "answer_en": "Directory listing means the server shows outsiders a list of every file inside a folder. If it is switched on, anyone can see what files your site holds — backup files, old versions, or even a private file left there by mistake. And if the .git folder is exposed, the danger is bigger: .git holds the project's whole history, from which the full source code, and even a secret key mistakenly left in an old commit, can be recovered. The protection rules: keep directory listing switched off on the server (on most hosting this is a setting), and set a rule so hidden folders such as .git (and files like .env) cannot be opened from outside. Testing is easy: add /.git/ to the end of your own site's address and open it in a browser — if anything shows, it must be closed; \"403 Forbidden\" or \"404\" means all is well. This is keeping your own server's door shut, not peeking into anyone else's."
     }
   ],
   "conversation": {

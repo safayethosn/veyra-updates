@@ -1,8 +1,8 @@
 {
-  "version": "1.0.42",
-  "bundle": "bundle-1.0.42.html",
-  "sha256": "ce5bc2ec5be1e890df74d859a22aacfd4b02f65cc7be945e725f520a8a1d3921",
-  "size": 1297414,
-  "notes_en": "Lesson 35 (638 items): API & database part 2 — SQL JOIN, GROUP BY with COUNT/SUM, transactions with BEGIN/COMMIT/ROLLBACK, database constraints (UNIQUE/NOT NULL/CHECK), soft delete, and database migrations — plus defensive safety: Referrer-Policy, Permissions-Policy, constant-time secret comparison, fail-closed checks, dependency auditing, and TLS certificate expiry. Quiz Level 35 added. User mode, token plans, External AI, tools and everything else unchanged.",
-  "notes_bn": "Lesson 35 (৬৩৮টা বিষয়): API ও ডেটাবেস-২ — SQL JOIN, GROUP BY দিয়ে COUNT/SUM, BEGIN/COMMIT/ROLLBACK transaction, database constraint (UNIQUE/NOT NULL/CHECK), soft delete আর database migration — সাথে রক্ষামূলক নিরাপত্তা: Referrer-Policy, Permissions-Policy, constant-time গোপন token মেলানো, fail-closed যাচাই, dependency audit আর TLS certificate-এর মেয়াদ। Quiz Level 35 যোগ হয়েছে। User mode, টোকেন প্ল্যান, বাইরের AI, টুলস আর বাকি সব আগের মতোই।"
+  "version": "1.0.43",
+  "bundle": "bundle-1.0.43.html",
+  "sha256": "6e73a4eb7abc05f3eb686632470728523e63419f5953ec0bed39d0643b606782",
+  "size": 1332518,
+  "notes_en": "Lesson 36 (650 items): debugging part 1 — reproducing a bug with a minimal example, reading error messages and stack traces, breakpoints with step over/step into, isolating by halves (binary search debugging), checking assumptions and off-by-one errors, and regression tests — plus defensive safety: account-enumeration protection, XXE, unsafe deserialization, race conditions and atomic updates, log injection, and directory listing/.git exposure. Quiz Level 36 added. User mode, token plans, External AI, tools and everything else unchanged.",
+  "notes_bn": "Lesson 36 (৬৫০টা বিষয়): ডিবাগিং-১ — minimal example দিয়ে bug reproduce করা, error message ও stack trace পড়া, breakpoint আর step over/step into, অর্ধেক করে isolate করা (binary search debugging), অনুমান যাচাই ও off-by-one ভুল, regression test — সাথে রক্ষামূলক নিরাপত্তা: account enumeration রক্ষা, XXE, unsafe deserialization, race condition ও atomic update, log injection, directory listing/.git প্রকাশ বন্ধ। Quiz Level 36 যোগ হয়েছে। User mode, টোকেন প্ল্যান, বাইরের AI, টুলস আর বাকি সব আগের মতোই।"
 }
