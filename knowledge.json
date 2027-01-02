@@ -1,9 +1,9 @@
 {
   "name": "Veyra AI knowledge base",
   "company": "Qeyora",
-  "bundle_version": "1.0.23",
-  "total_items": 481,
-  "total_phrasings": 2133,
+  "bundle_version": "1.0.27",
+  "total_items": 529,
+  "total_phrasings": 2373,
   "lesson1_items": 121,
   "lesson2_items": 120,
   "lesson3_items": 12,
@@ -26,6 +26,10 @@
   "lesson20_items": 12,
   "lesson21_items": 12,
   "lesson22_items": 12,
+  "lesson23_items": 12,
+  "lesson24_items": 12,
+  "lesson25_items": 12,
+  "lesson26_items": 12,
   "categories": [
     {
       "category": "পরিচয় ও ভদ্রতা",
@@ -93,11 +97,19 @@
     },
     {
       "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
-      "count": 18
+      "count": 42
     },
     {
       "category": "কোডিং CSS",
       "count": 12
+    },
+    {
+      "category": "কোডিং JavaScript",
+      "count": 18
+    },
+    {
+      "category": "কোডিং Python",
+      "count": 6
     }
   ],
   "items": [
@@ -6562,6 +6574,678 @@
       ],
       "answer_bn": "Input validation মানে ব্যবহারকারীর দেওয়া তথ্য বিশ্বাস না করে আগে যাচাই করে নেওয়া। যেমন বয়সের ঘরে সংখ্যা আসা উচিত, অক্ষর নয়; নামের ঘরে অস্বাভাবিক লম্বা লেখা বা অদ্ভুত চিহ্ন এলে তা থামিয়ে দেওয়া। নিজের অ্যাপে type (কী ধরনের তথ্য) আর length (কত লম্বা) যাচাই করলে ভুল বা ক্ষতিকর ইনপুট অ্যাপ ভাঙতে পারে না। এটা নিজের অ্যাপ রক্ষার প্রথম ধাপ — অনুমতি নিয়ে নিজের জিনিস পরীক্ষা করাই সৎ পথ।",
       "answer_en": "Input validation means not trusting what the user types in, and checking it first. For example, an age box should receive a number, not letters; and a name box should reject strangely long text or odd symbols. In your own app, checking the type (what kind of data) and length (how long) stops wrong or harmful input from breaking the app. It is the first step in protecting your own app — testing your own things with permission is the honest path."
+    },
+    {
+      "category": "কোডিং JavaScript",
+      "lesson": 23,
+      "question": "JavaScript কী, HTML পেজে script ট্যাগ দিয়ে যোগ করি কিভাবে?",
+      "phrasings": [
+        "JavaScript কী, HTML পেজে script ট্যাগ দিয়ে যোগ করি কিভাবে?",
+        "script ট্যাগ দিয়ে javascript",
+        "script tag diye javascript jog kori kivabe",
+        "how to add javascript to html with script tag",
+        "html পেজে javascript চালানো script"
+      ],
+      "answer_bn": "JavaScript হলো ওয়েবপেজকে জীবন্ত করার ভাষা — বাটনে চাপ দিলে কিছু হওয়া, হিসাব করা, গেম চলা, এসব JavaScript করে। HTML পেজে যোগ করতে <script> ট্যাগের ভেতরে কোড লেখা হয়, সাধারণত </body>-এর ঠিক আগে। উদাহরণ: <script> console.log(\"হ্যালো\"); </script> — পেজ খুললেই এই কোড চলবে। HTML কাঠামো, CSS সাজ, আর JavaScript হলো আচরণ — এই তিন মিলেই পুরো ওয়েবপেজ।",
+      "answer_en": "JavaScript is the language that makes a web page come alive — something happening when a button is pressed, calculations, games running: JavaScript does that. To add it to an HTML page, you write the code inside a <script> tag, usually just before </body>. Example: <script> console.log(\"Hello\"); </script> — this code runs as soon as the page opens. HTML is the structure, CSS is the decoration, and JavaScript is the behaviour — together they make the whole web page."
+    },
+    {
+      "category": "কোডিং JavaScript",
+      "lesson": 23,
+      "question": "JavaScript-এ let, const আর var-এর পার্থক্য কী, কোনটা কখন ব্যবহার করবো?",
+      "phrasings": [
+        "JavaScript-এ let, const আর var-এর পার্থক্য কী, কোনটা কখন ব্যবহার করবো?",
+        "let const var পার্থক্য javascript",
+        "let const var parthokko konta kokhon",
+        "difference between let const and var javascript",
+        "const ব্যবহার করবো নাকি let"
+      ],
+      "answer_bn": "এই তিনটাই variable বানায় — মানে নাম দিয়ে মান রাখা। const-এর মান পরে বদলানো যায় না, let-এর মান বদলানো যায়, আর var হলো পুরনো ধরন যাতে ভুল বেশি হয় — নতুন কোডে var ব্যবহার না করাই ভালো। নিয়মটা সহজ: সাধারণত const ব্যবহার করো, আর মান বদলাতে হলে (যেমন স্কোর বাড়ে) let নাও। উদাহরণ: const name = \"সাফায়েত\"; let score = 0; score = score + 10;",
+      "answer_en": "All three create a variable — storing a value under a name. A const value cannot be changed later, a let value can be changed, and var is the old style that causes more mistakes — better not to use var in new code. The rule is simple: normally use const, and use let when the value must change (like a growing score). Example: const name = \"Safayet\"; let score = 0; score = score + 10;"
+    },
+    {
+      "category": "কোডিং JavaScript",
+      "lesson": 23,
+      "question": "JavaScript-এ data type: string, number আর boolean কী?",
+      "phrasings": [
+        "JavaScript-এ data type: string, number আর boolean কী?",
+        "data type string number boolean javascript",
+        "string number boolean ki javascript",
+        "what are string number boolean data types",
+        "লেখা সংখ্যা সত্য মিথ্যা javascript type"
+      ],
+      "answer_bn": "Data type মানে মানটা কী ধরনের। string হলো লেখা — উদ্ধৃতি চিহ্নের ভেতরে থাকে, যেমন \"ঢাকা\"। number হলো সংখ্যা — যেমন 16 বা 3.5, এতে যোগ-বিয়োগ হয়। boolean হলো শুধু দুটো মানের একটা: true (সত্য) বা false (মিথ্যা) — যেমন খেলা চলছে কিনা। উদাহরণ: const city = \"ঢাকা\"; const age = 16; const isPlaying = true; — তিনটাই আলাদা type।",
+      "answer_en": "A data type means what kind of value something is. A string is text — it sits inside quotes, like \"Dhaka\". A number is a numeric value — like 16 or 3.5, and you can add or subtract with it. A boolean is only one of two values: true or false — like whether the game is running. Example: const city = \"Dhaka\"; const age = 16; const isPlaying = true; — three different types."
+    },
+    {
+      "category": "কোডিং JavaScript",
+      "lesson": 23,
+      "question": "console.log কী, ফলাফল দেখা আর ভুল খোঁজায় কিভাবে সাহায্য করে?",
+      "phrasings": [
+        "console.log কী, ফলাফল দেখা আর ভুল খোঁজায় কিভাবে সাহায্য করে?",
+        "console.log কী ভুল খোঁজা",
+        "console log diye folafol dekha debugging",
+        "what is console.log debugging javascript",
+        "console.log দিয়ে মান পরীক্ষা করা"
+      ],
+      "answer_bn": "console.log দিয়ে কোডের ভেতরের মান ব্রাউজারের console-এ দেখা যায়। উদাহরণ: let score = 50; console.log(score); — console-এ 50 দেখাবে। ভুল খোঁজার (debugging-এর) শুরু এখানেই: যেখানে সন্দেহ, সেখানে console.log বসিয়ে দেখো মানটা আসলে কত আসছে — প্রত্যাশার সাথে না মিললেই বোঝা যায় ভুলটা তার আগেই কোথাও হয়েছে। কাজ শেষ হলে বাড়তি console.log মুছে ফেলো।",
+      "answer_en": "console.log shows values from inside your code in the browser console. Example: let score = 50; console.log(score); — the console shows 50. This is where debugging begins: wherever you suspect a problem, put a console.log and see what value actually arrives — if it does not match what you expected, the mistake happened somewhere before that point. When you are done, remove the extra console.log lines."
+    },
+    {
+      "category": "কোডিং JavaScript",
+      "lesson": 23,
+      "question": "JavaScript-এ function কী, কিভাবে বানায় আর ডাকে?",
+      "phrasings": [
+        "JavaScript-এ function কী, কিভাবে বানায় আর ডাকে?",
+        "function কী কিভাবে বানায় javascript",
+        "function kivabe banay dake javascript",
+        "what is a function in javascript how to call",
+        "যোগফলের function উদাহরণ"
+      ],
+      "answer_bn": "Function হলো একটা কাজের বান্ডিল — একবার বানিয়ে বারবার ডাকা যায়, প্রতিবার নতুন করে লিখতে হয় না। বানাতে হয় function শব্দ দিয়ে, আর ডাকতে হয় নামের পর বন্ধনী দিয়ে। উদাহরণ: function jog(a, b) { return a + b; } তারপর jog(3, 4) ডাকলে উত্তর আসবে 7। বন্ধনীর ভেতরে যা পাঠাও তা হলো input, আর return দিয়ে যা ফেরত আসে তা হলো ফলাফল।",
+      "answer_en": "A function is a bundle of work — you build it once and can call it again and again, without rewriting it each time. You build it with the function keyword, and call it with its name followed by brackets. Example: function add(a, b) { return a + b; } then calling add(3, 4) gives back 7. What you send inside the brackets is the input, and what return sends back is the result."
+    },
+    {
+      "category": "কোডিং JavaScript",
+      "lesson": 23,
+      "question": "JavaScript-এ if/else শর্ত কিভাবে কাজ করে?",
+      "phrasings": [
+        "JavaScript-এ if/else শর্ত কিভাবে কাজ করে?",
+        "if else শর্ত javascript উদাহরণ",
+        "if else shorto kivabe kaj kore javascript",
+        "how does if else work in javascript",
+        "নম্বর পাস ফেল if else কোড"
+      ],
+      "answer_bn": "if/else দিয়ে কোড সিদ্ধান্ত নেয়: শর্ত সত্য হলে এক কাজ, মিথ্যা হলে আরেক কাজ। উদাহরণ: if (marks >= 33) { console.log(\"পাস\"); } else { console.log(\"ফেল\"); } — নম্বর 33 বা বেশি হলে 'পাস', নাহলে 'ফেল' দেখাবে। গেমেও এমন শর্ত চলে: প্রাণ শেষ হলে game over, নাহলে খেলা চলতে থাকে। শর্ত লিখতে == (সমান কিনা) আর >= (বড় বা সমান) জাতীয় চিহ্ন লাগে।",
+      "answer_en": "if/else lets code make a decision: if the condition is true, do one thing; if false, do another. Example: if (marks >= 33) { console.log(\"Pass\"); } else { console.log(\"Fail\"); } — marks of 33 or more show 'Pass', otherwise 'Fail'. Games use the same idea: if health runs out, game over; otherwise the game continues. Conditions use symbols like == (is equal) and >= (greater than or equal)."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 23,
+      "question": "প্রতিটা অ্যাকাউন্টে আলাদা শক্ত পাসওয়ার্ড কেন, password manager কী?",
+      "phrasings": [
+        "প্রতিটা অ্যাকাউন্টে আলাদা শক্ত পাসওয়ার্ড কেন, password manager কী?",
+        "আলাদা পাসওয়ার্ড প্রতিটা অ্যাকাউন্টে",
+        "alada password prottek account e password manager ki",
+        "why different password for every account password manager",
+        "password manager কী"
+      ],
+      "answer_bn": "একই পাসওয়ার্ড সব অ্যাকাউন্টে ব্যবহার করলে একটা জায়গা থেকে ফাঁস হলেই অপরাধী সব অ্যাকাউন্টে ঢুকতে পারে — তাই প্রতিটা অ্যাকাউন্টে আলাদা, লম্বা আর শক্ত পাসওয়ার্ড দাও। এতগুলো মনে রাখা কঠিন বলে password manager আছে: একটা বিশ্বস্ত অ্যাপ যা সব পাসওয়ার্ড নিরাপদে গুছিয়ে রাখে, তোমাকে শুধু একটা মূল পাসওয়ার্ড মনে রাখতে হয়। আর মনে রাখো: পাসওয়ার্ড কাউকে বলা যাবে না, OTP-ও নয়।",
+      "answer_en": "If you use the same password on every account, one leak lets a criminal into all of them — so give every account a different, long, strong password. Remembering so many is hard, which is why password managers exist: one trusted app that keeps all your passwords safely organised, so you only remember one main password. And remember: never tell anyone your password, or your OTP."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 23,
+      "question": "Social engineering কী, পরিচিত সেজে OTP বা টাকা চাইলে কী করবো?",
+      "phrasings": [
+        "Social engineering কী, পরিচিত সেজে OTP বা টাকা চাইলে কী করবো?",
+        "social engineering পরিচিত সেজে otp চাওয়া",
+        "social engineering ki porichito seje taka chawa",
+        "what is social engineering fake call otp money",
+        "কল করে টাকা চাইলে যাচাই করা"
+      ],
+      "answer_bn": "Social engineering মানে প্রযুক্তি নয়, মানুষকে ঠকিয়ে তথ্য বা টাকা নেওয়া — যেমন পরিচিত বা অফিসের লোক সেজে কল/মেসেজে OTP বা টাকা চাওয়া। এমন হলে তাড়াহুড়ো করবে না: কল কেটে নিজে পরিচিত নম্বরে কল করে যাচাই করো, সত্যিই সে চেয়েছে কিনা। মনে রাখো: আসল ব্যাংক বা কোম্পানি কখনো OTP চায় না, আর 'এখনই পাঠাও, কাউকে বলো না' শুনলেই সেটা ফাঁদের লক্ষণ — বড়দের জানাও।",
+      "answer_en": "Social engineering means tricking people, not technology, to get information or money — like someone pretending to be a relative or an official, calling or messaging to ask for an OTP or money. If that happens, do not rush: hang up and call the known number yourself to verify whether they really asked. Remember: a real bank or company never asks for an OTP, and 'send it now, tell no one' is a sign of a trap — tell a trusted elder."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 23,
+      "question": "অচেনা APK বা ফাইল attachment খোলা কেন ঝুঁকির?",
+      "phrasings": [
+        "অচেনা APK বা ফাইল attachment খোলা কেন ঝুঁকির?",
+        "অচেনা apk ফাইল attachment ঝুঁকি",
+        "ochena apk file khola jhuki official store",
+        "danger of unknown apk attachment files",
+        "মেসেজে পাঠানো apk ইনস্টল করা যাবে"
+      ],
+      "answer_bn": "অচেনা APK বা ফাইল attachment-এর ভেতরে ভাইরাস লুকিয়ে থাকতে পারে — খুললেই ফোনের তথ্য চুরি বা অ্যাকাউন্টের ক্ষতি হতে পারে, এমনকি পাঠানো ব্যক্তির অ্যাকাউন্টও হ্যাক হয়ে থাকতে পারে। তাই কে পাঠিয়েছে আর আসল উৎস কী, আগে যাচাই করো; সন্দেহ হলে খুলবে না। অ্যাপ ইনস্টল শুধু অফিসিয়াল store থেকে — মেসেজে আসা APK ইনস্টল করা মানে নিজের হাতে দরজা খুলে দেওয়া।",
+      "answer_en": "An unknown APK or file attachment can hide a virus inside — opening it can steal phone data or harm your accounts, and even the sender's account may itself be hacked. So first verify who sent it and what the real source is; if in doubt, do not open it. Install apps only from the official store — installing an APK that arrived by message is like opening your own door to a stranger."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 23,
+      "question": "Browser extension-এর ঝুঁকি কী, কোনটা রাখবো কোনটা মুছবো?",
+      "phrasings": [
+        "Browser extension-এর ঝুঁকি কী, কোনটা রাখবো কোনটা মুছবো?",
+        "browser extension",
+        "browser extension jhuki permission dekha",
+        "browser extension risks permissions remove unused",
+        "অপ্রয়োজনীয় extension মুছে ফেলা"
+      ],
+      "answer_bn": "Browser extension তুমি যা দেখো তার অনেক কিছুই দেখতে পারে — কোনো কোনোটা পেজের লেখা, এমনকি টাইপ করা তথ্যও পড়তে পারে, যদি তেমন permission পায়। তাই শুধু দরকারি আর বিশ্বস্ত extension রাখো, অপ্রয়োজনীয়গুলো মুছে ফেলো, আর ইনস্টলের আগে permission দেখে নাও: সাধারণ কাজের extension যদি সব ওয়েবসাইটের তথ্য চায়, সেটা সন্দেহজনক। কম extension মানেই কম ঝুঁকি।",
+      "answer_en": "A browser extension can see much of what you see — some can read page text, even what you type, if they are given that permission. So keep only necessary, trusted extensions, delete the ones you do not need, and check permissions before installing: if a simple extension asks for data from all websites, that is suspicious. Fewer extensions means less risk."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 23,
+      "question": "অন্যের বা শেয়ার করা ডিভাইসে লগইন করলে কী সাবধানতা, incognito মানে কী?",
+      "phrasings": [
+        "অন্যের বা শেয়ার করা ডিভাইসে লগইন করলে কী সাবধানতা, incognito মানে কী?",
+        "শেয়ার করা ডিভাইসে লগইন logout incognito",
+        "shared device login logout incognito mane ki",
+        "login on shared device logout incognito not fully private",
+        "অন্যের ফোনে লগইন করে logout করা"
+      ],
+      "answer_bn": "অন্যের বা শেয়ার করা ডিভাইসে লগইন করলে কাজ শেষে অবশ্যই logout করো, নাহলে পরের মানুষ তোমার অ্যাকাউন্টে ঢুকতে পারবে; 'remember me' বা পাসওয়ার্ড সেভ করার প্রস্তাবেও না বলো। Incognito/private মোড শুধু ওই ডিভাইসে history জমতে দেয় না — কিন্তু ইন্টারনেট সেবাদাতা বা ওয়েবসাইট তোমাকে দেখতেই পারে, তাই incognito মানেই পুরোপুরি গোপন নয়। সবচেয়ে নিরাপদ: নিজের ডিভাইসেই লগইন করা।",
+      "answer_en": "If you log in on someone else's or a shared device, always log out when you finish, otherwise the next person can enter your account; also say no to 'remember me' and saving the password. Incognito/private mode only stops history being stored on that device — the internet provider and the website can still see you, so incognito does not mean fully hidden. The safest choice: log in only on your own device."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 23,
+      "question": "Scam হলে কী করবো, প্রমাণ রেখে report করি কিভাবে?",
+      "phrasings": [
+        "Scam হলে কী করবো, প্রমাণ রেখে report করি কিভাবে?",
+        "scam হলে প্রমাণ",
+        "scam hole proman rekhe report block kora",
+        "what to do after a scam keep evidence report",
+        "প্রতারণা হলে টাকা পাঠিয়ে থাকলে কী করবো"
+      ],
+      "answer_bn": "Scam হলে আগে প্রমাণ রাখো: screenshot, ফোন নম্বর, লিংক আর কথোপকথন মুছে ফেলবে না। তারপর সেই অ্যাকাউন্ট/নম্বর report ও block করো, আর বিশ্বস্ত বড়দের জানাও — লজ্জা পেয়ে চুপ থাকলে অপরাধী আরও মানুষকে ঠকাবে। টাকা পাঠিয়ে থাকলে দেরি না করে সেবাদাতাকে (যেমন মোবাইল ব্যাংকিং কোম্পানিকে) জানাও — যত তাড়াতাড়ি জানাবে, টাকা ফেরতের সম্ভাবনা তত বেশি।",
+      "answer_en": "If a scam happens, first keep the evidence: screenshots, the phone number, the link and the conversation — do not delete them. Then report and block that account or number, and tell a trusted elder — staying silent out of shame lets the criminal cheat more people. If you already sent money, inform the provider (such as the mobile banking company) without delay — the sooner you report, the better the chance of getting the money back."
+    },
+    {
+      "category": "কোডিং JavaScript",
+      "lesson": 24,
+      "question": "JavaScript-এ array কী, index আর length কিভাবে ব্যবহার করে?",
+      "phrasings": [
+        "JavaScript-এ array কী, index আর length কিভাবে ব্যবহার করে?",
+        "array index length javascript",
+        "javascript array index length kivabe bebohar kore",
+        "how to use array index and length in javascript",
+        "array-র প্রথম জিনিস বের করা javascript"
+      ],
+      "answer_bn": "Array হলো একটা নামে অনেক মানের তালিকা, বর্গ বন্ধনী [ ] দিয়ে বানানো হয়। প্রতিটা জিনিসের অবস্থান নম্বরকে index বলে, আর গোনা শুরু হয় 0 থেকে — প্রথমটা 0, দ্বিতীয়টা 1। length দিয়ে জানা যায় তালিকায় মোট কয়টা জিনিস আছে। উদাহরণ: const fruits = [\"আম\", \"কলা\", \"আপেল\"]; fruits[0] দিলে \"আম\", fruits[1] দিলে \"কলা\", আর fruits.length দিলে 3। শেষ জিনিসটা পেতে fruits[fruits.length - 1] লেখা হয়।",
+      "answer_en": "An array is a list of many values under one name, made with square brackets [ ]. Each item's position number is called its index, and counting starts from 0 — the first item is 0, the second is 1. length tells you how many items the list has in total. Example: const fruits = [\"mango\", \"banana\", \"apple\"]; fruits[0] gives \"mango\", fruits[1] gives \"banana\", and fruits.length gives 3. To get the last item, you write fruits[fruits.length - 1]."
+    },
+    {
+      "category": "কোডিং JavaScript",
+      "lesson": 24,
+      "question": "JavaScript-এ object কী, property কিভাবে পড়ে?",
+      "phrasings": [
+        "JavaScript-এ object কী, property কিভাবে পড়ে?",
+        "object property javascript",
+        "object property kivabe pore javascript",
+        "what is an object in javascript",
+        "object-এর property উদাহরণ"
+      ],
+      "answer_bn": "Object হলো একটা জিনিসের সব তথ্য একসাথে রাখার বাক্স — ভেতরে নাম-মান জোড়া থাকে, প্রতিটা জোড়াকে property বলে। বানানো হয় কোঁকড়া বন্ধনী { } দিয়ে, আর property পড়তে হয় ডট (.) দিয়ে। উদাহরণ: const player = { name: \"সাফায়েত\", score: 100 }; player.name দিলে \"সাফায়েত\", player.score দিলে 100। Array যেখানে ক্রম অনুযায়ী তালিকা রাখে, object সেখানে নাম ধরে তথ্য রাখে — গেমের চরিত্র, ব্যবহারকারী, পণ্য এসব object দিয়েই সাজানো হয়।",
+      "answer_en": "An object is a box that keeps all the information about one thing together — inside are name-value pairs, and each pair is called a property. It is made with curly brackets { }, and you read a property with a dot (.). Example: const player = { name: \"Safayet\", score: 100 }; player.name gives \"Safayet\" and player.score gives 100. Where an array keeps a list in order, an object keeps information by name — game characters, users and products are all organised with objects."
+    },
+    {
+      "category": "কোডিং JavaScript",
+      "lesson": 24,
+      "question": "JavaScript-এ for loop কিভাবে কাজ করে, কখন ব্যবহার করবো?",
+      "phrasings": [
+        "JavaScript-এ for loop কিভাবে কাজ করে, কখন ব্যবহার করবো?",
+        "for loop javascript",
+        "for loop kivabe kaj kore",
+        "how does a for loop work",
+        "for loop কিভাবে কাজ করে"
+      ],
+      "answer_bn": "For loop একই কাজ বারবার করে, যতবার তুমি বলো। এর তিনটা অংশ: শুরু, শর্ত, আর প্রতিবার বাড়ানো। উদাহরণ: for (let i = 1; i <= 5; i++) { console.log(i); } — এটা 1 থেকে 5 পর্যন্ত সংখ্যা দেখাবে: i শুরু 1-এ, শর্ত i <= 5 সত্য থাকা পর্যন্ত চলবে, প্রতিবার i এক করে বাড়বে। Array-র সব জিনিস একে একে দেখতে, স্কোর যোগ করতে, গেমে অনেক শত্রু বানাতে — যেখানেই একই কাজ পুনরাবৃত্তি, সেখানেই loop। শর্ত কখনো মিথ্যা না হলে loop থামবে না, তাই বাড়ানোর অংশটা ভুলো না।",
+      "answer_en": "A for loop does the same work again and again, as many times as you say. It has three parts: the start, the condition, and the step up each time. Example: for (let i = 1; i <= 5; i++) { console.log(i); } — this shows the numbers 1 to 5: i starts at 1, the loop runs while the condition i <= 5 is true, and i grows by one each round. Looking at every item in an array, adding up scores, making many enemies in a game — wherever the same work repeats, a loop belongs there. If the condition never becomes false the loop never stops, so never forget the step-up part."
+    },
+    {
+      "category": "কোডিং JavaScript",
+      "lesson": 24,
+      "question": "document.getElementById আর textContent দিয়ে পেজের লেখা বদলাই কিভাবে?",
+      "phrasings": [
+        "document.getElementById আর textContent দিয়ে পেজের লেখা বদলাই কিভাবে?",
+        "getelementbyid textcontent লেখা বদলানো",
+        "getelementbyid textcontent diye lekha bodlano kivabe",
+        "change page text with getelementbyid and textcontent",
+        "javascript দিয়ে html লেখা বদলানো উদাহরণ"
+      ],
+      "answer_bn": "JavaScript দিয়ে পেজের লেখা বদলাতে দুই ধাপ: আগে document.getElementById দিয়ে id ধরে সেই অংশটা খুঁজে বের করা, তারপর textContent দিয়ে নতুন লেখা বসানো। উদাহরণ: HTML-এ <p id=\"msg\">হ্যালো</p> থাকলে JavaScript-এ document.getElementById(\"msg\").textContent = \"স্বাগতম!\"; লিখলেই পেজে 'হ্যালো'-র বদলে 'স্বাগতম!' দেখাবে। id-টা HTML আর JavaScript দুই জায়গায় হুবহু এক হতে হবে, একটা অক্ষর ভুল হলেই কাজ করবে না। স্কোর, বার্তা, নাম — পেজে যা বদলায় তার শুরু এখানেই।",
+      "answer_en": "Changing page text with JavaScript takes two steps: first find that part by its id with document.getElementById, then set the new text with textContent. Example: if the HTML has <p id=\"msg\">Hello</p>, then writing document.getElementById(\"msg\").textContent = \"Welcome!\"; in JavaScript makes the page show 'Welcome!' instead of 'Hello'. The id must match exactly in both the HTML and the JavaScript — one wrong letter and it will not work. Scores, messages, names — everything that changes on a page starts here."
+    },
+    {
+      "category": "কোডিং JavaScript",
+      "lesson": 24,
+      "question": "Button click event কী, addEventListener দিয়ে কিভাবে বসায়?",
+      "phrasings": [
+        "Button click event কী, addEventListener দিয়ে কিভাবে বসায়?",
+        "button click event addeventlistener বসানো",
+        "button click event addeventlistener kivabe bosay",
+        "how to add a button click event with addeventlistener",
+        "বাটনে চাপ দিলে কাজ হওয়া javascript"
+      ],
+      "answer_bn": "Event মানে পেজে ঘটে যাওয়া ঘটনা — বাটনে চাপ, লেখা টাইপ করা, পেজ খোলা। addEventListener দিয়ে বলা হয়: এই ঘটনা ঘটলে এই কাজটা করো। উদাহরণ: document.getElementById(\"btn\").addEventListener(\"click\", function () { console.log(\"বাটনে চাপ পড়েছে\"); }); — id=\"btn\" বাটনে যতবার চাপ পড়বে, ততবার console-এ লেখাটা আসবে। গেমের শুরু বাটন, স্কোর বাড়ানো, ফর্ম পাঠানো — সবই click event দিয়ে চলে। মনে রাখো: function-টা শুধু নাম দিয়ে রাখা হয়, চাপ পড়লেই ব্রাউজার নিজে ডাকে।",
+      "answer_en": "An event is something that happens on the page — a button press, typing text, the page opening. addEventListener says: when this event happens, do this work. Example: document.getElementById(\"btn\").addEventListener(\"click\", function () { console.log(\"Button pressed\"); }); — every press on the button with id=\"btn\" puts that line in the console. A game's start button, raising a score, sending a form — all run on click events. Remember: the function is only handed over by name; the browser calls it itself when the press happens."
+    },
+    {
+      "category": "কোডিং JavaScript",
+      "lesson": 24,
+      "question": "JavaScript-এ === আর == এর পার্থক্য কী, কোনটা ব্যবহার করবো?",
+      "phrasings": [
+        "JavaScript-এ === আর == এর পার্থক্য কী, কোনটা ব্যবহার করবো?",
+        "কঠোর তুলনা javascript",
+        "triple equal double equal parthokko",
+        "strict equality javascript",
+        "তিনটা সমান চিহ্ন তুলনা"
+      ],
+      "answer_bn": "দুটোই সমান কিনা যাচাই করে, কিন্তু === কঠোর: মান আর type দুটোই মিলতে হবে। == ঢিলেঢালা: type আলাদা হলেও নিজে বদলে মেলানোর চেষ্টা করে, তাতে অদ্ভুত ভুল হয়। উদাহরণ: 5 == \"5\" দিলে true (সংখ্যা আর লেখা, তবু মিলিয়ে দিলো), কিন্তু 5 === \"5\" দিলে false (type আলাদা)। তাই সবসময় === ব্যবহার করো, আর অসমান যাচাইয়ে !== — এতে কোডের আচরণ আগে থেকে বোঝা যায়, লুকানো ভুল কমে।",
+      "answer_en": "Both check whether two things are equal, but === is strict: both the value and the type must match. == is loose: even if the types differ, it tries to convert and match them, which causes strange mistakes. Example: 5 == \"5\" gives true (a number and text, yet it matched them), but 5 === \"5\" gives false (different types). So always use ===, and !== for checking not-equal — then your code behaves predictably and hidden mistakes shrink."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 24,
+      "question": "HTTPS আর তালা চিহ্ন দেখে ওয়েবসাইট যাচাই করি কিভাবে?",
+      "phrasings": [
+        "HTTPS আর তালা চিহ্ন দেখে ওয়েবসাইট যাচাই করি কিভাবে?",
+        "https তালা চিহ্ন ওয়েবসাইট যাচাই",
+        "https tala chinno dekhe website jachai kivabe",
+        "how to check a website with https and the lock icon",
+        "ওয়েবসাইটের ঠিকানা আসল কিনা দেখা"
+      ],
+      "answer_bn": "ওয়েবসাইটে পাসওয়ার্ড বা টাকার তথ্য দেওয়ার আগে ঠিকানার শুরুতে https আর তালা চিহ্ন আছে কিনা দেখো — https মানে তোমার আর ওয়েবসাইটের মাঝের তথ্য গোপনে (encrypted) যাচ্ছে, মাঝপথে কেউ পড়তে পারবে না। তবে তালা থাকলেই ওয়েবসাইটটা আসল বা ভালো নয়: ভুয়া ওয়েবসাইটেও https থাকতে পারে। তাই ঠিকানার বানানও মিলিয়ে দেখো — আসল নামের কাছাকাছি বানানের ভুয়া সাইটই সবচেয়ে বেশি ঠকায়। দুটোই ঠিক থাকলে তবেই তথ্য দাও।",
+      "answer_en": "Before giving a password or money information to a website, check that the address starts with https and shows a lock icon — https means the information between you and the website travels encrypted, so nobody in the middle can read it. But a lock alone does not mean the website is real or good: fake websites can have https too. So also check the spelling of the address carefully — fake sites with names close to the real one cheat people the most. Only give information when both checks pass."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 24,
+      "question": "ভুয়া customer-care নম্বর বা সাপোর্টের ফাঁদ চিনবো কিভাবে?",
+      "phrasings": [
+        "ভুয়া customer-care নম্বর বা সাপোর্টের ফাঁদ চিনবো কিভাবে?",
+        "ভুয়া customer care নম্বর ফাঁদ চেনা",
+        "vua customer care number support fand chinbo kivabe",
+        "how to spot a fake customer care number scam",
+        "সাপোর্ট সেজে ফোন করে টাকা চাওয়া"
+      ],
+      "answer_bn": "ভুয়া customer-care ফাঁদে অপরাধী নিজেকে ব্যাংক/কোম্পানির সাপোর্ট সাজিয়ে কল বা মেসেজ করে, ভয় দেখায় ('অ্যাকাউন্ট বন্ধ হয়ে যাবে') আর OTP, পাসওয়ার্ড বা টাকা চায় — কখনো স্ক্রিন শেয়ার বা অ্যাপ ইনস্টল করতেও বলে। চেনার উপায়: আসল সাপোর্ট কখনো OTP/পাসওয়ার্ড চায় না, তাড়াহুড়ো করায় না। সন্দেহ হলে কল কেটে অফিসিয়াল অ্যাপ বা কার্ডের পেছনের নম্বরে নিজে কল করো — গুগলে পাওয়া যেকোনো নম্বরে নয়, ভুয়া নম্বর সেখানেও সাজানো থাকে। বড়দের জানানোও বুদ্ধিমানের কাজ।",
+      "answer_en": "In a fake customer-care trap, the criminal pretends to be bank or company support, calls or messages you, scares you ('your account will be closed') and asks for an OTP, password or money — sometimes even asking you to share your screen or install an app. How to spot it: real support never asks for an OTP or password, and never rushes you. If in doubt, hang up and call the number in the official app or on the back of the card yourself — not just any number found on Google, where fake numbers are planted too. Telling a trusted elder is also wise."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 24,
+      "question": "Live location শেয়ার করার ঝুঁকি কী, কখন কতক্ষণ শেয়ার করা নিরাপদ?",
+      "phrasings": [
+        "Live location শেয়ার করার ঝুঁকি কী, কখন কতক্ষণ শেয়ার করা নিরাপদ?",
+        "live location শেয়ার ঝুঁকি",
+        "live location share korar jhuki",
+        "sharing live location",
+        "লাইভ লোকেশন শেয়ার"
+      ],
+      "answer_bn": "Live location শেয়ার মানে অন্য কেউ প্রতি মুহূর্তে দেখতে পায় তুমি কোথায় আছো — ভুল মানুষের হাতে গেলে সে তোমাকে অনুসরণ করতে পারে, আর বাড়ি খালি কখন তাও বুঝতে পারে। তাই শুধু বিশ্বস্ত পরিবারের মানুষকে, দরকারের সময়টুকুর জন্য (যেমন যাত্রার সময়) শেয়ার করো, কাজ শেষ হলেই বন্ধ করে দাও। অচেনা বা অনলাইনে পরিচিত কাউকে live location কখনো নয়, আর সোশ্যাল মিডিয়ায় নিজের বাড়ি/স্কুলের সঠিক অবস্থান প্রকাশ করো না।",
+      "answer_en": "Sharing live location means someone else can see where you are at every moment — in the wrong hands they can follow you, and even work out when your home is empty. So share only with trusted family members, only for the time it is needed (such as during a journey), and turn it off as soon as the need ends. Never share live location with a stranger or someone you only know online, and do not publish the exact location of your home or school on social media."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 24,
+      "question": "পুরনো অব্যবহৃত অ্যাকাউন্ট মুছে ফেলা কেন দরকার, কিভাবে করবো?",
+      "phrasings": [
+        "পুরনো অব্যবহৃত অ্যাকাউন্ট মুছে ফেলা কেন দরকার, কিভাবে করবো?",
+        "পুরনো অব্যবহৃত অ্যাকাউন্ট মুছে ফেলা",
+        "purono obebohrito account muche fela keno dorkar",
+        "why delete old unused accounts and how",
+        "ব্যবহার না করা অ্যাকাউন্ট বন্ধ করা নিরাপত্তা"
+      ],
+      "answer_bn": "যে অ্যাকাউন্ট আর ব্যবহার করো না, সেটা ভুলে গেলেও তাতে তোমার নাম, ছবি আর তথ্য থেকে যায় — অপরাধী পুরনো দুর্বল পাসওয়ার্ড দিয়ে ঢুকে তোমার নামে প্রতারণা করতে পারে। তাই মাঝে মাঝে তালিকা করে দেখো কোন অ্যাকাউন্টগুলো আছে, যেগুলো লাগবে না সেগুলো সেটিংস থেকে স্থায়ীভাবে delete করো (শুধু logout নয়)। মুছার আগে দরকারি ছবি/তথ্য থাকলে নিজের কাছে রেখে নাও। কম অ্যাকাউন্ট মানেই আক্রমণের কম দরজা।",
+      "answer_en": "An account you no longer use still holds your name, photos and information even after you forget it — a criminal can get in with its old weak password and cheat people in your name. So from time to time list the accounts you have, and permanently delete the ones you do not need from their settings (not just log out). Before deleting, keep any photos or information you need. Fewer accounts means fewer doors for an attacker."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 24,
+      "question": "নিজের অ্যাপে login চেষ্টার সীমা (rate limit) বসিয়ে রক্ষা করি কিভাবে?",
+      "phrasings": [
+        "নিজের অ্যাপে login চেষ্টার সীমা (rate limit) বসিয়ে রক্ষা করি কিভাবে?",
+        "login চেষ্টার সীমা rate limit নিজের অ্যাপ রক্ষা",
+        "login chestar shima rate limit bosiye rokkha kivabe",
+        "protect my own app with login rate limiting",
+        "বারবার ভুল পাসওয়ার্ড দিলে অ্যাপ আটকানো"
+      ],
+      "answer_bn": "Rate limit মানে একটা কাজ নির্দিষ্ট সময়ে কতবার করা যাবে তার সীমা। নিজের অ্যাপের login-এ এটা বসালে অপরাধী হাজার হাজার পাসওয়ার্ড অনুমান করে ঢুকতে পারে না: যেমন একই অ্যাকাউন্টে ৫ বার ভুল পাসওয়ার্ড হলে ১৫ মিনিট অপেক্ষা করতে হবে, তারপর আবার চেষ্টা করা যাবে। এতে সঠিক ব্যবহারকারীর সামান্য অসুবিধা হলেও অ্যাকাউন্ট অনেক নিরাপদ থাকে। এটা নিজের অ্যাপ রক্ষার কৌশল — অন্যের অ্যাপে পরীক্ষা করা যাবে শুধু মালিকের স্পষ্ট অনুমতি থাকলেই।",
+      "answer_en": "A rate limit caps how many times an action can be done in a set time. Putting one on your own app's login stops a criminal from guessing thousands of passwords to get in: for example, after 5 wrong passwords on the same account, they must wait 15 minutes before trying again. It causes a small inconvenience for the real user, but the account stays far safer. This is a technique for protecting your own app — testing someone else's app is only allowed with the owner's clear permission."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 24,
+      "question": "পাসওয়ার্ড plain text-এ না রেখে hash করে রাখা মানে কী?",
+      "phrasings": [
+        "পাসওয়ার্ড plain text-এ না রেখে hash করে রাখা মানে কী?",
+        "পাসওয়ার্ড hash করে রাখা plain text নয়",
+        "password hash kore rakha",
+        "why store passwords hashed not plain text",
+        "ডেটাবেসে পাসওয়ার্ড নিরাপদে রাখার ধারণা"
+      ],
+      "answer_bn": "Plain text মানে পাসওয়ার্ড যেমন আছে তেমনই লিখে রাখা — ডেটাবেস ফাঁস হলেই সব পাসওয়ার্ড সরাসরি পড়া যায়। তার বদলে ভালো অ্যাপ পাসওয়ার্ডের hash রাখে: hash হলো একমুখী আঙুলের ছাপ, যা থেকে আসল পাসওয়ার্ড ফেরত পাওয়া যায় না। Login-এর সময় তুমি যা লিখলে তার hash বানিয়ে রাখা hash-এর সাথে মেলানো হয় — মিললেই বোঝা যায় পাসওয়ার্ড ঠিক, অথচ অ্যাপ নিজেও তোমার আসল পাসওয়ার্ড জানে না। তাই নিজের অ্যাপ বানালে কখনো plain text-এ পাসওয়ার্ড রাখবে না।",
+      "answer_en": "Plain text means storing the password exactly as it is — if the database leaks, every password can be read directly. Instead, a good app stores a hash of the password: a hash is a one-way fingerprint, and the real password cannot be recovered from it. At login, what you typed is hashed and compared with the stored hash — if they match, the password is right, yet the app itself never knows your real password. So when you build your own app, never store passwords in plain text."
+    },
+    {
+      "category": "কোডিং JavaScript",
+      "lesson": 25,
+      "question": "Template literal কী, লেখার ভেতরে variable বসাই কিভাবে?",
+      "phrasings": [
+        "Template literal কী, লেখার ভেতরে variable বসাই কিভাবে?",
+        "template literal লেখার ভেতরে variable বসানো",
+        "template literal diye lekhar bhetore variable bosano kivabe",
+        "what is a template literal in javascript",
+        "backtick দিয়ে লেখা বানানো javascript"
+      ],
+      "answer_bn": "Template literal হলো backtick (` `) চিহ্ন দিয়ে লেখা লেখা (string), যার ভেতরে ${ } দিয়ে সরাসরি variable-এর মান বসানো যায়। উদাহরণ: const score = 250; const msg = `আমার স্কোর ${score}`; — msg হবে \"আমার স্কোর 250\"। সাধারণ quote দিয়ে লিখলে \"আমার স্কোর \" + score এভাবে যোগ করতে হয়, যা লম্বা লেখায় ভুলের সুযোগ বাড়ায়। Template literal-এ লাইন ভেঙে লেখাও যায়। গেমের স্কোর, নাম, বার্তা দেখাতে এটা সবচেয়ে সহজ উপায়।",
+      "answer_en": "A template literal is text (a string) written with backtick (` `) marks, and inside it you can place a variable's value directly with ${ }. Example: const score = 250; const msg = `My score is ${score}`; — msg becomes \"My score is 250\". With ordinary quotes you would have to join pieces like \"My score is \" + score, which invites mistakes in longer text. A template literal can also span several lines. It is the easiest way to show a game's score, a name, or a message."
+    },
+    {
+      "category": "কোডিং JavaScript",
+      "lesson": 25,
+      "question": "Array-তে push() আর pop() দিয়ে জিনিস যোগ-বিয়োগ করি কিভাবে?",
+      "phrasings": [
+        "Array-তে push() আর pop() দিয়ে জিনিস যোগ-বিয়োগ করি কিভাবে?",
+        "array push pop যোগ বিয়োগ javascript",
+        "array te push pop diye jinish jog biyog kivabe",
+        "how to add and remove array items with push and pop",
+        "তালিকার শেষে নতুন জিনিস যোগ করা javascript"
+      ],
+      "answer_bn": "push() array-র শেষে নতুন জিনিস যোগ করে, আর pop() শেষের জিনিসটা বের করে দেয়। উদাহরণ: const bag = [\"কলা\", \"আম\"]; bag.push(\"আপেল\"); দিলে bag হবে [\"কলা\", \"আম\", \"আপেল\"]। তারপর bag.pop(); দিলে \"আপেল\" বের হয়ে যাবে, bag আবার [\"কলা\", \"আম\"]। pop() বের করা জিনিসটাও ফেরত দেয়, তাই const last = bag.pop(); লিখে সেটা ধরে রাখা যায়। গেমে নতুন শত্রু যোগ করা, ইনভেন্টরিতে জিনিস তোলা-ফেলা — এসব কাজে push/pop লাগে।",
+      "answer_en": "push() adds a new item to the end of an array, and pop() takes the last item out. Example: const bag = [\"banana\", \"mango\"]; bag.push(\"apple\"); makes bag [\"banana\", \"mango\", \"apple\"]. Then bag.pop(); removes \"apple\", and bag is [\"banana\", \"mango\"] again. pop() also returns the item it removed, so you can keep it with const last = bag.pop();. Adding a new enemy in a game, picking up or dropping inventory items — push and pop do that work."
+    },
+    {
+      "category": "কোডিং JavaScript",
+      "lesson": 25,
+      "question": "While loop কিভাবে কাজ করে, infinite loop থেকে বাঁচি কিভাবে?",
+      "phrasings": [
+        "While loop কিভাবে কাজ করে, infinite loop থেকে বাঁচি কিভাবে?",
+        "while loop শর্ত সত্য থাকলে চলতে থাকে",
+        "while loop kivabe kaj kore infinite loop theke banchi kivabe",
+        "how does a while loop work and avoid infinite loops",
+        "loop থামছে না পেজ আটকে গেছে javascript"
+      ],
+      "answer_bn": "While loop শর্ত সত্য থাকা পর্যন্ত একই কাজ বারবার করে। উদাহরণ: let hp = 3; while (hp > 0) { console.log(\"বেঁচে আছো\"); hp = hp - 1; } — hp কমতে কমতে 0 হলে শর্ত মিথ্যা হয়ে loop থামবে। বিপদ হলো infinite loop: ভেতরে মান না বদলালে শর্ত কখনো মিথ্যা হয় না, loop চলতেই থাকে আর পেজ আটকে যায়। তাই while loop লিখলেই নিজেকে জিজ্ঞেস করো: কোন লাইনটা শর্তকে একসময় মিথ্যা করবে? কতবার চলবে আগে থেকে জানা থাকলে for loop, আর শর্তের উপর নির্ভর করলে while loop ভালো।",
+      "answer_en": "A while loop repeats the same work as long as its condition stays true. Example: let hp = 3; while (hp > 0) { console.log(\"Still alive\"); hp = hp - 1; } — as hp falls to 0 the condition becomes false and the loop stops. The danger is an infinite loop: if the value never changes inside, the condition never becomes false, the loop runs forever and the page freezes. So whenever you write a while loop, ask yourself: which line will eventually make the condition false? Use a for loop when you know the count in advance, and a while loop when it depends on a condition."
+    },
+    {
+      "category": "কোডিং JavaScript",
+      "lesson": 25,
+      "question": "document.querySelector আর classList.toggle দিয়ে dark mode বানাই কিভাবে?",
+      "phrasings": [
+        "document.querySelector আর classList.toggle দিয়ে dark mode বানাই কিভাবে?",
+        "queryselector classlist toggle dark mode বানানো",
+        "queryselector classlist toggle diye dark mode banano kivabe",
+        "how to make dark mode with queryselector and classlist toggle",
+        "css selector দিয়ে element ধরা javascript"
+      ],
+      "answer_bn": "document.querySelector() CSS selector-এর মতো করে পেজের element ধরে: \"#btn\" দিলে id ধরে, \".card\" দিলে class ধরে প্রথম মিলে যাওয়া element-টা দেয়। classList.toggle() কোনো class থাকলে সরিয়ে দেয়, না থাকলে যোগ করে — মানে চালু/বন্ধ সুইচ। উদাহরণ: document.querySelector(\"#themeBtn\").addEventListener(\"click\", function () { document.body.classList.toggle(\"dark\"); }); — বাটনে চাপ দিলে body-তে dark class যোগ হবে, আবার চাপ দিলে সরে যাবে। CSS-এ .dark { background: black; color: white; } লিখলেই dark mode তৈরি।",
+      "answer_en": "document.querySelector() grabs a page element the CSS-selector way: \"#btn\" finds by id, \".card\" finds by class, and it returns the first matching element. classList.toggle() removes a class if it is there and adds it if it is not — an on/off switch. Example: document.querySelector(\"#themeBtn\").addEventListener(\"click\", function () { document.body.classList.toggle(\"dark\"); }); — pressing the button adds the dark class to the body, pressing again removes it. Write .dark { background: black; color: white; } in CSS and dark mode is ready."
+    },
+    {
+      "category": "কোডিং JavaScript",
+      "lesson": 25,
+      "question": "setTimeout আর setInterval-এর পার্থক্য কী, সময় কিভাবে দিই?",
+      "phrasings": [
+        "setTimeout আর setInterval-এর পার্থক্য কী, সময় কিভাবে দিই?",
+        "setinterval এর পার্থক্য",
+        "settimeout setinterval parthokko shomoy kivabe dei",
+        "difference between settimeout and setinterval",
+        "নির্দিষ্ট সময় পরে কাজ চালানো javascript"
+      ],
+      "answer_bn": "setTimeout() নির্দিষ্ট সময় পরে কাজটা একবার চালায়, setInterval() নির্দিষ্ট বিরতিতে বারবার চালাতে থাকে। সময় দিতে হয় millisecond-এ: 1000 millisecond = 1 সেকেন্ড। উদাহরণ: setTimeout(function () { console.log(\"৩ সেকেন্ড পরে\"); }, 3000); — লেখাটা ৩ সেকেন্ড পরে একবার আসবে। আর const timer = setInterval(function () { console.log(\"টিক\"); }, 1000); প্রতি সেকেন্ডে \"টিক\" দেখাবে, clearInterval(timer) না দেওয়া পর্যন্ত। গেমের কাউন্টডাউন, ঘড়ি, অ্যানিমেশনের ধাপ — এসবে এই দুটো লাগে।",
+      "answer_en": "setTimeout() runs a task once after a set delay, while setInterval() keeps running it again and again at a set gap. Time is given in milliseconds: 1000 milliseconds = 1 second. Example: setTimeout(function () { console.log(\"After 3 seconds\"); }, 3000); — the line appears once, 3 seconds later. And const timer = setInterval(function () { console.log(\"tick\"); }, 1000); shows \"tick\" every second until you call clearInterval(timer). Game countdowns, clocks, animation steps — these two do that work."
+    },
+    {
+      "category": "কোডিং JavaScript",
+      "lesson": 25,
+      "question": "localStorage দিয়ে high score রেখে পরে পড়ি কিভাবে?",
+      "phrasings": [
+        "localStorage দিয়ে high score রেখে পরে পড়ি কিভাবে?",
+        "localstorage high score রেখে পরে পড়া",
+        "localstorage diye high score rekhe pore pora kivabe",
+        "how to save a high score with localstorage",
+        "ব্রাউজারে ছোট তথ্য সেভ রাখা javascript"
+      ],
+      "answer_bn": "localStorage ব্রাউজারের ভেতরে ছোট তথ্য রেখে দেয়, পেজ বন্ধ করে আবার খুললেও থাকে। রাখতে localStorage.setItem(\"highScore\", \"250\"), পড়তে localStorage.getItem(\"highScore\") — পড়লে \"250\" লেখা হিসেবে আসে, সংখ্যা হিসেবে ব্যবহার করতে Number() দিয়ে বদলে নিতে হয়। আগে কিছু রাখা না থাকলে getItem null দেয়। উদাহরণ: const saved = Number(localStorage.getItem(\"highScore\")) || 0; সাবধান: পাসওয়ার্ড বা গোপন জিনিস localStorage-এ রাখা নিরাপদ নয় — পেজের যেকোনো script এটা পড়তে পারে। শুধু high score, সেটিংসের মতো সাধারণ তথ্য রাখো।",
+      "answer_en": "localStorage keeps small information inside the browser, and it stays even after the page is closed and reopened. Save with localStorage.setItem(\"highScore\", \"250\") and read with localStorage.getItem(\"highScore\") — the value comes back as text \"250\", so convert it with Number() before using it as a number. If nothing was saved before, getItem gives null. Example: const saved = Number(localStorage.getItem(\"highScore\")) || 0; Careful: passwords or secret things are not safe in localStorage — any script on the page can read it. Keep only ordinary information there, like a high score or settings."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 25,
+      "question": "Account recovery বা backup code কিভাবে নিরাপদে রাখবো?",
+      "phrasings": [
+        "Account recovery বা backup code কিভাবে নিরাপদে রাখবো?",
+        "backup code কিভাবে নিরাপদে রাখবো",
+        "backup code kivabe nirapode rakhbo",
+        "how to keep account backup codes safe",
+        "2-step backup code কাগজে লেখা"
+      ],
+      "answer_bn": "2-step verification চালু করলে অনেক সেবা কয়েকটা backup code দেয় — ফোন হারালে বা কোড না এলে এগুলো দিয়েই অ্যাকাউন্টে ঢোকা যায়। প্রতিটা code একবারই কাজ করে, ব্যবহার হলে শেষ। এগুলো কাগজে লিখে বাড়ির নিরাপদ জায়গায় অফলাইনে রাখো। ছবি তুলে গ্যালারিতে বা চ্যাটে পাঠিয়ে রাখবে না — ফোন বা অ্যাকাউন্ট অন্যের হাতে গেলে code-গুলোও তার হাতে যাবে, তখন 2-step-এর সুরক্ষাই শেষ। code শেষ হয়ে এলে সেটিংস থেকে নতুন সেট বানিয়ে পুরনোটা বাতিল করে দাও।",
+      "answer_en": "When you turn on 2-step verification, many services give you a set of backup codes — if you lose your phone or the code does not arrive, these get you into your account. Each code works only once; after use it is finished. Write them on paper and keep them offline in a safe place at home. Do not photograph them into your gallery or send them in a chat — if your phone or account falls into someone else's hands, the codes go with it and the 2-step protection is gone. When the codes run low, make a fresh set in settings, which cancels the old one."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 25,
+      "question": "ভুয়া email চিনবো কিভাবে, আসল ঠিকানা যাচাই করি কিভাবে?",
+      "phrasings": [
+        "ভুয়া email চিনবো কিভাবে, আসল ঠিকানা যাচাই করি কিভাবে?",
+        "ভুয়া email চিনবো কিভাবে",
+        "vua email chinbo kivabe ashol thikana jachai",
+        "how to spot a fake email and check the real address",
+        "email পাঠকের নাম নয় ঠিকানা মিলিয়ে দেখা"
+      ],
+      "answer_bn": "ভুয়া email-এ পাঠকের নাম আসল কোম্পানির মতো সাজানো থাকে, কিন্তু আসল email address-টা আলাদা হয় — প্রায়ই একটা অক্ষর বদলানো বা বাড়তি শব্দ যোগ করা। তাই নাম নয়, পুরো ঠিকানাটা অক্ষরে অক্ষরে মিলিয়ে দেখো। ভয় দেখানো ('অ্যাকাউন্ট বন্ধ হবে, এখনই ক্লিক করো') আর তাড়াহুড়ো করানো ভুয়া email-এর বড় লক্ষণ। সন্দেহ হলে email-এর link-এ click না করে নিজে official app বা website খুলে দেখো সেখানে সত্যিই কোনো সমস্যা আছে কিনা। আসল কোম্পানি email দিয়ে পাসওয়ার্ড বা OTP চায় না।",
+      "answer_en": "In a fake email the sender's name is dressed up like the real company, but the actual email address is different — often one letter changed or an extra word added. So check the full address letter by letter, not just the name. Scaring you ('your account will be closed, click now') and rushing you are big signs of a fake email. If in doubt, do not click the link in the email; open the official app or website yourself and see whether there really is a problem. A real company never asks for a password or OTP by email."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 25,
+      "question": "Screen share বা AnyDesk বসাতে বললে কী করবো?",
+      "phrasings": [
+        "Screen share বা AnyDesk বসাতে বললে কী করবো?",
+        "screen share anydesk বসাতে বললে না বলা",
+        "screen share anydesk bosate bolle ki korbo",
+        "what to do if asked to install anydesk or share screen",
+        "স্ক্রিন শেয়ার ফাঁদ অচেনা লোক"
+      ],
+      "answer_bn": "অচেনা কেউ ফোন/মেসেজে screen share করতে বা AnyDesk-জাতীয় app বসাতে বললে সরাসরি না বলো আর কল কেটে দাও। Screen share মানে সে তোমার ফোনের সবকিছু দেখতে পায় — OTP, পাসওয়ার্ড, ব্যাংকের তথ্য সব — আর অনেক সময় নিজেই চালাতেও পারে। ব্যাংক, বিকাশ বা কোনো কোম্পানি কখনো এভাবে screen দেখতে চায় না; যে চায় সে প্রতারক। সাহায্য সত্যিই লাগলে নিজে official নম্বরে কল করো, আর বড়দের জানাও। একবার বসিয়ে ফেললে app-টা মুছে ফেলো আর পাসওয়ার্ড বদলে নাও।",
+      "answer_en": "If a stranger on a call or message asks you to share your screen or install an AnyDesk-like app, say no straight away and hang up. Screen sharing means they can see everything on your phone — OTPs, passwords, bank information, all of it — and often they can control it too. A bank, bKash or any company never asks to see your screen like this; whoever asks is a fraudster. If you truly need help, call the official number yourself, and tell a trusted elder. If you already installed it once, delete the app and change your passwords."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 25,
+      "question": "নিজের ওয়েবসাইটে XSS থেকে রক্ষা পেতে innerHTML-এর বদলে কী ব্যবহার করবো?",
+      "phrasings": [
+        "নিজের ওয়েবসাইটে XSS থেকে রক্ষা পেতে innerHTML-এর বদলে কী ব্যবহার করবো?",
+        "xss রক্ষা innerhtml বদলে textcontent নিজের ওয়েবসাইট",
+        "xss theke rokkha innerhtml bodle textcontent bebohar",
+        "protect my own website from xss using textcontent",
+        "ব্যবহারকারীর লেখা নিরাপদে পেজে বসানো"
+      ],
+      "answer_bn": "XSS হলো এমন আক্রমণ যেখানে অন্যের লেখার ভেতরে লুকানো ক্ষতিকর script তোমার পেজে চলতে শুরু করে। নিজের ওয়েবসাইট রক্ষা করার সহজ নিয়ম: ব্যবহারকারীর লেখা innerHTML দিয়ে বসাবে না, কারণ innerHTML লেখাকে HTML হিসেবে পড়ে — ভেতরে script থাকলে তা চলতে পারে। তার বদলে textContent ব্যবহার করো: textContent লেখাকে শুধু লেখা হিসেবেই দেখায়, কোড হিসেবে চালায় না। উদাহরণ: নাম দেখাতে el.textContent = userName; — এটাই নিরাপদ। এটা নিজের সাইট রক্ষার কৌশল; অন্যের সাইটে আক্রমণ বানানো শেখানো হয় না।",
+      "answer_en": "XSS is an attack where a harmful script hidden inside someone else's text starts running on your page. The simple rule for protecting your own website: never place user text with innerHTML, because innerHTML reads the text as HTML — if a script is inside, it can run. Use textContent instead: textContent shows the text as plain text only and never runs it as code. Example: to show a name, el.textContent = userName; — that is the safe way. This is a technique for protecting your own site; building attacks on other people's sites is not taught."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 25,
+      "question": "নিজের অ্যাপে admin permission যাচাই server-এ কেন করতে হয়?",
+      "phrasings": [
+        "নিজের অ্যাপে admin permission যাচাই server-এ কেন করতে হয়?",
+        "admin permission যাচাই server নিজের অ্যাপ",
+        "admin permission jachai server e keno korte hoy",
+        "why check admin permission on the server in my own app",
+        "শুধু বাটন লুকানো নিরাপত্তা নয়"
+      ],
+      "answer_bn": "নিজের অ্যাপে শুধু admin বাটন লুকিয়ে রাখা বা client-এ admin=true দেখা নিরাপত্তা নয় — client মানে ব্যবহারকারীর ফোন/ব্রাউজার, সেখানে যা আছে তা বদলে ফেলা যায়, আর লুকানো বাটনের কাজটা সরাসরি অনুরোধ পাঠিয়েও করা যায়। তাই server প্রতিটা অনুরোধে নিজে যাচাই করবে: এই ব্যবহারকারী সত্যিই admin কিনা, এই কাজটা করার অনুমতি তার আছে কিনা। অনুমতি না থাকলে server কাজটা ফিরিয়ে দেবে, client যাই বলুক। মনে রাখো: client সাজায়, server সিদ্ধান্ত নেয় — নিরাপত্তার আসল তালা server-এই থাকে।",
+      "answer_en": "In your own app, merely hiding the admin button or checking admin=true on the client is not security — the client is the user's phone or browser, where anything can be changed, and the hidden button's work can be triggered by sending the request directly. So the server must check every request itself: is this user really an admin, and are they allowed to do this action? If not, the server refuses, whatever the client claims. Remember: the client decorates, the server decides — the real lock of security lives on the server."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 25,
+      "question": "Cracked বা mod করা paid app ব্যবহারের ঝুঁকি কী?",
+      "phrasings": [
+        "Cracked বা mod করা paid app ব্যবহারের ঝুঁকি কী?",
+        "cracked mod paid app ঝুঁকি malware ban",
+        "cracked mod kora paid app beboharer jhuki ki",
+        "risks of using cracked or modded paid apps",
+        "ফ্রিতে paid app mod ডাউনলোড নিরাপদ কিনা"
+      ],
+      "answer_bn": "Cracked/mod করা paid app ফ্রিতে পাওয়া গেলেও ঝুঁকি বড়: ভেতরে malware লুকানো থাকতে পারে যা পাসওয়ার্ড বা তথ্য চুরি করে, গেম/অ্যাকাউন্ট ban হতে পারে, আর official update পাওয়া যায় না বলে পুরনো দুর্বলতা থেকে যায়। কে বানিয়েছে জানা নেই এমন ফাইল ফোনে চালানো মানে অচেনা লোককে ঘরে ঢুকতে দেওয়া। নিরাপদ পথ: official version ব্যবহার করা, অথবা একই কাজের ফ্রি বিকল্প খোঁজা — অনেক ভালো ফ্রি app আছে। ফ্রি পাওয়ার লোভে অ্যাকাউন্ট আর ফোন দুটোই হারানো বুদ্ধিমানের কাজ নয়।",
+      "answer_en": "A cracked or modded paid app may be free, but the risks are big: malware can be hidden inside that steals passwords or information, your game or account can be banned, and with no official updates, old weaknesses stay open. Running a file made by unknown people on your phone is like letting a stranger into your home. The safe path: use the official version, or find a free alternative that does the same job — many good free apps exist. Losing both your account and your phone for something free is not a wise trade."
+    },
+    {
+      "category": "কোডিং Python",
+      "lesson": 26,
+      "question": "Python-এ print() দিয়ে লেখা দেখাই কিভাবে?",
+      "phrasings": [
+        "Python-এ print() দিয়ে লেখা দেখাই কিভাবে?",
+        "print দিয়ে লেখা দেখাই কিভাবে",
+        "python e print diye lekha dekhano kivabe",
+        "how to show text with print in python",
+        "python এ লেখা দেখানো print"
+      ],
+      "answer_bn": "Python-এ print() দিয়ে স্ক্রিনে লেখা বা সংখ্যা দেখানো হয়। লেখা দেখাতে quote-এর ভেতরে লিখতে হয়: print(\"আসসালামু আলাইকুম\") — চালালে স্ক্রিনে আসসালামু আলাইকুম দেখাবে। সংখ্যা দেখাতে quote লাগে না: print(250)। হিসাবও সরাসরি করা যায়: print(10 + 5) দিলে 15 দেখাবে। প্রতিটা print() নতুন লাইনে লেখে। এটাই Python-এর প্রথম ধাপ — প্রোগ্রাম চলছে কিনা, মান কত হলো, এসব দেখতে print() সবচেয়ে বেশি কাজে লাগে।",
+      "answer_en": "In Python, print() shows text or numbers on the screen. Text goes inside quotes: print(\"Hello\") — run it and Hello appears on the screen. Numbers need no quotes: print(250). You can even calculate directly: print(10 + 5) shows 15. Each print() writes on a new line. This is the first step in Python — checking whether a program is running and what a value became is mostly done with print()."
+    },
+    {
+      "category": "কোডিং Python",
+      "lesson": 26,
+      "question": "Python-এ variable কিভাবে বানাই, indentation মানে কী?",
+      "phrasings": [
+        "Python-এ variable কিভাবে বানাই, indentation মানে কী?",
+        "variable কিভাবে বানাই indentation",
+        "python variable banano indentation mane ki",
+        "python variables and indentation explained",
+        "python ফাঁকা জায়গা দিয়ে block বোঝানো"
+      ],
+      "answer_bn": "Python-এ variable বানাতে শুধু নাম = মান লিখলেই হয়, let/const লাগে না: score = 250, name = \"সাফায়েত\"। লাইনের শেষে semicolon (;) লাগে না। আর indentation মানে লাইনের শুরুতে ফাঁকা জায়গা (সাধারণত 4টা space) — Python-এ এই ফাঁকা জায়গাই বোঝায় কোন লাইন কোন block-এর ভেতরে, JavaScript-এর { } বন্ধনীর বদলে। উদাহরণ: if score > 100: লিখে পরের লাইনটা 4 space দিয়ে শুরু করলে সেটা if-এর ভেতরের কাজ। ফাঁকা জায়গা এলোমেলো হলে Python ভুল (IndentationError) দেখায়, তাই একই block-এ সব লাইনে সমান ফাঁকা রাখো।",
+      "answer_en": "In Python you make a variable by writing name = value — no let or const needed: score = 250, name = \"Safayet\". No semicolon (;) is needed at the end of a line. Indentation means the blank space at the start of a line (usually 4 spaces) — in Python that blank space is what shows which lines belong inside a block, instead of JavaScript's { } braces. Example: write if score > 100: and start the next line with 4 spaces, and that line is the work inside the if. Uneven blank space makes Python show an error (IndentationError), so keep the same spacing for every line in one block."
+    },
+    {
+      "category": "কোডিং Python",
+      "lesson": 26,
+      "question": "Python-এ input() দিয়ে লেখা নিয়ে int() দিয়ে সংখ্যা বানাই কিভাবে?",
+      "phrasings": [
+        "Python-এ input() দিয়ে লেখা নিয়ে int() দিয়ে সংখ্যা বানাই কিভাবে?",
+        "input দিয়ে লেখা নিয়ে int দিয়ে সংখ্যা",
+        "python input diye lekha niye int diye shongkha banano",
+        "python input and int conversion example",
+        "ব্যবহারকারীর কাছ থেকে বয়স নেওয়া python"
+      ],
+      "answer_bn": "input() ব্যবহারকারীর কাছ থেকে লেখা নেয় — কিন্তু যা-ই লিখুক, তা সবসময় লেখা (string) হিসেবে আসে, সংখ্যা লিখলেও। সংখ্যা হিসেবে হিসাব করতে int() দিয়ে বদলে নিতে হয়। উদাহরণ: age = int(input(\"তোমার বয়স কত? \")) — ব্যবহারকারী 16 লিখলে age হবে সংখ্যা 16, তারপর print(age + 1) দিলে 17 দেখাবে। int() না দিলে age + 1 ভুল দেখাবে, কারণ লেখার সাথে সংখ্যা যোগ হয় না। দশমিক সংখ্যার জন্য int()-এর বদলে float() ব্যবহার হয়।",
+      "answer_en": "input() takes text from the user — but whatever they type always arrives as text (a string), even if they type a number. To calculate with it as a number, convert it with int(). Example: age = int(input(\"How old are you? \")) — if the user types 16, age becomes the number 16, and print(age + 1) shows 17. Without int(), age + 1 gives an error, because text cannot be added to a number. For decimal numbers, use float() instead of int()."
+    },
+    {
+      "category": "কোডিং Python",
+      "lesson": 26,
+      "question": "Python-এ if, elif, else কিভাবে লিখি?",
+      "phrasings": [
+        "Python-এ if, elif, else কিভাবে লিখি?",
+        "if elif else কিভাবে লিখি",
+        "python e if elif else kivabe likhi",
+        "python if elif else example with indentation",
+        "python শর্ত দিয়ে সিদ্ধান্ত নেওয়া elif"
+      ],
+      "answer_bn": "Python-এ শর্ত দিয়ে সিদ্ধান্ত নিতে if, elif, else ব্যবহার হয়। প্রতিটা শর্তের শেষে colon (:) দিতে হয়, আর ভেতরের লাইন indentation দিয়ে (4 space) শুরু হয়। উদাহরণ: score = 250 লিখে — if score >= 200: তার নিচে ফাঁকা দিয়ে print(\"অসাধারণ\") — elif score >= 100: তার নিচে print(\"ভালো\") — else: তার নিচে print(\"আরো চেষ্টা করো\")। elif মানে 'আগেরটা না হলে এইটা দেখো', যত খুশি elif দেওয়া যায়। শর্তে সমান বোঝাতে ==, অসমান বোঝাতে != লিখতে হয় — একটা = মানে variable-এ মান রাখা।",
+      "answer_en": "In Python, decisions with conditions use if, elif and else. Each condition ends with a colon (:), and the lines inside start with indentation (4 spaces). Example: with score = 250 — if score >= 200: then indented print(\"Great\") — elif score >= 100: then print(\"Good\") — else: then print(\"Try more\"). elif means 'if the one before was not true, check this one', and you can use as many elif lines as you like. Equal is written == and not-equal is != — a single = means putting a value into a variable."
+    },
+    {
+      "category": "কোডিং Python",
+      "lesson": 26,
+      "question": "Python-এ list বানিয়ে append() আর len() ব্যবহার করি কিভাবে?",
+      "phrasings": [
+        "Python-এ list বানিয়ে append() আর len() ব্যবহার করি কিভাবে?",
+        "python list append len ব্যবহার",
+        "python list baniye append len bebohar kivabe",
+        "python list append and len example",
+        "python তালিকায় নতুন জিনিস যোগ করা append"
+      ],
+      "answer_bn": "Python-এ list হলো একসাথে অনেক জিনিসের তালিকা, [ ] বন্ধনীতে লেখা হয়: bag = [\"কলা\", \"আম\"]। শেষে নতুন জিনিস যোগ করতে append(): bag.append(\"আপেল\") দিলে bag হবে [\"কলা\", \"আম\", \"আপেল\"]। কয়টা জিনিস আছে জানতে len(): len(bag) দিলে 3 আসবে। প্রথম জিনিসটা পেতে bag[0] — গোনা শুরু হয় 0 থেকে, তাই bag[0] হলো \"কলা\", bag[1] হলো \"আম\"। গেমে শত্রুর তালিকা, ইনভেন্টরির জিনিস, স্কোরের তালিকা — এসব list দিয়ে রাখা হয়।",
+      "answer_en": "In Python a list holds many things together, written with [ ] brackets: bag = [\"banana\", \"mango\"]. To add a new item at the end use append(): bag.append(\"apple\") makes bag [\"banana\", \"mango\", \"apple\"]. To know how many items there are use len(): len(bag) gives 3. The first item is bag[0] — counting starts from 0, so bag[0] is \"banana\" and bag[1] is \"mango\". Enemy lists in a game, inventory items, score lists — these are kept in lists."
+    },
+    {
+      "category": "কোডিং Python",
+      "lesson": 26,
+      "question": "Python-এ for loop আর range() কিভাবে কাজ করে?",
+      "phrasings": [
+        "Python-এ for loop আর range() কিভাবে কাজ করে?",
+        "for loop আর range কিভাবে কাজ করে",
+        "python for loop range kivabe kaj kore",
+        "python for loop with range example",
+        "python একই কাজ বারবার করা loop"
+      ],
+      "answer_bn": "For loop একই কাজ বারবার করে। range() সংখ্যার ধারা বানায়: range(5) মানে 0, 1, 2, 3, 4 — শেষের সংখ্যাটা ধরে না। উদাহরণ: for i in range(5): তার নিচে indentation দিয়ে print(i) — চালালে 0 থেকে 4 পর্যন্ত এক এক করে দেখাবে। 1 থেকে 5 চাইলে range(1, 6) লিখতে হয়। List-এর উপরেও loop চলে: for item in bag: print(item) দিলে তালিকার প্রতিটা জিনিস এক এক করে দেখাবে। কতবার চলবে আগে জানা থাকলে for loop-ই সবচেয়ে সহজ।",
+      "answer_en": "A for loop repeats the same work. range() makes a sequence of numbers: range(5) means 0, 1, 2, 3, 4 — it does not include the last number. Example: for i in range(5): then indented print(i) — running it shows 0 to 4 one by one. For 1 to 5, write range(1, 6). A loop can also run over a list: for item in bag: print(item) shows each item in the list one by one. When you know in advance how many times it should run, the for loop is the easiest."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 26,
+      "question": "নিজের অ্যাপে SQL injection থেকে বাঁচতে parameterized query কেন ব্যবহার করবো?",
+      "phrasings": [
+        "নিজের অ্যাপে SQL injection থেকে বাঁচতে parameterized query কেন ব্যবহার করবো?",
+        "sql injection রক্ষা parameterized query নিজের অ্যাপ",
+        "sql injection theke banchte parameterized query bebohar",
+        "protect my own app from sql injection parameterized query",
+        "ডেটাবেসে নিরাপদে তথ্য খোঁজা query"
+      ],
+      "answer_bn": "SQL injection হলো এমন আক্রমণ যেখানে ব্যবহারকারীর লেখার ভেতরে লুকানো নির্দেশ ডেটাবেসে চলতে শুরু করে — যেমন নামের ঘরে অদ্ভুত লেখা দিয়ে অন্যের তথ্য বের করে নেওয়া। নিজের অ্যাপ রক্ষার নিয়ম: ব্যবহারকারীর লেখা সরাসরি query-র ভেতরে জুড়ে দেবে না। তার বদলে parameterized query ব্যবহার করো — query-তে জায়গা ফাঁকা রেখে (?) মানটা আলাদা করে পাঠানো হয়, তখন ডেটাবেস লেখাটাকে শুধু তথ্য হিসেবেই দেখে, নির্দেশ হিসেবে চালায় না। প্রায় সব ভাষা ও ডেটাবেস লাইব্রেরিতেই এই সুবিধা আছে। এটা নিজের অ্যাপ রক্ষার কৌশল; অন্যের অ্যাপে আক্রমণ বানানো শেখানো হয় না।",
+      "answer_en": "SQL injection is an attack where hidden instructions inside user text start running in the database — for example, strange text in a name box pulling out other people's information. The rule for protecting your own app: never join user text directly into a query. Use a parameterized query instead — the query leaves a placeholder (?) and the value is sent separately, so the database treats the text as plain data and never runs it as an instruction. Almost every language and database library offers this. This is a technique for protecting your own app; building attacks on other people's apps is not taught."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 26,
+      "question": "নিজের অ্যাপে file upload-এ file-এর ধরন আর size যাচাই করি কিভাবে?",
+      "phrasings": [
+        "নিজের অ্যাপে file upload-এ file-এর ধরন আর size যাচাই করি কিভাবে?",
+        "file upload ধরন size যাচাই নিজের অ্যাপ",
+        "file upload e file er dhoron size jachai kivabe",
+        "check file type and size on upload in my own app",
+        "শুধু ছবি upload নেওয়া বড় file আটকানো"
+      ],
+      "answer_bn": "নিজের অ্যাপে file upload নিলে দুটো যাচাই অবশ্যই করবে। এক, ধরন: শুধু ছবি নেওয়ার কথা হলে ছবিই নেবে — file-এর নামের শেষের অংশ (.jpg, .png) দেখেই বিশ্বাস করবে না, কারণ নাম বদলে যেকোনো file-কে ছবি সাজানো যায়; আসল ধরন (MIME type) যাচাই করতে হয়, আর সার্ভারে চালানো যায় এমন file কখনোই নেবে না। দুই, size: সর্বোচ্চ মাপ ঠিক করে দাও (যেমন ছবি 5 MB-এর বেশি নয়), নাহলে কেউ বিশাল file দিয়ে সার্ভারের জায়গা আর ব্যান্ডউইথ শেষ করে দিতে পারে। যাচাইটা server-এ করতে হয় — শুধু ফোনের অ্যাপে যাচাই যথেষ্ট নয়, কারণ সেটা এড়িয়ে সরাসরি অনুরোধ পাঠানো যায়।",
+      "answer_en": "If your own app accepts file uploads, always make two checks. First, type: if only images are allowed, accept only images — do not trust the end of the file name (.jpg, .png) alone, because any file can be renamed to look like a picture; check the real type (MIME type), and never accept a file the server could run. Second, size: set a maximum (for example, images no larger than 5 MB), otherwise someone can fill your server's space and bandwidth with a huge file. The checks must happen on the server — checking only in the phone app is not enough, because that can be skipped by sending the request directly."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 26,
+      "question": "নিজের অ্যাপে session timeout বা auto logout কেন নিরাপদ?",
+      "phrasings": [
+        "নিজের অ্যাপে session timeout বা auto logout কেন নিরাপদ?",
+        "session timeout auto logout নিজের অ্যাপ নিরাপদ",
+        "session timeout auto logout keno nirapod",
+        "why session timeout and auto logout are safer",
+        "অনেকক্ষণ ব্যবহার না হলে আবার login চাওয়া"
+      ],
+      "answer_bn": "Session timeout মানে অনেকক্ষণ ব্যবহার না হলে অ্যাপ নিজে থেকে logout করে আবার login চায়। এটা নিরাপদ কারণ: ফোন অন্যের হাতে গেলে বা কোথাও ফেলে এলে, খোলা অ্যাকাউন্টটা সে ব্যবহার করতে পারে না — কিছুক্ষণ পরেই তালা লেগে যায়। টাকার অ্যাপ, admin প্যানেলের মতো গুরুত্বপূর্ণ জায়গায় timeout ছোট রাখা হয়, সাধারণ অ্যাপে লম্বা রাখা যায়। নিজের অ্যাপ বানালে গুরুত্বপূর্ণ কাজের (পাসওয়ার্ড বদল, টাকা পাঠানো) আগে আবার পাসওয়ার্ড চাওয়াও ভালো অভ্যাস। ভারসাম্য রাখো: এত ছোটও নয় যে ব্যবহারকারী বিরক্ত হয়, এত লম্বাও নয় যে ঝুঁকি থেকে যায়।",
+      "answer_en": "Session timeout means that after a long time without use, the app logs out by itself and asks for login again. It is safer because if the phone ends up in someone else's hands or is left somewhere, they cannot use the open account — the lock closes after a while. Money apps and admin panels keep the timeout short; ordinary apps can keep it longer. In your own app, asking for the password again before important actions (changing the password, sending money) is also a good habit. Keep the balance: not so short that the user gets annoyed, not so long that the risk stays."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 26,
+      "question": "Bluetooth আর NFC দরকার না হলে বন্ধ রাখবো কেন?",
+      "phrasings": [
+        "Bluetooth আর NFC দরকার না হলে বন্ধ রাখবো কেন?",
+        "bluetooth আর nfc দরকার না হলে বন্ধ",
+        "bluetooth nfc dorkar na hole bondho rakha keno",
+        "why turn off bluetooth and nfc when not needed",
+        "অচেনা bluetooth pairing request গ্রহণ না করা"
+      ],
+      "answer_bn": "Bluetooth আর NFC চালু থাকলে কাছের অচেনা ডিভাইস তোমার ফোনকে দেখতে পায় আর pairing (জোড়া লাগানো) অনুরোধ পাঠাতে পারে। ভুল করে গ্রহণ করলে সে ফাইল পাঠাতে বা তথ্য নিতে পারে, আর চালু রাখলে ব্যাটারিও বেশি খরচ হয়। তাই দরকার না হলে দুটোই বন্ধ রাখো, দরকার হলে চালু করে কাজ শেষে আবার বন্ধ করো। অচেনা pairing request এলে কখনো গ্রহণ করবে না — নিজে যেটা শুরু করোনি, সেটা ফাঁদ হতে পারে। নিজের ইয়ারফোনের মতো চেনা ডিভাইসের সাথেই শুধু জোড়া লাগাও।",
+      "answer_en": "When Bluetooth and NFC are on, nearby unknown devices can see your phone and send pairing requests. Accepting one by mistake can let them send files or take information, and leaving them on also uses more battery. So keep both off when you do not need them, turn them on for the job, then turn them off again. Never accept an unknown pairing request — one you did not start yourself can be a trap. Pair only with devices you know, like your own earphones."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 26,
+      "question": "SIM swap প্রতারণা চিনবো কিভাবে, বাঁচবো কিভাবে?",
+      "phrasings": [
+        "SIM swap প্রতারণা চিনবো কিভাবে, বাঁচবো কিভাবে?",
+        "sim swap প্রতারণা চিনবো কিভাবে",
+        "sim swap protarona chinbo kivabe banchbo kivabe",
+        "how to spot and avoid sim swap fraud",
+        "হঠাৎ সিমে নেটওয়ার্ক নেই otp অন্যের হাতে"
+      ],
+      "answer_bn": "SIM swap প্রতারণায় প্রতারক তোমার নম্বরের নতুন সিম নিজের হাতে নিয়ে নেয় — তখন তোমার কল, SMS আর OTP তার ফোনে যায়, আর সে তোমার অ্যাকাউন্টে ঢুকতে পারে। লক্ষণ: হঠাৎ তোমার সিমে নেটওয়ার্ক চলে যাওয়া, অথচ আশেপাশে সবার ঠিক আছে; তার আগে অচেনা কল/মেসেজে ব্যক্তিগত তথ্য বা OTP চাওয়া। বাঁচার উপায়: OTP কাউকে কখনো দেবে না, অপারেটর সেজে কল এলেও না; নিজের ব্যক্তিগত তথ্য সোশ্যাল মিডিয়ায় কম দাও; আর নেটওয়ার্ক হঠাৎ গেলে দ্রুত অপারেটরের অফিসিয়াল নম্বরে/দোকানে যোগাযোগ করে সিম বন্ধ করাও আর গুরুত্বপূর্ণ অ্যাকাউন্টের পাসওয়ার্ড বদলাও।",
+      "answer_en": "In SIM swap fraud, the fraudster gets a new SIM for your number into their own hands — then your calls, SMS and OTPs go to their phone, and they can enter your accounts. Signs: your SIM suddenly loses network while everyone around you is fine; before that, unknown calls or messages asking for personal information or an OTP. How to stay safe: never give an OTP to anyone, even if the caller claims to be the operator; share less personal information on social media; and if your network suddenly disappears, quickly contact the operator's official number or shop to block the SIM, and change the passwords of important accounts."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 26,
+      "question": "Package বা library বসানোর আগে নামের বানান মিলিয়ে নেবো কেন?",
+      "phrasings": [
+        "Package বা library বসানোর আগে নামের বানান মিলিয়ে নেবো কেন?",
+        "package library নামের বানান typosquatting ফাঁদ",
+        "package library namer banan miliye neoa keno",
+        "typosquatting fake package names check spelling",
+        "ভুয়া library ডাউনলোড update রাখা নিরাপদ"
+      ],
+      "answer_bn": "Typosquatting ফাঁদে প্রতারক বিখ্যাত package/library-র নামের কাছাকাছি বানানে ভুয়া package ছেড়ে দেয় — একটা অক্ষর বদলানো বা বাড়তি। ভুল করে সেটা বসালে তার ভেতরের ক্ষতিকর কোড তোমার প্রজেক্টে চলতে শুরু করে। তাই package বসানোর আগে নামের বানান অক্ষরে অক্ষরে মিলিয়ে নাও, অফিসিয়াল পেজ থেকে নামটা কপি করো, আর ডাউনলোড সংখ্যা ও বানানেওয়ালা দেখে নাও — আসলটার ডাউনলোড অনেক বেশি হয়। আর যেসব library ব্যবহার করো সেগুলো update রাখো, কারণ পুরনো সংস্করণের জানা দুর্বলতা দিয়ে আক্রমণ সহজ হয়।",
+      "answer_en": "In the typosquatting trap, a fraudster publishes a fake package with a name spelled almost like a famous package or library — one letter changed or added. Install it by mistake and its harmful code starts running inside your project. So before installing a package, check the name letter by letter, copy the name from the official page, and look at the download count and the publisher — the real one has far more downloads. And keep the libraries you use updated, because known weaknesses in old versions make attacks easier."
     }
   ],
   "conversation": {

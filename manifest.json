@@ -1,8 +1,8 @@
 {
-  "version": "1.0.23",
-  "bundle": "bundle-1.0.23.html",
-  "sha256": "a634ac029e29c550cfbe764dbb0e530e550bd2d947cf2add947cf86686a9cc3b",
-  "size": 853036,
-  "notes_en": "Lesson 22: Coding CSS part 2 (display block/inline/inline-block/none, width/height/max-width and px vs %, border and border-radius, Flexbox basics, position static/relative/absolute, media queries for phone screens) plus ethical hacking and safety part 3 (backups, checking app permissions in Settings, fake public Wi-Fi hotspots and auto-connect, why software updates matter, free diamond/gift traps, input validation in safe code). Veyra now knows 481 things. Quiz Level 22 added.",
-  "notes_bn": "পাঠ ২২: কোডিং CSS ২য় অংশ (display block/inline/inline-block/none, width/height/max-width ও px বনাম %, border ও border-radius, Flexbox শুরু, position static/relative/absolute, ফোনের পর্দার জন্য media query) আর নৈতিক হ্যাকিং ও নিরাপত্তা ৩য় অংশ (ব্যাকআপ, Settings থেকে অ্যাপের permission যাচাই, ভুয়া পাবলিক Wi-Fi ও auto-connect, সফটওয়্যার আপডেট কেন জরুরি, ফ্রি ডায়মন্ড/উপহারের ফাঁদ, নিরাপদ কোডে input validation)। Veyra এখন ৪৮১টা জিনিস জানে। Quiz-এ Level 22 যোগ হয়েছে।"
+  "version": "1.0.27",
+  "bundle": "bundle-1.0.27.html",
+  "sha256": "3cd0e1bc81a6adeee7af9857cd3db6fd72a6db1435923a690f8734cf0c86dce8",
+  "size": 943787,
+  "notes_en": "Lesson 26: Coding Python part 1 (showing text with print(), variables and indentation instead of semicolons and braces, taking text with input() and converting it to a number with int(), if/elif/else with indentation, lists with append() and len(), for loops with range()) plus ethical hacking and safety part 7 (protecting your own app from SQL injection with parameterized queries, checking file type and size on uploads, why session timeout and auto logout are safer, turning Bluetooth and NFC off when not needed and refusing unknown pairing requests, spotting and avoiding SIM swap fraud, checking package name spelling against typosquatting traps and keeping libraries updated). Veyra now knows 529 things. Quiz Level 26 added.",
+  "notes_bn": "পাঠ ২৬: কোডিং Python ১ম অংশ (print() দিয়ে লেখা দেখানো, semicolon ও বন্ধনীর বদলে variable ও indentation, input() দিয়ে লেখা নিয়ে int() দিয়ে সংখ্যায় বদলানো, indentationসহ if/elif/else, append() ও len()সহ list, range()সহ for loop) আর নৈতিক হ্যাকিং ও নিরাপত্তা ৭ম অংশ (parameterized query দিয়ে নিজের অ্যাপে SQL injection থেকে রক্ষা, file upload-এ ধরন ও size যাচাই, session timeout ও auto logout কেন নিরাপদ, দরকার না হলে Bluetooth ও NFC বন্ধ রাখা ও অচেনা pairing request না নেওয়া, SIM swap প্রতারণা চেনা ও বাঁচা, typosquatting ফাঁদে package নামের বানান মেলানো ও library update রাখা)। Veyra এখন ৫২৯টা জিনিস জানে। Quiz-এ Level 26 যোগ হয়েছে।"
 }
