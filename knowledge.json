@@ -1,9 +1,9 @@
 {
   "name": "Veyra AI knowledge base",
   "company": "Qeyora",
-  "bundle_version": "1.0.29",
-  "total_items": 553,
-  "total_phrasings": 2493,
+  "bundle_version": "1.0.30",
+  "total_items": 565,
+  "total_phrasings": 2553,
   "lesson1_items": 121,
   "lesson2_items": 120,
   "lesson3_items": 12,
@@ -32,6 +32,7 @@
   "lesson26_items": 12,
   "lesson27_items": 12,
   "lesson28_items": 12,
+  "lesson29_items": 12,
   "categories": [
     {
       "category": "পরিচয় ও ভদ্রতা",
@@ -99,7 +100,7 @@
     },
     {
       "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
-      "count": 54
+      "count": 60
     },
     {
       "category": "কোডিং CSS",
@@ -112,6 +113,10 @@
     {
       "category": "কোডিং Python",
       "count": 18
+    },
+    {
+      "category": "কোডিং গেম",
+      "count": 6
     }
   ],
   "items": [
@@ -7584,6 +7589,174 @@
       ],
       "answer_bn": "কিছু ওয়েবসাইটে ঢুকলেই পপআপ আসে: \"তোমার browser পুরনো, এখনই Update করো\" — এটা প্রায় সবসময়ই ফাঁদ। আসল browser update ওয়েবসাইটের পপআপ থেকে হয় না; Android-এ আসল update আসে Play Store থেকে, আর browser নিজে তার সেটিংস থেকে update হয়। ওই \"Update\" বোতামে চাপ দিলে ক্ষতিকর অ্যাপ বা ফাইল নামতে পারে। আরেকটা ফাঁদ: সাইট বলে \"ভিডিও দেখতে notification Allow চাপো\" — Allow চাপলে সেই সাইট পরে বারবার ভুয়া সতর্কবার্তা আর বিজ্ঞাপনের notification পাঠাতে থাকে। নিয়ম সহজ: ওয়েবসাইটের পপআপে Update বা Allow চাপবে না, পেজটা বন্ধ করে দেবে। ভুল করে Allow দিয়ে ফেললে browser-এর সেটিংসে গিয়ে সেই সাইটের notification বন্ধ করে দাও।",
       "answer_en": "On some websites a popup appears as soon as you enter: \"Your browser is old, update now\" — this is almost always a trap. Real browser updates do not come from a website popup; on Android real updates come from the Play Store, and the browser updates itself from its own settings. Pressing that \"Update\" button can download a harmful app or file. Another trap: a site says \"Press Allow on notifications to watch the video\" — pressing Allow lets that site keep sending fake warning and advertisement notifications later. The rule is simple: do not press Update or Allow on a website popup; close the page. If you pressed Allow by mistake, go into the browser settings and turn off notifications for that site."
+    },
+    {
+      "category": "কোডিং গেম",
+      "lesson": 29,
+      "question": "Game loop কী, requestAnimationFrame দিয়ে update আর draw কিভাবে চলে?",
+      "phrasings": [
+        "Game loop কী, requestAnimationFrame দিয়ে update আর draw কিভাবে চলে?",
+        "game loop requestanimationframe update draw",
+        "game loop ki requestanimationframe diye",
+        "what is a game loop requestanimationframe update draw example",
+        "প্রতি frame এ game update draw"
+      ],
+      "answer_bn": "Game loop হলো গেমের হৃদস্পন্দন: প্রতি মুহূর্তে দুটো কাজ বারবার হয় — প্রথমে update (খেলোয়াড় কোথায় গেল, স্কোর কত হলো হিসাব করা), তারপর draw (সেই অবস্থা পর্দায় আঁকা)। JavaScript-এ ছোট উদাহরণ: function loop() { update(); draw(); requestAnimationFrame(loop); } তারপর একবার loop(); ডাকলেই শুরু। requestAnimationFrame ব্রাউজারকে বলে: \"পরের frame আঁকার ঠিক আগে আমাকে আবার ডাকো\" — ফলে গেম পর্দার গতির সাথে মিলিয়ে মসৃণ চলে, আর ট্যাব লুকানো থাকলে নিজে থেকেই থেমে ব্যাটারি বাঁচায়। প্রায় সব গেমের ভেতরেই এই loop থাকে; গেম মানেই এই update-draw চক্র।",
+      "answer_en": "The game loop is a game's heartbeat: two jobs repeat every moment — first update (work out where the player went, what the score is), then draw (paint that state on the screen). A small JavaScript example: function loop() { update(); draw(); requestAnimationFrame(loop); } then call loop() once to start. requestAnimationFrame tells the browser: \"call me again just before the next frame is painted\" — so the game runs smoothly in step with the screen, and pauses by itself when the tab is hidden, saving battery. Almost every game has this loop inside; a game is this update-draw cycle."
+    },
+    {
+      "category": "কোডিং গেম",
+      "lesson": 29,
+      "question": "Canvas-এ x আর y দিয়ে খেলোয়াড় আঁকি কিভাবে, fillRect কী?",
+      "phrasings": [
+        "Canvas-এ x আর y দিয়ে খেলোয়াড় আঁকি কিভাবে, fillRect কী?",
+        "canvas x y খেলোয়াড় fillrect",
+        "canvas e x y diye player anki fillrect",
+        "draw player on canvas fillrect x y example",
+        "ctx fillrect দিয়ে বাক্স আঁকা canvas"
+      ],
+      "answer_bn": "Canvas হলো ওয়েবপেজের ভেতরে আঁকার খাতা। প্রতিটা জিনিসের অবস্থান দুটো সংখ্যায় রাখা হয়: x (বাম থেকে ডানে কতদূর) আর y (উপর থেকে নিচে কতদূর) — মনে রাখো, canvas-এ y নিচের দিকে বাড়ে। আঁকার কলমটা পাওয়া যায় এভাবে: const ctx = canvas.getContext(\"2d\"); তারপর ctx.fillStyle = \"red\"; দিয়ে রং বেছে ctx.fillRect(x, y, 40, 40); লিখলে (x, y) জায়গা থেকে 40 পিক্সেল চওড়া আর 40 পিক্সেল লম্বা একটা লাল বাক্স আঁকা হয় — সেটাই তোমার খেলোয়াড় হতে পারে। প্রতি frame-এ আগে ctx.clearRect(0, 0, canvas.width, canvas.height); দিয়ে পুরনো ছবি মুছে, তারপর নতুন জায়গায় আবার আঁকতে হয় — নাহলে খেলোয়াড়ের পেছনে লম্বা দাগ পড়ে যাবে।",
+      "answer_en": "A canvas is a drawing sheet inside a web page. Every thing's position is kept in two numbers: x (how far from left to right) and y (how far from top to bottom) — remember, on a canvas y grows downwards. You get the drawing pen like this: const ctx = canvas.getContext(\"2d\"); then choose a colour with ctx.fillStyle = \"red\"; and write ctx.fillRect(x, y, 40, 40); to paint a red box 40 pixels wide and 40 pixels tall starting at (x, y) — that can be your player. Every frame, first erase the old picture with ctx.clearRect(0, 0, canvas.width, canvas.height); then draw again at the new place — otherwise the player leaves a long trail behind."
+    },
+    {
+      "category": "কোডিং গেম",
+      "lesson": 29,
+      "question": "খেলোয়াড় নাড়াতে velocity আর speed কিভাবে কাজ করে, সীমানায় clamp করি কিভাবে?",
+      "phrasings": [
+        "খেলোয়াড় নাড়াতে velocity আর speed কিভাবে কাজ করে, সীমানায় clamp করি কিভাবে?",
+        "খেলোয়াড় নাড়াতে velocity speed clamp সীমানা",
+        "player narate velocity speed x += speed clamp",
+        "move player velocity speed clamp to screen edge example",
+        "খেলোয়াড় পর্দার বাইরে যাওয়া আটকানো clamp"
+      ],
+      "answer_bn": "খেলোয়াড় নাড়ানো মানে প্রতি frame-এ তার x বা y একটু একটু বদলানো। speed হলো প্রতি frame-এ কত পিক্সেল যাবে, আর velocity হলো কোন দিকে কত গতিতে — যেমন vx = 3 মানে ডানদিকে, vx = -3 মানে বামদিকে। উদাহরণ: x += vx; লিখলে প্রতি frame-এ খেলোয়াড় vx পরিমাণ সরে, আর game loop-এ এটা বারবার চললেই মসৃণ চলাচল দেখায়। কিন্তু এভাবে চলতে থাকলে খেলোয়াড় পর্দার বাইরে হারিয়ে যাবে, তাই সীমানায় আটকাতে হয় — একে বলে clamp: x = Math.max(0, Math.min(x, canvas.width - 40)); এই এক লাইন x-কে 0 আর পর্দার ডান ধারের মধ্যে বেঁধে রাখে। লাফের ক্ষেত্রে vy-তে প্রতি frame-এ মাধ্যাকর্ষণ যোগ হয়, তাই খেলোয়াড় উপরে উঠে আবার নিচে নামে।",
+      "answer_en": "Moving a player means changing its x or y a little every frame. Speed is how many pixels it goes per frame, and velocity is how fast in which direction — for example vx = 3 means to the right, vx = -3 to the left. Example: writing x += vx; moves the player by vx every frame, and repeated inside the game loop this looks like smooth movement. But left like this the player would disappear off the screen, so it must be held at the edge — that is called clamping: x = Math.max(0, Math.min(x, canvas.width - 40)); this one line keeps x between 0 and the right edge of the screen. For a jump, gravity is added to vy every frame, so the player rises and then falls back down."
+    },
+    {
+      "category": "কোডিং গেম",
+      "lesson": 29,
+      "question": "Collision ধরা মানে কী, দুই বাক্সের AABB overlap যাচাই করি কিভাবে?",
+      "phrasings": [
+        "Collision ধরা মানে কী, দুই বাক্সের AABB overlap যাচাই করি কিভাবে?",
+        "collision aabb দুই বাক্স overlap যাচাই",
+        "collision dhora aabb overlap check",
+        "aabb collision detection two boxes overlap example",
+        "খেলোয়াড় শত্রুকে ছুঁয়েছে কিনা বোঝা collision"
+      ],
+      "answer_bn": "Collision মানে দুটো জিনিস একে অপরকে ছুঁয়েছে বা ধাক্কা খেয়েছে কিনা ধরা — খেলোয়াড় কয়েন তুললো কিনা, শত্রুর গায়ে লাগলো কিনা, এসবই collision দিয়ে বোঝা যায়। সবচেয়ে সহজ উপায় AABB: প্রতিটা জিনিসকে একটা বাক্স ধরে দেখা হয় বাক্স দুটো একে অপরের জায়গায় ঢুকেছে কিনা। উদাহরণ: function hit(a, b) { return a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.y + b.h && a.y + a.h > b.y; } — চারটা শর্তই সত্যি হলে বাক্স দুটো overlap করেছে, মানে ধাক্কা লেগেছে। এখানে w হলো বাক্সের চওড়া, h হলো লম্বা। বৃত্তের জন্য দূরত্ব মাপা হয়, কিন্তু বেশিরভাগ 2D গেমে এই বাক্স-যাচাই দিয়েই কাজ চলে।",
+      "answer_en": "Collision means detecting whether two things have touched or bumped into each other — whether the player picked up a coin, whether they touched an enemy, all of this is understood through collision. The simplest way is AABB: treat each thing as a box and check whether the two boxes have entered each other's space. Example: function hit(a, b) { return a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.y + b.h && a.y + a.h > b.y; } — if all four conditions are true, the boxes overlap, meaning they have collided. Here w is the box's width and h its height. Circles are checked by measuring distance, but in most 2D games this box check does the job."
+    },
+    {
+      "category": "কোডিং গেম",
+      "lesson": 29,
+      "question": "গেমে input নিই কিভাবে, keyboard arrow WASD আর touch button keys object দিয়ে?",
+      "phrasings": [
+        "গেমে input নিই কিভাবে, keyboard arrow WASD আর touch button keys object দিয়ে?",
+        "গেমে input keyboard arrow wasd touch keys object",
+        "game e input keyboard wasd touch button keys object",
+        "game input keys object arrow wasd touch example",
+        "keydown keyup দিয়ে কোন বোতাম চাপা আছে জানা"
+      ],
+      "answer_bn": "গেমে input নেওয়ার পরিষ্কার উপায় হলো একটা keys object রাখা, যেখানে কোন বোতাম এখন চাপা আছে তা লেখা থাকে। উদাহরণ: const keys = {}; তারপর window.addEventListener(\"keydown\", e => keys[e.key] = true); আর window.addEventListener(\"keyup\", e => keys[e.key] = false); — বোতাম চাপলে true, ছাড়লে false। তারপর update-এর ভেতরে: if (keys[\"ArrowRight\"] || keys[\"d\"]) x += 3; — এভাবে arrow বোতাম আর WASD দুটোই কাজ করে। ফোনের touch button-এর জন্যও একই কৌশল: বোতাম ছুঁলে keys.right = true, ছাড়লে false করে দিলে একই update কোড দুই জায়গাতেই চলে। এতে বোতাম ধরে রাখলে খেলোয়াড় চলতেই থাকে, যেটা গেমের জন্য জরুরি।",
+      "answer_en": "A clean way to take input in a game is to keep a keys object that records which buttons are pressed right now. Example: const keys = {}; then window.addEventListener(\"keydown\", e => keys[e.key] = true); and window.addEventListener(\"keyup\", e => keys[e.key] = false); — pressed means true, released means false. Then inside update: if (keys[\"ArrowRight\"] || keys[\"d\"]) x += 3; — this way both the arrow keys and WASD work. The same trick works for phone touch buttons: touching the button sets keys.right = true and releasing sets it false, so the same update code serves both. Holding a button down keeps the player moving, which a game needs."
+    },
+    {
+      "category": "কোডিং গেম",
+      "lesson": 29,
+      "question": "Score health আর game state মানে কী, playing থেকে gameover হয় কিভাবে?",
+      "phrasings": [
+        "Score health আর game state মানে কী, playing থেকে gameover হয় কিভাবে?",
+        "score health game state playing gameover",
+        "score health game state playing theke gameover",
+        "game state playing gameover score health example",
+        "খেলা শেষ হলে gameover অবস্থা বদল"
+      ],
+      "answer_bn": "Score আর health হলো গেমের সংখ্যা-তথ্য: কয়েন তুললে score += 10, শত্রু ছুঁলে health -= 1 — এগুলো সাধারণ variable-এ রাখা হয়, আর draw-তে পর্দায় লেখা হয়। Game state হলো গেম এখন কোন অবস্থায় আছে তার নাম, একটা লেখা variable-এ রাখা হয়: let state = \"playing\";। Update-এর ভেতরে শর্ত দেখে অবস্থা বদলায়: if (health <= 0) state = \"gameover\";। তারপর loop-এ অবস্থা অনুযায়ী কাজ ভাগ হয়: state \"playing\" হলে খেলোয়াড় নড়ে, \"gameover\" হলে খেলা থেমে \"Game Over\" লেখা আর আবার খেলার বোতাম দেখায়, \"menu\" হলে শুরুর পর্দা। বড় গেমেও এই একই ধারণা — menu, playing, paused, gameover — অবস্থা বদলালেই পুরো গেমের আচরণ বদলে যায়।",
+      "answer_en": "Score and health are a game's number-information: collecting a coin does score += 10, touching an enemy does health -= 1 — these are kept in ordinary variables and written on the screen during draw. Game state is the name of which condition the game is in right now, kept in a text variable: let state = \"playing\";. Inside update, conditions change the state: if (health <= 0) state = \"gameover\";. Then in the loop, work is divided by state: when the state is \"playing\" the player moves, when it is \"gameover\" play stops and a \"Game Over\" message with a play-again button shows, when it is \"menu\" the start screen shows. Big games use this same idea — menu, playing, paused, gameover — changing the state changes the whole game's behaviour."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 29,
+      "question": "CAPTCHA কেন দেওয়া হয়, bot ঠেকাতে মানুষের জন্য সহজ রেখে কিভাবে?",
+      "phrasings": [
+        "CAPTCHA কেন দেওয়া হয়, bot ঠেকাতে মানুষের জন্য সহজ রেখে কিভাবে?",
+        "captcha কেন দেওয়া হয় bot ঠেকাতে",
+        "captcha keno bot thekate manush",
+        "why captcha stop bots easy for humans",
+        "আমি রোবট নই captcha যাচাই"
+      ],
+      "answer_bn": "CAPTCHA হলো সেই ছোট যাচাই — \"আমি রোবট নই\" টিক দেওয়া বা ছবি বেছে দেওয়া — যার কাজ মানুষ আর স্বয়ংক্রিয় প্রোগ্রাম (bot) আলাদা করা। Bot হলে একটা প্রোগ্রাম সেকেন্ডে হাজার হাজার ভুয়া অ্যাকাউন্ট খুলতে বা login চেষ্টা করতে পারে; CAPTCHA সেই গতিটা ভেঙে দেয়, কারণ ছবি চেনার মতো কাজ bot-এর জন্য কঠিন কিন্তু মানুষের জন্য সহজ। নিজের ওয়েবসাইটে CAPTCHA বসালে ভুয়া signup আর spam অনেক কমে। তবে সব জায়গায় সবসময় CAPTCHA দিলে আসল মানুষও বিরক্ত হয়, তাই বুদ্ধিমান উপায় হলো: সাধারণত সহজ রাখা, আর সন্দেহজনক আচরণ দেখলেই (একই জায়গা থেকে বারবার চেষ্টা) তখন CAPTCHA দেখানো। মনে রাখো: CAPTCHA bot ঠেকায়, কিন্তু শক্ত password আর 2-step verification-এর বিকল্প নয়।",
+      "answer_en": "A CAPTCHA is that small check — ticking \"I am not a robot\" or picking pictures — whose job is to tell humans apart from automated programs (bots). A bot program can open thousands of fake accounts or try thousands of logins in seconds; a CAPTCHA breaks that speed, because recognising pictures is hard for a bot but easy for a human. Putting a CAPTCHA on your own website greatly reduces fake signups and spam. But showing it everywhere all the time annoys real people too, so the smart way is: keep things easy normally, and show the CAPTCHA only when suspicious behaviour appears (repeated tries from the same place). Remember: a CAPTCHA stops bots, but it is not a replacement for a strong password and 2-step verification."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 29,
+      "question": "নিজের ওয়েবসাইটে security header আর CSP দিয়ে রক্ষা করি কিভাবে?",
+      "phrasings": [
+        "নিজের ওয়েবসাইটে security header আর CSP দিয়ে রক্ষা করি কিভাবে?",
+        "security header csp নিজের ওয়েবসাইট রক্ষা",
+        "security header csp diye website rokkha",
+        "content security policy csp header protect my website",
+        "csp দিয়ে অন্য সাইটের কোড আটকানো"
+      ],
+      "answer_bn": "Security header হলো ওয়েবসাইটের পক্ষ থেকে ব্রাউজারকে দেওয়া সুরক্ষা-নির্দেশ: পেজের সাথে এই নিয়মগুলো পাঠিয়ে দেওয়া হয়, ব্রাউজার সেগুলো মেনে চলে। সবচেয়ে গুরুত্বপূর্ণ একটা হলো CSP (Content Security Policy): এটা বলে দেয় এই পেজে কোন জায়গার script, ছবি বা style চলতে পারবে — যেমন শুধু নিজের সাইটের। ফলে কোনো ক্ষতিকর script কোনোভাবে ঢুকলেও ব্রাউজার সেটা চালাতে অস্বীকার করে, যা XSS আক্রমণের ক্ষতি অনেক কমিয়ে দেয়। আরেকটা পরিচিত header হলো X-Content-Type-Options: nosniff, যেটা ফাইলের ধরন নিয়ে ব্রাউজারকে অনুমান করতে বারণ করে। এগুলো নিজের সাইটের সার্ভার থেকে পাঠানো হয়, একবার বসালে প্রতিটা পেজেই সুরক্ষা কাজ করে।",
+      "answer_en": "Security headers are protection instructions a website gives the browser: these rules are sent along with the page, and the browser obeys them. One of the most important is CSP (Content Security Policy): it says which places scripts, images or styles on this page may come from — for example, only your own site. So even if a harmful script somehow gets in, the browser refuses to run it, which greatly reduces the damage from XSS attacks. Another well-known header is X-Content-Type-Options: nosniff, which forbids the browser from guessing a file's type. These are sent from your own site's server, and once set up, the protection works on every page."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 29,
+      "question": "নিজের অ্যাপে IDOR ঠেকাতে ownership যাচাই server-এ কেন করতে হয়?",
+      "phrasings": [
+        "নিজের অ্যাপে IDOR ঠেকাতে ownership যাচাই server-এ কেন করতে হয়?",
+        "idor ঠেকাতে ownership যাচাই server",
+        "idor thekate ownership check server",
+        "prevent idor check ownership on server my app",
+        "id বদলে অন্যের তথ্য দেখা ঠেকানো"
+      ],
+      "answer_bn": "ধরো তোমার অ্যাপে প্রতিটা ব্যবহারকারীর নিজের নোট আছে, আর নোটের ঠিকানা হলো /note/5, /note/6 এভাবে নম্বর দিয়ে। কেউ যদি নিজের নম্বর বদলে অন্যের নম্বর বসিয়ে অন্যের নোট দেখতে পারে, সেই দুর্বলতার নাম IDOR। রক্ষার উপায় একটাই: server-এ প্রতিবার যাচাই করা যে এই নোটটা সত্যিই login করা ব্যবহারকারীরই কিনা — মালিক না হলে তথ্য দেওয়া হবে না। শুধু পর্দায় বোতাম লুকিয়ে রাখলে হবে না, কারণ ঠিকানা হাতে লিখেই ঢোকা যায়; যাচাইটা server-এই হতে হয়, যেখানে ব্যবহারকারী হাত দিতে পারে না। নিজের অ্যাপ বানানোর সময় নিয়মটা মনে রাখো: যে তথ্যই দাও, আগে দেখো চাওয়া মানুষটা তার মালিক কিনা। অন্যের অ্যাপে এভাবে ঢোকার চেষ্টা করা অপরাধ — এটা শুধু নিজের অ্যাপ রক্ষার জন্য।",
+      "answer_en": "Suppose your app gives every user their own notes, and a note's address is /note/5, /note/6, numbered like that. If someone can change their own number to another person's and see that person's note, that weakness is called IDOR. There is one way to protect against it: on the server, check every time whether this note truly belongs to the logged-in user — if they are not the owner, the information is not given. Merely hiding the button on the screen is not enough, because the address can be typed by hand; the check must happen on the server, where the user cannot reach. When building your own app, remember the rule: whatever information you give out, first check that the person asking is its owner. Trying to enter someone else's app this way is a crime — this is only for protecting your own app."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 29,
+      "question": "Password reset link-এর মেয়াদ আর একবার ব্যবহারের নিয়ম কেন জরুরি?",
+      "phrasings": [
+        "Password reset link-এর মেয়াদ আর একবার ব্যবহারের নিয়ম কেন জরুরি?",
+        "password reset link-এর মেয়াদ আর একবার ব্যবহার",
+        "password reset link meyad ekbar bebohar",
+        "password reset link expiry single use token",
+        "reset token মেয়াদ শেষ হলে কাজ করবে না"
+      ],
+      "answer_bn": "\"Forgot password\" চাপলে ইমেইলে একটা reset link আসে — সেই link-টাই তখন অ্যাকাউন্টের চাবি, তাই নিজের অ্যাপে এটা সাবধানে বানাতে হয়। দুটো নিয়ম সবচেয়ে জরুরি। এক: মেয়াদ — link-টা অল্প সময়ের (যেমন ৩০ মিনিট বা ১ ঘণ্টা) পর আর কাজ করবে না, যাতে পুরনো ইমেইল কারো হাতে গেলেও সে ঢুকতে না পারে। দুই: একবার ব্যবহার — password বদলানো হয়ে গেলেই link-টা বাতিল হয়ে যাবে, একই link দ্বিতীয়বার চলবে না। আর link-এর ভেতরের গোপন token-টা হতে হয় লম্বা আর অনুমান-অসম্ভব, আগের পাঠের secrets মডিউলের মতো নিরাপদ উপায়ে বানানো। নিজের অ্যাকাউন্টের ক্ষেত্রে: reset link চাইলে দ্রুত ব্যবহার করো, আর তুমি না চাইতেই এমন ইমেইল এলে link-এ চাপ দিও না — কেউ তোমার অ্যাকাউন্টে ঢোকার চেষ্টা করছে হতে পারে।",
+      "answer_en": "When you press \"Forgot password\", a reset link arrives by email — that link is then the key to the account, so in your own app it must be built carefully. Two rules matter most. One: expiry — after a short time (such as 30 minutes or 1 hour) the link stops working, so even if an old email reaches someone's hands they cannot get in. Two: single use — once the password has been changed, the link is cancelled and the same link will not work a second time. And the secret token inside the link must be long and impossible to guess, made the safe way like the secrets module from the earlier lesson. For your own account: if you asked for a reset link, use it quickly, and if such an email arrives without you asking, do not press the link — someone may be trying to enter your account."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 29,
+      "question": "AI দিয়ে বানানো ভুয়া কণ্ঠে টাকা চাইলে চিনবো কিভাবে, পরিবারের code word কী?",
+      "phrasings": [
+        "AI দিয়ে বানানো ভুয়া কণ্ঠে টাকা চাইলে চিনবো কিভাবে, পরিবারের code word কী?",
+        "ভুয়া কণ্ঠে টাকা চাইলে পরিবারের code word",
+        "ai bhua kontho taka chaile poribarer code word",
+        "deepfake voice scam family code word verify",
+        "পরিচিতের কণ্ঠ নকল করে প্রতারণা"
+      ],
+      "answer_bn": "এখন AI দিয়ে কারো কণ্ঠ নকল করা যায়: অল্প একটা voice নমুনা থেকেই পরিচিত মানুষের গলায় কথা বানানো সম্ভব। প্রতারক এটা দিয়ে ফোন করে বলতে পারে, \"আমি বিপদে আছি, এখনই টাকা পাঠাও\" — কণ্ঠটা বাবা, মা বা বন্ধুর মতোই শোনাবে। বাঁচার সহজ উপায়: পরিবারের মধ্যে আগে থেকে একটা গোপন code word ঠিক করে রাখো, যেটা শুধু পরিবারের মানুষ জানে। জরুরি টাকা চাওয়ার ফোন এলে code word জিজ্ঞেস করো; বলতে না পারলে টাকা পাঠাবে না। আরেকটা নিয়ম: ফোন কেটে নিজে পরিচিত নম্বরে আবার ফোন করে যাচাই করো — প্রতারকের নম্বরে নয়। তাড়াহুড়ো করানোই প্রতারণার চিহ্ন: আসল বিপদেও এক মিনিট যাচাই করলে ক্ষতি হয় না।",
+      "answer_en": "AI can now copy someone's voice: from a short voice sample, speech can be made in a familiar person's voice. A scammer can use this to phone and say, \"I am in trouble, send money right now\" — and the voice will sound just like your father, mother or friend. A simple way to stay safe: agree in advance on a secret family code word that only family members know. If an urgent call asking for money comes, ask for the code word; if they cannot say it, do not send money. Another rule: hang up and call back yourself on the known number to verify — not the scammer's number. Being rushed is the mark of a scam: even in a real emergency, one minute of checking does no harm."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 29,
+      "question": "নিজের অ্যাপে বিস্তারিত error message দেখানো কেন ঝুঁকির, generic error কেন নিরাপদ?",
+      "phrasings": [
+        "নিজের অ্যাপে বিস্তারিত error message দেখানো কেন ঝুঁকির, generic error কেন নিরাপদ?",
+        "বিস্তারিত error message দেখানো ঝুঁকি generic error",
+        "bistarito error message dekhano jhuki generic error",
+        "detailed error messages leak information generic error production",
+        "error এ database তথ্য ফাঁস ঠেকানো"
+      ],
+      "answer_bn": "কোডে ভুল হলে বিস্তারিত error message প্রোগ্রামারের জন্য উপকারী — কোন ফাইলের কোন লাইনে ভুল, database কী বললো, সব দেখা যায়। কিন্তু আসল ব্যবহারকারীর সামনে (production-এ) এই বিস্তারিত তথ্য দেখানো ঝুঁকির: এতে অ্যাপের ভেতরের গঠন, database-এর নাম, ফাইলের ঠিকানা ফাঁস হয়ে যায়, যা অপরাধীর কাজ সহজ করে দেয়। নিরাপদ উপায়: ব্যবহারকারীকে শুধু সাধারণ বার্তা দেখাও — \"দুঃখিত, কিছু একটা ভুল হয়েছে, আবার চেষ্টা করো\" — আর বিস্তারিত error-টা server-এর নিজের log-এ লিখে রাখো, যাতে তুমি পরে দেখে ঠিক করতে পারো। সহজ নিয়ম: ভুলের খবর তোমার কাছে বিস্তারিত, ব্যবহারকারীর কাছে সাধারণ।",
+      "answer_en": "When code goes wrong, a detailed error message helps the programmer — which file, which line, what the database said, everything is visible. But showing this detailed information to real users (in production) is risky: it leaks the app's inner structure, database names and file paths, making a criminal's work easier. The safe way: show the user only a general message — \"Sorry, something went wrong, please try again\" — and write the detailed error into the server's own log, so you can look at it later and fix it. The simple rule: error details in full for you, general for the user."
     }
   ],
   "conversation": {
