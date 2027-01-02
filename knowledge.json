@@ -1,9 +1,9 @@
 {
   "name": "Veyra AI knowledge base",
   "company": "Qeyora",
-  "bundle_version": "1.0.27",
-  "total_items": 529,
-  "total_phrasings": 2373,
+  "bundle_version": "1.0.28",
+  "total_items": 541,
+  "total_phrasings": 2433,
   "lesson1_items": 121,
   "lesson2_items": 120,
   "lesson3_items": 12,
@@ -30,6 +30,7 @@
   "lesson24_items": 12,
   "lesson25_items": 12,
   "lesson26_items": 12,
+  "lesson27_items": 12,
   "categories": [
     {
       "category": "পরিচয় ও ভদ্রতা",
@@ -97,7 +98,7 @@
     },
     {
       "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
-      "count": 42
+      "count": 48
     },
     {
       "category": "কোডিং CSS",
@@ -109,7 +110,7 @@
     },
     {
       "category": "কোডিং Python",
-      "count": 6
+      "count": 12
     }
   ],
   "items": [
@@ -7246,6 +7247,174 @@
       ],
       "answer_bn": "Typosquatting ফাঁদে প্রতারক বিখ্যাত package/library-র নামের কাছাকাছি বানানে ভুয়া package ছেড়ে দেয় — একটা অক্ষর বদলানো বা বাড়তি। ভুল করে সেটা বসালে তার ভেতরের ক্ষতিকর কোড তোমার প্রজেক্টে চলতে শুরু করে। তাই package বসানোর আগে নামের বানান অক্ষরে অক্ষরে মিলিয়ে নাও, অফিসিয়াল পেজ থেকে নামটা কপি করো, আর ডাউনলোড সংখ্যা ও বানানেওয়ালা দেখে নাও — আসলটার ডাউনলোড অনেক বেশি হয়। আর যেসব library ব্যবহার করো সেগুলো update রাখো, কারণ পুরনো সংস্করণের জানা দুর্বলতা দিয়ে আক্রমণ সহজ হয়।",
       "answer_en": "In the typosquatting trap, a fraudster publishes a fake package with a name spelled almost like a famous package or library — one letter changed or added. Install it by mistake and its harmful code starts running inside your project. So before installing a package, check the name letter by letter, copy the name from the official page, and look at the download count and the publisher — the real one has far more downloads. And keep the libraries you use updated, because known weaknesses in old versions make attacks easier."
+    },
+    {
+      "category": "কোডিং Python",
+      "lesson": 27,
+      "question": "Python-এ def দিয়ে নিজের function বানিয়ে return করি কিভাবে?",
+      "phrasings": [
+        "Python-এ def দিয়ে নিজের function বানিয়ে return করি কিভাবে?",
+        "def দিয়ে function বানিয়ে return python",
+        "python def diye function baniye return kori kivabe",
+        "how to define a function with def and return in python",
+        "python নিজের function যোগের উদাহরণ return"
+      ],
+      "answer_bn": "Python-এ নিজের function বানাতে def লিখে নাম আর বন্ধনী দিতে হয়, শেষে colon (:), ভেতরের লাইন indentation দিয়ে। উদাহরণ: def jog(a, b): তার নিচে ফাঁকা দিয়ে return a + b — এখানে a, b হলো বাইরে থেকে পাওয়া মান (parameter), আর return মানে ফলটা যেখান থেকে ডাকা হয়েছে সেখানে ফেরত পাঠানো। ব্যবহার: result = jog(10, 5) দিলে result হবে 15। শুধু print() করলে ফল স্ক্রিনে দেখায় কিন্তু পরে হিসাবের কাজে লাগানো যায় না — return করলে ফলটা variable-এ রেখে আবার ব্যবহার করা যায়। একই কাজ বারবার লাগলে function বানালে কোড ছোট আর পরিষ্কার থাকে।",
+      "answer_en": "In Python you make your own function with def, a name and brackets, ending with a colon (:), and the lines inside indented. Example: def jog(a, b): then indented return a + b — here a and b are values passed in from outside (parameters), and return means sending the result back to where the function was called. Using it: result = jog(10, 5) makes result 15. Just print() shows the result on screen but it cannot be used in later calculations — with return, the result can be kept in a variable and reused. When the same work is needed again and again, a function keeps the code short and clean."
+    },
+    {
+      "category": "কোডিং Python",
+      "lesson": 27,
+      "question": "Python dictionary-তে key:value রেখে .get() দিয়ে মান পড়ি কিভাবে?",
+      "phrasings": [
+        "Python dictionary-তে key:value রেখে .get() দিয়ে মান পড়ি কিভাবে?",
+        "python dictionary key value get দিয়ে মান",
+        "python dictionary key value get diye maan pori kivabe",
+        "python dictionary get default value example",
+        "python dictionary তে না থাকা key নিরাপদে"
+      ],
+      "answer_bn": "Python dictionary হলো key:value জোড়ার সংগ্রহ, { } বন্ধনীতে লেখা হয়: player = {\"name\": \"সাফায়েত\", \"score\": 250} — এখানে \"name\" আর \"score\" হলো key, তার পাশেরটা value। মান পড়তে player[\"score\"] দিলে 250 আসবে। কিন্তু না-থাকা key চাইলে, যেমন player[\"level\"], Python ভুল (KeyError) দেখিয়ে থেমে যাবে। নিরাপদ উপায় .get(): player.get(\"level\", 1) দিলে key না থাকলে default মান 1 আসবে, অ্যাপ থামবে না। গেমে খেলোয়াড়ের তথ্য, সেটিংস, জিনিসের দাম — নাম দিয়ে খুঁজতে হয় এমন তথ্য dictionary-তে রাখা সবচেয়ে সুবিধার।",
+      "answer_en": "A Python dictionary is a collection of key:value pairs, written with { } braces: player = {\"name\": \"Safayet\", \"score\": 250} — here \"name\" and \"score\" are keys, and what sits beside each is its value. To read a value, player[\"score\"] gives 250. But asking for a key that is not there, like player[\"level\"], makes Python stop with an error (KeyError). The safe way is .get(): player.get(\"level\", 1) returns the default value 1 when the key is missing, and the app does not stop. Player information in a game, settings, item prices — data you look up by name fits best in a dictionary."
+    },
+    {
+      "category": "কোডিং Python",
+      "lesson": 27,
+      "question": "Python while loop-এ break আর continue কিভাবে কাজ করে?",
+      "phrasings": [
+        "Python while loop-এ break আর continue কিভাবে কাজ করে?",
+        "while loop-এ break আর continue কিভাবে কাজ করে",
+        "python while loop break continue kivabe kaj kore",
+        "python while loop break and continue example",
+        "python অসীম loop এড়ানো while থামানো"
+      ],
+      "answer_bn": "Python while loop শর্ত সত্য থাকা পর্যন্ত চলতে থাকে: hp = 3, তারপর while hp > 0: নিচে indentation দিয়ে print(hp), তারপর hp = hp - 1 — hp কমতে কমতে 0 হলে loop থামবে। ভেতরে মান না বদলালে শর্ত কখনো মিথ্যা হবে না, loop অসীমভাবে চলবে আর প্রোগ্রাম আটকে যাবে — তাই কোন লাইন শর্তকে একসময় মিথ্যা করবে তা নিশ্চিত করো। break মানে loop থেকে এখনই পুরোপুরি বেরিয়ে যাওয়া, যেমন দরকারি জিনিস পেয়ে গেলে আর খোঁজার দরকার নেই। continue মানে এইবারের বাকিটা বাদ দিয়ে পরের চক্করে যাওয়া, যেমন একটা খারাপ মান এড়িয়ে বাকিগুলো চালিয়ে যাওয়া।",
+      "answer_en": "A Python while loop keeps running while its condition stays true: hp = 3, then while hp > 0: indented print(hp), then hp = hp - 1 — as hp falls to 0 the loop stops. If the value never changes inside, the condition never becomes false, the loop runs forever and the program gets stuck — so make sure some line will eventually make the condition false. break means leaving the loop completely right now, for example when you have found what you were looking for. continue means skipping the rest of this round and going to the next one, for example skipping one bad value and carrying on with the rest."
+    },
+    {
+      "category": "কোডিং Python",
+      "lesson": 27,
+      "question": "Python string-এ .strip(), .lower(), .upper(), .split() কিভাবে ব্যবহার করি?",
+      "phrasings": [
+        "Python string-এ .strip(), .lower(), .upper(), .split() কিভাবে ব্যবহার করি?",
+        "python string strip lower upper split ব্যবহার",
+        "python string strip lower upper split bebohar kivabe",
+        "python string methods strip lower upper split example",
+        "ব্যবহারকারীর লেখা পরিষ্কার করা python string"
+      ],
+      "answer_bn": "ব্যবহারকারীর লেখা পরিষ্কার করতে এই চারটা string পদ্ধতি খুব কাজে লাগে। .strip() দুই পাশের বাড়তি ফাঁকা জায়গা কেটে দেয়: \"  সাফায়েত  \".strip() দিলে \"সাফায়েত\"। .lower() সব অক্ষর ছোট করে: \"HELLO\".lower() দিলে \"hello\" — তাই নাম বা উত্তরের তুলনা করার আগে দুই পাশই lower() করলে বড়-ছোট হাতের অক্ষরের ভুল হয় না। .upper() উল্টোটা, সব বড় হাতের করে। .split() ফাঁকা জায়গা দিয়ে লেখা ভেঙে list বানায়: \"আম কলা আপেল\".split() দিলে [\"আম\", \"কলা\", \"আপেল\"]। উদাহরণ: name = input(\"নাম লেখো: \").strip() দিলে বাড়তি ফাঁকা ছাড়া পরিষ্কার নাম পাওয়া যায়।",
+      "answer_en": "These four string methods are very useful for cleaning up user text. .strip() cuts extra blank space from both ends: \"  Safayet  \".strip() gives \"Safayet\". .lower() makes every letter small: \"HELLO\".lower() gives \"hello\" — so lower() both sides before comparing a name or an answer, and capital-versus-small mistakes disappear. .upper() does the opposite, making everything capital. .split() breaks text at blank spaces into a list: \"mango banana apple\".split() gives [\"mango\", \"banana\", \"apple\"]. Example: name = input(\"Write your name: \").strip() gives a clean name with no extra spaces."
+    },
+    {
+      "category": "কোডিং Python",
+      "lesson": 27,
+      "question": "Python f-string দিয়ে লেখার ভেতরে variable-এর মান বসাই কিভাবে?",
+      "phrasings": [
+        "Python f-string দিয়ে লেখার ভেতরে variable-এর মান বসাই কিভাবে?",
+        "f-string দিয়ে লেখার ভেতরে variable",
+        "python f-string diye lekhar bhetore variable bosano",
+        "python f-string example insert variable value",
+        "python লেখা আর সংখ্যা একসাথে সাজানো f-string"
+      ],
+      "answer_bn": "F-string হলো লেখার ভেতরে সরাসরি variable-এর মান বসানোর সহজ উপায়। লেখার quote-এর ঠিক আগে f লিখতে হয়, আর যেখানে মান বসবে সেখানে { } বন্ধনীতে variable-এর নাম। উদাহরণ: name = \"সাফায়েত\", score = 250, তারপর print(f\"{name} এর স্কোর {score}\") দিলে স্ক্রিনে দেখাবে: সাফায়েত এর স্কোর 250। বন্ধনীর ভেতরে হিসাবও করা যায়: f\"দ্বিগুণ স্কোর {score * 2}\" দিলে 500 বসবে। আলাদা করে + দিয়ে লেখা আর সংখ্যা জোড়ার চেয়ে f-string পড়তে সহজ আর ভুলও কম হয়, কারণ সংখ্যাকে আগে লেখায় বদলাতে হয় না।",
+      "answer_en": "An f-string is the easy way to put a variable's value directly inside text. Write f just before the quote, and put the variable name in { } braces where the value should go. Example: name = \"Safayet\", score = 250, then print(f\"{name} scored {score}\") shows on screen: Safayet scored 250. You can even calculate inside the braces: f\"Double score {score * 2}\" puts 500. An f-string is easier to read and less error-prone than joining text and numbers with +, because the number does not have to be turned into text first."
+    },
+    {
+      "category": "কোডিং Python",
+      "lesson": 27,
+      "question": "Python try/except দিয়ে ভুল ধরে অ্যাপ crash আটকাই কিভাবে?",
+      "phrasings": [
+        "Python try/except দিয়ে ভুল ধরে অ্যাপ crash আটকাই কিভাবে?",
+        "try/except দিয়ে ভুল ধরে অ্যাপ crash",
+        "python try except diye bhul dhore crash atkai kivabe",
+        "python try except ValueError example",
+        "python int এ লেখা দিলে ভুল সামলানো"
+      ],
+      "answer_bn": "Try/except দিয়ে ঝুঁকির কাজটা try-এর ভেতরে রাখা হয়; ভুল হলে প্রোগ্রাম crash না করে except অংশটা চলে। উদাহরণ: try: তার নিচে age = int(input(\"বয়স লেখো: \")) — ব্যবহারকারী সংখ্যার বদলে লেখা দিলে int() ValueError ভুল তোলে — except ValueError: তার নিচে print(\"দয়া করে সংখ্যায় বয়স লেখো\")। তখন অ্যাপ বন্ধ না হয়ে বন্ধুসুলভ বার্তা দেখায়, ব্যবহারকারী আবার চেষ্টা করতে পারে। নিয়ম: যে ভুল আসতে পারে সেটার নাম ধরে except লেখো, সব ভুল একসাথে চুপচাপ গিলে ফেলো না — তাহলে আসল বাগ লুকিয়ে থাকে। ব্যবহারকারীর লেখা, ফাইল পড়া, ইন্টারনেটের উত্তর — এসব জায়গায় try/except সবচেয়ে দরকার।",
+      "answer_en": "With try/except, the risky work goes inside try; if something goes wrong, the except part runs instead of the program crashing. Example: try: then indented age = int(input(\"Write your age: \")) — if the user types words instead of a number, int() raises a ValueError — except ValueError: then indented print(\"Please write your age in numbers\"). The app then shows a friendly message instead of closing, and the user can try again. The rule: name the error you expect in except, and do not silently swallow every error — that hides real bugs. User text, reading files, internet replies — these are the places try/except is needed most."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 27,
+      "question": "নিজের অ্যাপে গোপন token বানাতে random নয়, secrets মডিউল কেন ব্যবহার করবো?",
+      "phrasings": [
+        "নিজের অ্যাপে গোপন token বানাতে random নয়, secrets মডিউল কেন ব্যবহার করবো?",
+        "গোপন token বানাতে secrets মডিউল random নয়",
+        "gopon token banate secrets module random noy keno",
+        "use secrets module not random for tokens python",
+        "অনুমান করা যায় না এমন কোড বানানো python"
+      ],
+      "answer_bn": "Python-এর random মডিউল গেম আর অনুশীলনের জন্য বানানো — এর সংখ্যাগুলো একটা নিয়ম মেনে আসে, তাই যথেষ্ট দেখলে পরেরটা অনুমান করা সম্ভব হতে পারে। গোপন token, যাচাই কোড, API key-এর মতো জিনিস অনুমান করা গেলে অন্য কেউ সেটা বানিয়ে তোমার অ্যাপে ঢুকতে পারবে। তাই এসবের জন্য secrets মডিউল: import secrets লিখে secrets.token_hex(16) দিলে অনুমান করা প্রায় অসম্ভব লম্বা গোপন লেখা পাওয়া যায়, আর secrets.choice() দিয়ে তালিকা থেকে নিরাপদে বাছা যায়। সহজ নিয়ম: মজার/গেমের এলোমেলো হলে random, নিরাপত্তার গোপন জিনিস হলে secrets।",
+      "answer_en": "Python's random module is made for games and practice — its numbers follow a pattern, so after seeing enough of them the next one can possibly be guessed. If a secret token, verification code or API key can be guessed, someone else can make one up and enter your app. So for those, use the secrets module: import secrets, then secrets.token_hex(16) gives a long secret text that is practically impossible to guess, and secrets.choice() picks safely from a list. The simple rule: random for fun and games, secrets for anything secret that guards safety."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 27,
+      "question": "নিজের ওয়েবসাইটে CSRF আক্রমণ থেকে বাঁচতে ফর্মে গোপন token যাচাই কেন করবো?",
+      "phrasings": [
+        "নিজের ওয়েবসাইটে CSRF আক্রমণ থেকে বাঁচতে ফর্মে গোপন token যাচাই কেন করবো?",
+        "csrf আক্রমণ থেকে রক্ষা ফর্মে গোপন token",
+        "csrf akromon theke rokkha forme gopon token jachai",
+        "protect my own website from csrf with form token",
+        "নিজের ওয়েবসাইটের ফর্ম নিরাপদ করা csrf"
+      ],
+      "answer_bn": "CSRF আক্রমণে তুমি একটা সাইটে login থাকা অবস্থায় অন্য একটা খারাপ পেজ তোমার ব্রাউজার দিয়ে গোপনে সেই সাইটে অনুরোধ পাঠিয়ে দেয় — যেমন সেটিংস বদলে দেওয়া — আর সাইট ভাবে অনুরোধটা তুমিই পাঠিয়েছো, কারণ তোমার login-এর প্রমাণ (cookie) সাথে গেছে। নিজের ওয়েবসাইট রক্ষার উপায়: প্রতিটা ফর্মে সার্ভারের বানানো একটা গোপন, অনুমান করা যায় না এমন token লুকিয়ে রাখা হয়, আর ফর্ম জমা এলে সার্ভার যাচাই করে tokenটা ঠিক আছে কিনা। খারাপ পেজ tokenটা জানে না, তাই তার পাঠানো অনুরোধ বাতিল হয়ে যায়। এটা শুধু নিজের সাইট রক্ষার কৌশল; আক্রমণ বানানো শেখানো হয় না।",
+      "answer_en": "In a CSRF attack, while you are logged in to one site, a bad page secretly makes your browser send a request to that site — for example changing a setting — and the site thinks you sent it, because your login proof (cookie) went along. The way to protect your own website: hide a secret, unguessable token made by the server in every form, and when the form is submitted the server checks that the token is correct. The bad page does not know the token, so its request is rejected. This is only a technique for protecting your own site; building the attack is not taught."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 27,
+      "question": "ছবি শেয়ারের আগে location বা EXIF তথ্য মুছবো কেন?",
+      "phrasings": [
+        "ছবি শেয়ারের আগে location বা EXIF তথ্য মুছবো কেন?",
+        "ছবি শেয়ারের আগে exif location মুছা",
+        "chhobi share er age exif location mucha keno",
+        "remove exif location data before sharing photos",
+        "ছবি থেকে বাড়ির ঠিকানা ফাঁস হওয়া আটকানো"
+      ],
+      "answer_bn": "অনেক ফোনের ছবির ভেতরে EXIF নামে লুকানো তথ্য থাকে — ছবি তোলার সময়, ফোনের মডেল, আর location চালু থাকলে ঠিক কোন জায়গায় ছবিটা তোলা হয়েছে তার মানচিত্রের অবস্থান পর্যন্ত। বাড়িতে তোলা ছবি এমনভাবে শেয়ার করলে অচেনা কেউ সেই তথ্য পড়ে তোমার বাড়ির ঠিকানা বের করে ফেলতে পারে। তাই ছবি শেয়ারের আগে location তথ্য মুছে দাও: ফোনের গ্যালারি/সেটিংসে ছবি শেয়ারের সময় location সরানোর অপশন থাকে, আর ক্যামেরা সেটিংসে ছবিতে location যোগ করা বন্ধ রাখলে তথ্যটা তৈরি-ই হয় না। বড় সোশ্যাল মিডিয়া সাইটগুলো অনেক সময় নিজেরাই এই তথ্য মুছে দেয়, কিন্তু সব জায়গায় দেয় না — নিজে মুছে দেওয়াই নিরাপদ।",
+      "answer_en": "Many phone photos carry hidden information called EXIF inside them — when the photo was taken, the phone model, and if location was on, even the map position of exactly where it was taken. Sharing a photo taken at home this way can let a stranger read that information and work out your home address. So remove the location information before sharing: phone galleries and settings have an option to strip location when sharing, and turning off adding location in the camera settings means the information is never created. Big social media sites often remove this information themselves, but not everywhere does — removing it yourself is the safe way."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 27,
+      "question": "ডাউনলোড করা ফাইল আসল কিনা checksum বা hash মিলিয়ে যাচাই করি কিভাবে?",
+      "phrasings": [
+        "ডাউনলোড করা ফাইল আসল কিনা checksum বা hash মিলিয়ে যাচাই করি কিভাবে?",
+        "ডাউনলোড ফাইল checksum hash মিলিয়ে যাচাই",
+        "download kora file checksum hash miliye jachai kivabe",
+        "verify downloaded file checksum hash matches official site",
+        "ফাইল বদলানো হয়েছে কিনা hash দিয়ে বোঝা"
+      ],
+      "answer_bn": "Checksum বা hash হলো ফাইলের একটা আঙুলের ছাপের মতো লম্বা কোড — ফাইলের ভেতরে একটা অক্ষর বদলালেও কোডটা পুরো বদলে যায়। অনেক অফিসিয়াল সাইট ডাউনলোডের পাশে এই hash লিখে দেয়। যাচাইয়ের উপায়: অফিসিয়াল সাইট থেকে hashটা নাও, তারপর নিজের ডাউনলোড করা ফাইলের hash বের করে দুটো অক্ষরে অক্ষরে মেলাও। মিললে ফাইলটা আসল আর পথে বদলানো হয়নি; না মিললে ফাইলটা ব্যবহার করবে না, মুছে ফেলে আবার অফিসিয়াল জায়গা থেকে নামাও। সাবধান: hashটা অবশ্যই অফিসিয়াল সাইট থেকে নিতে হবে — ফাইলের সাথে একই অচেনা জায়গা থেকে নিলে দুটোই ভুয়া হতে পারে।",
+      "answer_en": "A checksum or hash is a long code like a fingerprint of a file — change even one letter inside the file and the whole code changes. Many official sites write this hash beside the download. How to verify: take the hash from the official site, work out the hash of your downloaded file, and compare the two letter by letter. If they match, the file is genuine and was not changed on the way; if they do not match, do not use the file — delete it and download again from the official place. Careful: the hash must come from the official site — if it comes from the same unknown place as the file, both could be fake."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 27,
+      "question": "Least privilege মানে কী, দৈনন্দিন কাজে admin ক্ষমতা না রাখা কেন নিরাপদ?",
+      "phrasings": [
+        "Least privilege মানে কী, দৈনন্দিন কাজে admin ক্ষমতা না রাখা কেন নিরাপদ?",
+        "least privilege মানে admin ক্ষমতা না রাখা",
+        "least privilege mane ki admin khomota na rakha nirapod",
+        "what is least privilege and why avoid admin daily",
+        "শুধু দরকারি অনুমতি দেওয়া নিজের অ্যাপে"
+      ],
+      "answer_bn": "Least privilege মানে প্রত্যেককে শুধু তার কাজের জন্য যতটুকু অনুমতি দরকার, ঠিক ততটুকুই দেওয়া — তার বেশি নয়। দৈনন্দিন কাজে admin (সব ক্ষমতা) নিয়ে চললে ভুল করে বা ক্ষতিকর কিছু ঢুকলে পুরো সিস্টেমের ক্ষতি হতে পারে; সাধারণ অনুমতিতে চললে ক্ষতিটা ছোট জায়গায় আটকে থাকে। নিজের অ্যাপ বা গেমেও একই নিয়ম: সাধারণ খেলোয়াড়ের অ্যাকাউন্ট আর admin অ্যাকাউন্ট আলাদা রাখো, admin ক্ষমতা শুধু দরকারের সময় ব্যবহার করো, আর যাকে যে কাজের অনুমতি দরকার নেই তাকে সেটা দিও না। ক্ষমতা যত কম ছড়ানো, একটা অ্যাকাউন্ট বিপদে পড়লেও বাকিটা তত নিরাপদ।",
+      "answer_en": "Least privilege means giving each person only as much permission as their work needs — no more. Doing daily work with admin power (every power) means a mistake, or something harmful getting in, can damage the whole system; with ordinary permission the damage stays trapped in a small area. The same rule applies in your own app or game: keep ordinary player accounts and the admin account separate, use admin power only when it is needed, and do not give anyone a permission their work does not need. The less power is spread around, the safer the rest stays if one account falls into danger."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 27,
+      "question": "নিজের ইমেইলে অচেনা forwarding বা filter নিয়ম যাচাই করবো কেন?",
+      "phrasings": [
+        "নিজের ইমেইলে অচেনা forwarding বা filter নিয়ম যাচাই করবো কেন?",
+        "ইমেইলে অচেনা forwarding filter নিয়ম যাচাই",
+        "email e ochena forwarding filter niyom jachai keno",
+        "check email forwarding and filter rules for safety",
+        "মেইল গোপনে অন্য ঠিকানায় যাওয়া আটকানো"
+      ],
+      "answer_bn": "কেউ তোমার ইমেইল অ্যাকাউন্টে একবার ঢুকতে পারলে সে গোপনে একটা forwarding নিয়ম বসিয়ে দিতে পারে — তখন তোমার আসা মেইলের কপি তার ঠিকানায়ও যেতে থাকে, পাসওয়ার্ড বদলালেও নিয়মটা থেকে যেতে পারে। Filter নিয়ম দিয়েও মেইল লুকিয়ে ফেলা বা অন্য ফোল্ডারে সরিয়ে দেওয়া যায়, যাতে সতর্কবার্তার মেইল তুমি দেখতেই না পাও। তাই মাঝে মাঝে ইমেইলের সেটিংসে গিয়ে forwarding ঠিকানা আর filter নিয়মগুলো দেখে নাও: যেটা তুমি নিজে বানাওনি, সেটা মুছে দাও। অচেনা নিয়ম পেলে সেটাকে অ্যাকাউন্ট দখলের চিহ্ন ধরে পাসওয়ার্ড বদলাও, 2-step verification চালু করো, আর login করা ডিভাইসগুলোও যাচাই করো।",
+      "answer_en": "If someone once gets into your email account, they can secretly set up a forwarding rule — then copies of your incoming mail keep going to their address too, and the rule can stay even after you change the password. A filter rule can also hide mail or move it to another folder, so you never even see warning emails. So from time to time, open your email settings and look at the forwarding address and filter rules: delete any you did not make yourself. If you find an unknown rule, treat it as a sign the account was taken over — change the password, turn on 2-step verification, and check the signed-in devices too."
     }
   ],
   "conversation": {
