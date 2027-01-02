@@ -1,9 +1,9 @@
 {
   "name": "Veyra AI knowledge base",
   "company": "Qeyora",
-  "bundle_version": "1.0.36",
-  "total_items": 590,
-  "total_phrasings": 2680,
+  "bundle_version": "1.0.38",
+  "total_items": 602,
+  "total_phrasings": 2740,
   "lesson1_items": 122,
   "lesson2_items": 120,
   "lesson3_items": 12,
@@ -35,6 +35,7 @@
   "lesson29_items": 12,
   "lesson30_items": 12,
   "lesson31_items": 12,
+  "lesson32_items": 12,
   "categories": [
     {
       "category": "পরিচয় ও ভদ্রতা",
@@ -102,7 +103,7 @@
     },
     {
       "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
-      "count": 72
+      "count": 78
     },
     {
       "category": "কোডিং CSS",
@@ -119,6 +120,10 @@
     {
       "category": "কোডিং গেম",
       "count": 18
+    },
+    {
+      "category": "কোডিং অ্যাপ ও ওয়েব",
+      "count": 6
     }
   ],
   "items": [
@@ -8111,6 +8116,174 @@
       ],
       "answer_bn": "End-of-life মানে কোম্পানি ঘোষণা দিয়েছে এই app বা OS-এর জন্য আর কোনো update আসবে না। বিপদটা হলো: নতুন নিরাপত্তা ছিদ্র ধরা পড়লেও সেটা আর ঠিক করা হবে না, অথচ ছিদ্রের খবর সবার জানা হয়ে যায় — অপরাধীরা ঠিক সেই জানা ছিদ্র দিয়েই ঢোকে। তাই update বন্ধ হয়ে যাওয়া পুরনো OS-এর ফোনে ব্যাংকিং বা গুরুত্বপূর্ণ অ্যাকাউন্ট ব্যবহার ঝুঁকিপূর্ণ, আর সাপোর্ট শেষ app-এর বদলে update পাওয়া বিকল্প খুঁজতে হয়। ফোন কেনার সময়ও দেখে নাও কত বছর update পাওয়া যাবে — বেশি দিন update পাওয়া ফোন মানেই বেশি দিন নিরাপদ। পুরনো ফোনটা ফেলে দিতে না পারলে অন্তত তাতে টাকার অ্যাপ আর মূল ইমেইল রাখবে না।",
       "answer_en": "End-of-life means the company has announced that no more updates will come for this app or OS. The danger: even when new security holes are discovered, they will never be fixed, yet news of the holes becomes known to everyone — and criminals enter through exactly those known holes. So using banking or important accounts on a phone with an end-of-life OS is risky, and an unsupported app should be replaced with an alternative that still gets updates. When buying a phone, also check how many years of updates it will receive — a phone updated for longer stays safe for longer. If you cannot replace the old phone, at least keep money apps and your main email off it."
+    },
+    {
+      "category": "কোডিং অ্যাপ ও ওয়েব",
+      "lesson": 32,
+      "question": "Frontend আর Backend-এর পার্থক্য কী, কোনটা ব্রাউজারে আর কোনটা সার্ভারে চলে?",
+      "phrasings": [
+        "Frontend আর Backend-এর পার্থক্য কী, কোনটা ব্রাউজারে আর কোনটা সার্ভারে চলে?",
+        "frontend আর backend-এর পার্থক্য",
+        "frontend backend parthokko browser server",
+        "difference between frontend and backend",
+        "ওয়েবসাইটের সামনের অংশ আর পেছনের অংশ কোডিং"
+      ],
+      "answer_bn": "একটা ওয়েব অ্যাপের দুই অংশ। Frontend হলো যা ব্যবহারকারী দেখে আর ছোঁয় — বোতাম, লেখা, ছবি, রঙ; এটা চলে ব্যবহারকারীর ব্রাউজারে, HTML/CSS/JavaScript দিয়ে। Backend হলো পেছনের অংশ যা চোখে দেখা যায় না — সার্ভারে চলে, ডেটাবেসে তথ্য রাখে, login যাচাই করে, হিসাব করে। উদাহরণ: YouTube-এ ভিডিওর থাম্বনেইল আর play বোতাম frontend; কোন ভিডিও দেখাবে, তোমার অ্যাকাউন্ট কোনটা — এই সিদ্ধান্ত backend-এর। সহজ মনে রাখা: দোকানের সাজানো সামনের অংশ frontend, গুদাম আর হিসাবের খাতা backend। দুটো অংশ ইন্টারনেট দিয়ে কথা বলে — frontend অনুরোধ পাঠায়, backend উত্তর দেয়।",
+      "answer_en": "A web app has two parts. The frontend is what the user sees and touches — buttons, text, pictures, colours; it runs in the user's browser, built with HTML/CSS/JavaScript. The backend is the hidden part behind it — it runs on a server, stores information in a database, checks logins, and does the calculations. Example: on YouTube, the video thumbnail and play button are frontend; deciding which video to show and which account is yours is the backend's job. An easy way to remember: the decorated front of a shop is the frontend, the storeroom and account book are the backend. The two parts talk over the internet — the frontend sends a request, the backend sends back an answer."
+    },
+    {
+      "category": "কোডিং অ্যাপ ও ওয়েব",
+      "lesson": 32,
+      "question": "HTTP status code 200 404 500 মানে কী, response দেখে বুঝি কিভাবে?",
+      "phrasings": [
+        "HTTP status code 200 404 500 মানে কী, response দেখে বুঝি কিভাবে?",
+        "http status code 200 404 500 মানে",
+        "http status code 200 404 500 mane ki",
+        "what do http status codes 200 404 500 mean",
+        "সার্ভারের উত্তরের নম্বর দেখে সফল না ভুল বোঝা"
+      ],
+      "answer_bn": "ব্রাউজার সার্ভারকে কিছু চাইলে সার্ভার উত্তরের সাথে একটা নম্বর পাঠায় — এটাই HTTP status code, যা বলে অনুরোধটা কেমন গেল। 200 মানে সফল: যা চেয়েছো পেয়ে গেছো। 404 মানে পাওয়া যায়নি: ওই ঠিকানায় কিছু নেই, যেমন ভুল লিংকে গেলে। 500 মানে সার্ভারের নিজের ভুল: তোমার অনুরোধ ঠিক ছিল, কিন্তু সার্ভারের কোডে গণ্ডগোল হয়েছে। মনে রাখার কৌশল: 2 দিয়ে শুরু মানে ভালো, 4 দিয়ে শুরু মানে চাওয়ার দিকের ভুল (ভুল ঠিকানা, অনুমতি নেই), 5 দিয়ে শুরু মানে সার্ভারের দিকের ভুল। নিজের ওয়েবসাইট বানালে এই নম্বর দেখেই বুঝতে পারবে সমস্যা কোথায় — পেজ নেই, নাকি তোমার সার্ভারের কোড ভেঙেছে।",
+      "answer_en": "When the browser asks a server for something, the server sends a number along with its answer — that is the HTTP status code, and it says how the request went. 200 means success: you got what you asked for. 404 means not found: nothing exists at that address, like following a wrong link. 500 means the server's own error: your request was fine, but something broke in the server's code. A memory trick: starting with 2 means good, starting with 4 means a mistake on the asking side (wrong address, no permission), and starting with 5 means a mistake on the server side. When you build your own website, this number tells you where the problem is — the page does not exist, or your server code is broken."
+    },
+    {
+      "category": "কোডিং অ্যাপ ও ওয়েব",
+      "lesson": 32,
+      "question": "Form validation ক্লায়েন্ট আর সার্ভার দুই জায়গায় কেন লাগে?",
+      "phrasings": [
+        "Form validation ক্লায়েন্ট আর সার্ভার দুই জায়গায় কেন লাগে?",
+        "form validation ক্লায়েন্ট সার্ভার দুই জায়গায় কেন",
+        "form validation client server dui jaygay keno lage",
+        "why validate a form on both client and server",
+        "ফর্ম যাচাই ব্রাউজারে আর সার্ভারে আবার করা"
+      ],
+      "answer_bn": "Form validation মানে ফর্মে লেখা তথ্য ঠিক আছে কিনা যাচাই করা — যেমন ইমেইলের ঘরে @ আছে কিনা, পাসওয়ার্ড যথেষ্ট লম্বা কিনা। এটা দুই জায়গায় করতে হয়, দুটো আলাদা কারণে। ক্লায়েন্টে (ব্রাউজারে) যাচাই ব্যবহারকারীর সুবিধার জন্য: ভুল হলে সাথে সাথে জানানো যায়, সার্ভার পর্যন্ত যাওয়ার অপেক্ষা লাগে না। উদাহরণ: required লিখে দিলে খালি ঘর জমাই দেওয়া যায় না: <input type=\"email\" required>। কিন্তু ব্রাউজারের যাচাই এড়িয়ে সরাসরি সার্ভারে অনুরোধ পাঠানো যায়, তাই সার্ভারে আবার যাচাই না করলে ভুল বা ক্ষতিকর তথ্য ঢুকে যাবে। সহজ নিয়ম: ক্লায়েন্টের যাচাই সুবিধার জন্য, সার্ভারের যাচাই নিরাপত্তার জন্য — আসল ভরসা সবসময় সার্ভারেরটায়।",
+      "answer_en": "Form validation means checking whether the information typed into a form is correct — such as whether the email box contains an @, or whether the password is long enough. It must be done in two places, for two different reasons. Checking on the client (in the browser) is for the user's convenience: a mistake is reported instantly, with no waiting for the server. Example: writing required means an empty box cannot be submitted: <input type=\"email\" required>. But the browser's check can be bypassed by sending a request straight to the server, so without checking again on the server, wrong or harmful data gets in. The simple rule: client validation is for convenience, server validation is for safety — always trust the server's check."
+    },
+    {
+      "category": "কোডিং অ্যাপ ও ওয়েব",
+      "lesson": 32,
+      "question": "PWA আর service worker কী, ওয়েব অ্যাপ অফলাইনে চলে আর ফোনে install হয় কিভাবে?",
+      "phrasings": [
+        "PWA আর service worker কী, ওয়েব অ্যাপ অফলাইনে চলে আর ফোনে install হয় কিভাবে?",
+        "pwa service worker ওয়েব অ্যাপ অফলাইনে install",
+        "pwa service worker web app offline install kivabe",
+        "what is a pwa and service worker offline install",
+        "ওয়েবসাইট অ্যাপের মতো ফোনে বসানো অফলাইন"
+      ],
+      "answer_bn": "PWA (Progressive Web App) হলো এমন ওয়েবসাইট যা অ্যাপের মতো আচরণ করে: ফোনের হোম স্ক্রিনে install করা যায়, আর ইন্টারনেট ছাড়াও চলতে পারে। এর পেছনের কারিগর service worker — ব্রাউজারের ভেতরে চলা একটা ছোট script, যা পেজের ফাইলগুলো (HTML, CSS, ছবি) আগেই জমা (cache) করে রাখে। পরের বার ইন্টারনেট না থাকলেও service worker সেই জমা ফাইল থেকেই পেজটা দেখিয়ে দেয়, তাই অ্যাপটা অফলাইনে খোলে। উদাহরণ: একবার খোলা একটা PWA নোট অ্যাপ বিমানে বা নেট ছাড়া জায়গাতেও খুলবে, আগের নোট দেখা যাবে। সুবিধা হলো Play Store ছাড়াই, শুধু লিংক থেকে অ্যাপ পৌঁছে দেওয়া যায় — তবে ফোনের সব সুবিধা (যেমন সব ধরনের notification) ওয়েব অ্যাপে পাওয়া যায় না, সেটা মনে রাখতে হয়।",
+      "answer_en": "A PWA (Progressive Web App) is a website that behaves like an app: it can be installed on the phone's home screen, and it can run without internet. The worker behind it is the service worker — a small script running inside the browser that stores the page's files (HTML, CSS, images) in a cache ahead of time. Next time, even with no internet, the service worker shows the page from those stored files, so the app opens offline. Example: a PWA notes app opened once will still open on a plane or somewhere with no network, and your old notes will show. The advantage is delivering an app from just a link, with no Play Store — but not every phone feature (such as every kind of notification) is available to a web app, and that limit is worth remembering."
+    },
+    {
+      "category": "কোডিং অ্যাপ ও ওয়েব",
+      "lesson": 32,
+      "question": "Static hosting কী, GitHub Pages দিয়ে ওয়েবসাইট ফ্রি লাইভ করি কিভাবে?",
+      "phrasings": [
+        "Static hosting কী, GitHub Pages দিয়ে ওয়েবসাইট ফ্রি লাইভ করি কিভাবে?",
+        "static hosting github pages ওয়েবসাইট ফ্রি লাইভ",
+        "static hosting github pages website free live kivabe",
+        "what is static hosting github pages free website",
+        "html css js ফাইল তুলে ওয়েবসাইট সবার জন্য খোলা"
+      ],
+      "answer_bn": "Static hosting মানে তোমার তৈরি HTML/CSS/JavaScript ফাইলগুলো একটা সার্ভারে তুলে দেওয়া, যাতে যে কেউ লিংক খুললেই ওয়েবসাইটটা দেখতে পায়। \"Static\" মানে ফাইলগুলো যেমন আছে তেমনই পাঠানো হয় — সার্ভারে কোনো কোড চলে না, ডেটাবেসও থাকে না; তাই পোর্টফোলিও, ল্যান্ডিং পেজ বা ছোট গেমের জন্য এটা যথেষ্ট, কিন্তু login বা তথ্য জমা রাখার কাজ এতে হয় না। GitHub Pages এমনই একটা ফ্রি static hosting: কোড GitHub-এ তুলে repository-র সেটিংস থেকে Pages চালু করলেই একটা লিংক পাওয়া যায়, যেমন username.github.io/project — টাকা লাগে না, কার্ডও লাগে না। নিজের প্রথম ওয়েবসাইট সবার সামনে আনার সবচেয়ে সহজ ফ্রি রুট এটাই।",
+      "answer_en": "Static hosting means putting your finished HTML/CSS/JavaScript files on a server so that anyone who opens the link can see the website. \"Static\" means the files are sent exactly as they are — no code runs on the server and there is no database; so it is enough for a portfolio, a landing page or a small game, but it cannot do logins or store submitted information. GitHub Pages is one such free static hosting: upload your code to GitHub, turn on Pages in the repository settings, and you get a link like username.github.io/project — no money and no card needed. It is the easiest free route to putting your first website in front of everyone."
+    },
+    {
+      "category": "কোডিং অ্যাপ ও ওয়েব",
+      "lesson": 32,
+      "question": "Git push মানে কী, commit-এর পর push কেন করতে হয়?",
+      "phrasings": [
+        "Git push মানে কী, commit-এর পর push কেন করতে হয়?",
+        "git push মানে কী",
+        "git push mane ki commit er por push keno",
+        "what is git push after commit github",
+        "কোড github-এ পাঠানো push আর pull আনা"
+      ],
+      "answer_bn": "Commit আর push দুটো আলাদা ধাপ। Commit হলো নিজের কম্পিউটারে কোডের একটা সেভ-পয়েন্ট বানানো — এটা শুধু তোমার মেশিনেই থাকে, অন্য কেউ দেখতে পায় না। Push হলো সেই commit-গুলো GitHub-এর মতো অনলাইন জায়গায় পাঠিয়ে দেওয়া: git push লিখলেই তোমার সেভ-পয়েন্টগুলো অনলাইনে উঠে যায়। Push কেন জরুরি: এক, কম্পিউটার বা ফোন নষ্ট হলেও কোড অনলাইনে বেঁচে থাকে; দুই, অন্য জায়গা থেকে বা অন্য মানুষ সেই কোড নামিয়ে (git pull দিয়ে) কাজ করতে পারে। উদাহরণের ধারা: কোড বদলাও → git add . → git commit -m \"নতুন বোতাম\" → git push। মনে রাখো: commit না করে push হয় না, আর push না করলে কাজটা শুধু নিজের মেশিনেই আটকে থাকে।",
+      "answer_en": "Commit and push are two different steps. A commit makes a save-point of your code on your own computer — it stays only on your machine, and nobody else can see it. Push sends those commits to an online place like GitHub: typing git push uploads your save-points online. Why push matters: one, if your computer or phone breaks, the code survives online; two, from another place, or another person, the code can be downloaded (with git pull) and worked on. The example flow: change the code → git add . → git commit -m \"new button\" → git push. Remember: there is no push without a commit first, and without pushing, your work stays trapped on your own machine."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 32,
+      "question": "Secret .env ফাইলে রেখে .gitignore-এ দেবো কেন, কোডের ভেতরে লিখে নয় কেন?",
+      "phrasings": [
+        "Secret .env ফাইলে রেখে .gitignore-এ দেবো কেন, কোডের ভেতরে লিখে নয় কেন?",
+        "secret .env ফাইলে রেখে .gitignore-এ দেবো কেন",
+        "secret env file e rekhe gitignore e dibo keno",
+        "keep secrets in env file gitignore not in code",
+        "api key env ফাইলে রাখা github-এ উঠবে না"
+      ],
+      "answer_bn": "API key বা password-এর মতো secret কোডের ভেতরে লিখে রাখলে কোড যেখানেই যাবে secret-ও সেখানে যাবে — GitHub-এ উঠলে তো সবাই দেখতে পাবে। সঠিক পদ্ধতি: secret রাখো আলাদা একটা .env ফাইলে, যেমন API_KEY=তোমার-চাবি, আর কোড সেই ফাইল থেকে মানটা পড়ে নেয় — কোডে শুধু নামটা থাকে, আসল চাবি নয়। তারপর .gitignore ফাইলে এক লাইন লিখে দাও: .env — এতে Git ওই ফাইলটা কখনো commit-এ তুলবে না, ফলে GitHub-এ secret যাওয়ার পথ বন্ধ। দুটো খেয়াল: এক, .env ফাইলটা নিজের মেশিনে যত্নে রাখো, কারো সাথে ভাগ করবে না; দুই, ভুল করে একবার secret GitHub-এ উঠে গেলে শুধু মুছলেই হবে না — চাবিটা বাতিল করে নতুন নিতে হয়, কারণ পুরনোটা history-তে থেকে যায়।",
+      "answer_en": "If a secret like an API key or password is written inside the code, the secret goes wherever the code goes — and if it reaches GitHub, everyone can see it. The right method: keep the secret in a separate .env file, such as API_KEY=your-key, and let the code read the value from that file — the code holds only the name, never the actual key. Then write one line in the .gitignore file: .env — this tells Git never to include that file in a commit, closing the path for the secret to reach GitHub. Two things to watch: one, keep the .env file carefully on your own machine and never share it; two, if a secret ever does reach GitHub by mistake, deleting it is not enough — revoke the key and get a new one, because the old one stays in the history."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 32,
+      "question": "JWT token-এর মেয়াদ (expiry) ছোট রাখা কেন জরুরি?",
+      "phrasings": [
+        "JWT token-এর মেয়াদ (expiry) ছোট রাখা কেন জরুরি?",
+        "jwt token মেয়াদ expiry ছোট রাখা কেন",
+        "jwt token meyad expiry choto rakha keno joruri",
+        "why keep jwt token expiry short",
+        "লগইন token চুরি হলে মেয়াদ শেষে অকেজো"
+      ],
+      "answer_bn": "JWT হলো login-এর প্রমাণ হিসেবে দেওয়া একটা token — অ্যাপ প্রতিটা অনুরোধে এটা দেখে বোঝে তুমি কে। এই token-এর ভেতরে একটা মেয়াদ (expiry) লেখা থাকে: ওই সময় পার হলে token আর কাজ করে না। মেয়াদ ছোট রাখা জরুরি কারণ token চুরি হয়ে গেলে চোর মেয়াদ শেষ না হওয়া পর্যন্ত তোমার অ্যাকাউন্ট ব্যবহার করতে পারে — মেয়াদ ৩০ দিন হলে ৩০ দিনের ঝুঁকি, মেয়াদ ১ ঘণ্টা হলে ঝুঁকি মাত্র ১ ঘণ্টার। তাই নিজের অ্যাপে access token-এর মেয়াদ ছোট রাখো (যেমন ১৫ মিনিট থেকে ১ ঘণ্টা), আর দরকার হলে refresh token দিয়ে নতুন token নেওয়ার ব্যবস্থা রাখো। মনে রাখো: মেয়াদ শেষ হওয়া token সার্ভার যাচাই করে বাতিল করবে — শুধু অ্যাপের পর্দায় লুকিয়ে রাখা যথেষ্ট নয়।",
+      "answer_en": "A JWT is a token given as proof of login — with every request, the app looks at it to know who you are. Inside this token an expiry time is written: after that time, the token no longer works. Keeping the expiry short matters because if the token is stolen, the thief can use your account until it expires — a 30-day expiry means 30 days of risk, a 1-hour expiry means only 1 hour of risk. So in your own app, keep the access token's expiry short (such as 15 minutes to 1 hour), and if needed use a refresh token to get a new one. Remember: the server must check and reject an expired token — merely hiding it on the app's screen is not enough."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 32,
+      "question": "Password বা token log-এ লিখলে ঝুঁকি কী, নিজের অ্যাপে কী লিখবো না?",
+      "phrasings": [
+        "Password বা token log-এ লিখলে ঝুঁকি কী, নিজের অ্যাপে কী লিখবো না?",
+        "password token log-এ লিখলে ঝুঁকি নিজের অ্যাপ",
+        "password token log e likhle jhuki nijer app",
+        "never log passwords or tokens in my own app",
+        "লগ ফাইলে গোপন তথ্য থেকে যাওয়া বিপদ"
+      ],
+      "answer_bn": "Log হলো অ্যাপের দিনলিপি — কী ঘটলো তা লিখে রাখা হয়, যাতে ভুল খুঁজতে সুবিধা হয়। কিন্তু log-এ password, OTP বা token লিখে ফেললে সেই গোপন জিনিস ফাইলে থেকে যায়: log ফাইল যার হাতে যাবে (ভুল করে শেয়ার, সার্ভার ফাঁস, অন্য কর্মী) সে সবার password পড়ে ফেলতে পারবে। নিজের অ্যাপের নিয়ম: log-এ শুধু ঘটনাটা লেখো, গোপন মানটা নয় — যেমন \"login failed for user 42\" লেখা ঠিক আছে, কিন্তু কোন password দিয়ে চেষ্টা হয়েছিল তা কখনো নয়। একইভাবে পুরো অনুরোধ (request) হুবহু log করলেও তার ভেতরের password/token ফাঁস হয়, তাই গোপন ঘরগুলো বাদ দিয়ে বা ঢেকে (mask করে) log করতে হয়। মনে রাখো: log সাহায্যের জন্য, কিন্তু গোপন জিনিসের জায়গা log নয়।",
+      "answer_en": "A log is the app's diary — what happened is written down so mistakes are easier to find. But if a password, OTP or token gets written into the log, that secret stays in a file: whoever gets the log file (shared by mistake, a leaked server, another worker) can read everyone's passwords. The rule for your own app: log only the event, never the secret value — writing \"login failed for user 42\" is fine, but never which password was tried. Likewise, logging a whole request exactly as received leaks the password or token inside it, so secret fields must be left out or masked before logging. Remember: logs are for helping, but a log is not a place for secrets."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 32,
+      "question": "HSTS কী, নিজের ওয়েবসাইটে HTTPS জোর করে চালু রাখে কিভাবে?",
+      "phrasings": [
+        "HSTS কী, নিজের ওয়েবসাইটে HTTPS জোর করে চালু রাখে কিভাবে?",
+        "hsts নিজের ওয়েবসাইটে https জোর করে চালু",
+        "hsts ki nijer website e https jor kore chalu rakhe",
+        "what is hsts force https on my own website",
+        "ব্রাউজার যেন http-তে না যায় hsts header"
+      ],
+      "answer_bn": "HSTS (HTTP Strict Transport Security) হলো ওয়েবসাইটের পক্ষ থেকে ব্রাউজারকে দেওয়া একটা নির্দেশ: \"আমার সাইটে সবসময় HTTPS দিয়েই এসো, সাধারণ HTTP দিয়ে কখনো নয়।\" ব্রাউজার একবার এই নির্দেশ পেলে মনে রেখে দেয় — পরে কেউ ভুল করে বা ফাঁদে ফেলে HTTP ঠিকানায় পাঠালেও ব্রাউজার নিজে থেকেই HTTPS-এ বদলে নেয়, ফলে মাঝপথে তথ্য পড়ার সুযোগ কমে। নিজের সাইটে এটা চালু করা হয় সার্ভার থেকে একটা header পাঠিয়ে: Strict-Transport-Security: max-age=31536000 — মানে নির্দেশটা এক বছর মনে রাখো। খেয়াল রাখো: HSTS চালু করার আগে নিশ্চিত হও তোমার সাইটের HTTPS ঠিকমতো কাজ করছে, কারণ নির্দেশ পাওয়ার পর ব্রাউজার HTTP-তে ফিরতে রাজি হবে না — HTTPS ভাঙলে সাইটই খুলবে না।",
+      "answer_en": "HSTS (HTTP Strict Transport Security) is an instruction a website gives the browser: \"always come to my site over HTTPS, never over plain HTTP.\" Once the browser receives this instruction it remembers it — later, even if someone sends you to an HTTP address by mistake or as a trap, the browser switches to HTTPS by itself, leaving less room for information to be read in between. On your own site it is turned on by sending one header from the server: Strict-Transport-Security: max-age=31536000 — meaning remember this instruction for one year. Be careful: before turning HSTS on, make sure your site's HTTPS works properly, because after receiving the instruction the browser will refuse to go back to HTTP — if HTTPS breaks, the site will not open at all."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 32,
+      "question": "Clickjacking কী, নিজের সাইট অন্যের পেজে iframe-এ বসানো ঠেকাই কিভাবে?",
+      "phrasings": [
+        "Clickjacking কী, নিজের সাইট অন্যের পেজে iframe-এ বসানো ঠেকাই কিভাবে?",
+        "clickjacking নিজের সাইট iframe-এ বসানো ঠেকানো",
+        "clickjacking ki nijer site iframe e bosano thekai kivabe",
+        "prevent clickjacking x-frame-options my own site",
+        "ভুয়া বোতামের নিচে আসল সাইট লুকানো ফাঁদ"
+      ],
+      "answer_bn": "Clickjacking হলো এমন ফাঁদ যেখানে খারাপ পেজ তোমার আসল সাইটটাকে অদৃশ্য করে নিজের পেজের উপর বসিয়ে দেয় — তুমি ভাবছো একটা সাধারণ বোতামে click করছো, আসলে click পড়ছে লুকানো আসল সাইটের বোতামে, যেমন \"টাকা পাঠাও\" বা \"অনুমতি দাও\"। নিজের সাইট রক্ষার উপায়: সার্ভার থেকে বলে দাও তোমার পেজ অন্য সাইটের iframe-এ বসানো যাবে না। দুটো উপায় আছে — পুরনো header: X-Frame-Options: DENY, আর নতুন CSP নিয়ম: frame-ancestors 'none'। এগুলো বসালে ব্রাউজার অন্য সাইটের পেজে তোমার সাইট দেখাতেই অস্বীকার করবে, ফলে লুকানো-বোতামের ফাঁদ কাজ করবে না। নিজের সাইট যদি নিজেরই অন্য পেজে বসাতে হয়, তাহলে শুধু নিজের ঠিকানাকে অনুমতি দাও, সবাইকে নয়।",
+      "answer_en": "Clickjacking is a trap where a bad page places your real site invisibly over its own page — you think you are clicking an ordinary button, but the click actually lands on a hidden button of the real site, such as \"Send money\" or \"Allow\". The way to protect your own site: tell browsers from the server that your page must not be placed inside another site's iframe. There are two ways — the older header: X-Frame-Options: DENY, and the newer CSP rule: frame-ancestors 'none'. With these set, the browser refuses to show your site inside another site's page at all, so the hidden-button trap cannot work. If your site must appear inside your own other pages, allow only your own address, not everyone."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 32,
+      "question": "Login-এর পর session id নতুন করে বানানো কেন নিরাপদ?",
+      "phrasings": [
+        "Login-এর পর session id নতুন করে বানানো কেন নিরাপদ?",
+        "login-এর পর session id নতুন করে বানানো নিরাপদ",
+        "login er por session id notun kore banano nirapod keno",
+        "regenerate session id after login security",
+        "session fixation ফাঁদ ঠেকানো নিজের সাইটে"
+      ],
+      "answer_bn": "Session id হলো login-এর পর সার্ভারের দেওয়া পরিচয়-নম্বর, যা cookie-তে থাকে। বিপদটা হলো session fixation ফাঁদ: আক্রমণকারী আগে থেকে একটা session id ঠিক করে তোমাকে সেই id দিয়ে login করাতে পারলে, login-এর পরেও id-টা তার জানা থাকে — ফলে সে তোমার login করা অ্যাকাউন্টে ঢুকতে পারে। নিজের সাইট রক্ষার নিয়ম সহজ: login সফল হওয়ার সাথে সাথে পুরনো session id বাতিল করে একদম নতুন একটা id বানিয়ে দাও। তখন আগে থেকে ঠিক করা id অকেজো হয়ে যায়, আর নতুন id শুধু তোমার ব্রাউজারই জানে। একইভাবে password বদলানো বা বড় কোনো ক্ষমতার কাজের পরেও session নতুন করা ভালো অভ্যাস। মনে রাখো: login-এর আগের পরিচয় আর পরের পরিচয় এক থাকা উচিত নয়।",
+      "answer_en": "A session id is the identity number the server gives after login, kept in a cookie. The danger is the session fixation trap: if an attacker fixes a session id in advance and gets you to log in with that id, the id stays known to them even after login — so they can enter your logged-in account. The rule for protecting your own site is simple: the moment login succeeds, throw away the old session id and create a completely new one. Then the pre-fixed id becomes useless, and only your browser knows the new id. Renewing the session after a password change or any powerful action is also a good habit. Remember: the identity before login and after login should never be the same."
     }
   ],
   "conversation": {

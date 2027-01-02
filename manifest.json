@@ -1,8 +1,8 @@
 {
-  "version": "1.0.36",
-  "bundle": "bundle-1.0.36.html",
-  "sha256": "e77df7b7c2115426bc2b753f4442e8c96fda0ba41e987b074d808c1b5b78572b",
-  "size": 1144675,
-  "notes_en": "Owner mode External AI API Key (OpenAI/Gemini/Grok/Claude, key stays on this device, masked, Test + On/Off + delete, cost warning): when Veyra does not know she asks the external AI with a clear From external AI label, and the question+answer waits in Learning review until Safayet approves it. If the external AI is down or out of tokens, Veyra answers herself with a small note. New Veyra token system: estimated tokens per answer, free daily tokens in User mode, token balance on API keys, and an Owner token dashboard. No payment. Hidden Owner entry and PIN gate unchanged.",
-  "notes_bn": "Owner mode-এ External AI API Key (OpenAI/Gemini/Grok/Claude, key শুধু এই ডিভাইসে, masked, Test + On/Off + মুছা, খরচের সতর্কতা): Veyra না জানলে বাইরের AI-কে জিজ্ঞেস করে “বাইরের AI থেকে” লেবেলসহ উত্তর দেবে, আর প্রশ্ন+উত্তর Learning review-তে জমবে — সাফায়েত Approve করলেই শিখবে। বাইরের AI বন্ধ বা টোকেন শেষ থাকলে Veyra নিজেই উত্তর দেবে ছোট্ট নোটসহ। নতুন Veyra টোকেন সিস্টেম: প্রতি উত্তরে আনুমানিক টোকেন, User mode-এ প্রতিদিনের ফ্রি টোকেন, API key-তে টোকেন ব্যালান্স, Owner টোকেন ড্যাশবোর্ড। কোনো পেমেন্ট নয়। লুকানো Owner entry আর PIN gate আগের মতোই।"
+  "version": "1.0.38",
+  "bundle": "bundle-1.0.38.html",
+  "sha256": "5fdf51e746419c65fc5b20474ea95bac5703a5f13679aeecae3d1499c999db61",
+  "size": 1180190,
+  "notes_en": "Lesson 32 taught: app/web coding part 1 (frontend vs backend, HTTP status codes, form validation on client and server, PWA and service worker, static hosting with GitHub Pages, Git push) plus ethical hacking and safety part 13 (secrets in .env with .gitignore, short JWT expiry, never log passwords or tokens, HSTS, clickjacking protection, renewing the session id after login). 12 new items, 602 items and 2,740 phrasings in total, Quiz Level 32 added. User/Owner mode, token plans, External AI API Key, Learning review, tools and everything else unchanged.",
+  "notes_bn": "পাঠ ৩২ শেখানো হয়েছে: অ্যাপ/ওয়েব কোডিং পর্ব ১ (Frontend বনাম Backend, HTTP status code, ক্লায়েন্ট ও সার্ভারে form validation, PWA ও service worker, GitHub Pages দিয়ে static hosting, Git push) আর নৈতিক হ্যাকিং ও নিরাপত্তা পর্ব ১৩ (.env-এ secret ও .gitignore, JWT-এর ছোট মেয়াদ, log-এ password/token না লেখা, HSTS, clickjacking থেকে রক্ষা, login-এর পর session id নতুন করা)। ১২টা নতুন আইটেম, মোট ৬০২ আইটেম ও ২,৭৪০ প্রশ্নের ধরন, Quiz Level 32 যোগ হয়েছে। User/Owner মোড, টোকেন প্ল্যান, External AI API Key, Learning review, টুলস আর বাকি সব আগের মতোই।"
 }
