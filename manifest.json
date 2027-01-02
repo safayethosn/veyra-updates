@@ -1,8 +1,8 @@
 {
-  "version": "1.0.41",
-  "bundle": "bundle-1.0.41.html",
-  "sha256": "ec00d01f7c29a2bc715d747e56bba3d9da7f8a9b273c130d5d7595a1c846dd05",
-  "size": 1262852,
-  "notes_en": "Lesson 34 (626 items): API & database — foreign keys, pagination, SQL SELECT/INSERT/UPDATE/DELETE, database index trade-offs, API versioning — plus defensive safety: SSRF allowlists, idempotency keys with atomic transactions, Cache-Control no-store for private data, SPF/DKIM/DMARC, why secrets inside an APK are not secret, and subdomain takeover protection. Quiz Level 34 added. Also includes the Server API Keys from 1.0.40 (Owner mode only): create real server keys from the app, masked list with usage, revoke, calling example. User mode, token plans, External AI, tools and everything else unchanged.",
-  "notes_bn": "Lesson 34 (৬২৬টা বিষয়): API ও ডেটাবেস — foreign key, pagination, SQL SELECT/INSERT/UPDATE/DELETE, database index-এর সুবিধা-অসুবিধা, API versioning — সাথে রক্ষামূলক নিরাপত্তা: SSRF allowlist, idempotency key ও atomic transaction, ব্যক্তিগত তথ্যে Cache-Control no-store, SPF/DKIM/DMARC, APK-র ভেতরের secret কেন secret নয়, আর subdomain takeover রক্ষা। Quiz Level 34 যোগ হয়েছে। সাথে 1.0.40-এর Server API Keys-ও আছে (শুধু Owner mode-এ): অ্যাপ থেকেই আসল সার্ভার key বানানো, masked তালিকা ও ব্যবহার, revoke, ডাকার উদাহরণ। User mode, টোকেন প্ল্যান, বাইরের AI, টুলস আর বাকি সব আগের মতোই।"
+  "version": "1.0.42",
+  "bundle": "bundle-1.0.42.html",
+  "sha256": "ce5bc2ec5be1e890df74d859a22aacfd4b02f65cc7be945e725f520a8a1d3921",
+  "size": 1297414,
+  "notes_en": "Lesson 35 (638 items): API & database part 2 — SQL JOIN, GROUP BY with COUNT/SUM, transactions with BEGIN/COMMIT/ROLLBACK, database constraints (UNIQUE/NOT NULL/CHECK), soft delete, and database migrations — plus defensive safety: Referrer-Policy, Permissions-Policy, constant-time secret comparison, fail-closed checks, dependency auditing, and TLS certificate expiry. Quiz Level 35 added. User mode, token plans, External AI, tools and everything else unchanged.",
+  "notes_bn": "Lesson 35 (৬৩৮টা বিষয়): API ও ডেটাবেস-২ — SQL JOIN, GROUP BY দিয়ে COUNT/SUM, BEGIN/COMMIT/ROLLBACK transaction, database constraint (UNIQUE/NOT NULL/CHECK), soft delete আর database migration — সাথে রক্ষামূলক নিরাপত্তা: Referrer-Policy, Permissions-Policy, constant-time গোপন token মেলানো, fail-closed যাচাই, dependency audit আর TLS certificate-এর মেয়াদ। Quiz Level 35 যোগ হয়েছে। User mode, টোকেন প্ল্যান, বাইরের AI, টুলস আর বাকি সব আগের মতোই।"
 }

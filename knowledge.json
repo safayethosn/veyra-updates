@@ -1,9 +1,9 @@
 {
   "name": "Veyra AI knowledge base",
   "company": "Qeyora",
-  "bundle_version": "1.0.41",
-  "total_items": 626,
-  "total_phrasings": 2860,
+  "bundle_version": "1.0.42",
+  "total_items": 638,
+  "total_phrasings": 2920,
   "lesson1_items": 122,
   "lesson2_items": 120,
   "lesson3_items": 12,
@@ -38,6 +38,7 @@
   "lesson32_items": 12,
   "lesson33_items": 12,
   "lesson34_items": 12,
+  "lesson35_items": 12,
   "categories": [
     {
       "category": "পরিচয় ও ভদ্রতা",
@@ -105,7 +106,7 @@
     },
     {
       "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
-      "count": 90
+      "count": 96
     },
     {
       "category": "কোডিং CSS",
@@ -129,7 +130,7 @@
     },
     {
       "category": "কোডিং API ও ডেটাবেস",
-      "count": 6
+      "count": 12
     }
   ],
   "items": [
@@ -8626,6 +8627,174 @@
       ],
       "answer_bn": "ধরো তোমার একটা subdomain ছিল old.তোমার-domain, যেটা বাইরের একটা সার্ভিসের দিকে ইশারা করতো (DNS record)। সার্ভিসটা বন্ধ করে দিলে কিন্তু DNS record-টা ফেলে রাখলে, ওই ঠিকানাটা খালি পড়ে থাকে — আক্রমণকারী একই নামে ওই সার্ভিসে নিজের অ্যাকাউন্ট খুলে ঠিকানাটা দখল করে নিতে পারে। তখন old.তোমার-domain খুললে আক্রমণকারীর পেজ আসবে, কিন্তু ঠিকানায় তোমার domain-এর নাম — ব্যবহারকারী বিশ্বাস করে password বা তথ্য দিয়ে ফেলতে পারে। একে বলে subdomain takeover। রক্ষা সহজ: যে subdomain আর ব্যবহার করো না, তার DNS record মুছে ফেলো; আর মাঝে মাঝে নিজের সব subdomain-এর তালিকা দেখে নাও কোনটা কোথায় ইশারা করছে। ফেলে রাখা ঠিকানা মানেই অন্যের দখলের সুযোগ।",
       "answer_en": "Suppose you had a subdomain, old.your-domain, pointing to an outside service (a DNS record). If you shut down that service but leave the DNS record behind, the address sits empty — an attacker can open their own account on that service under the same name and take over the address. Then opening old.your-domain shows the attacker's page, but the address carries your domain's name — users may trust it and hand over passwords or information. This is called subdomain takeover. The protection is simple: delete the DNS record of any subdomain you no longer use, and from time to time review your list of subdomains to see where each one points. An abandoned address is an invitation for someone else to take it."
+    },
+    {
+      "category": "কোডিং API ও ডেটাবেস",
+      "lesson": 35,
+      "question": "SQL JOIN দিয়ে দুই table জোড়া দিয়ে সম্পর্কিত তথ্য আনি কিভাবে?",
+      "phrasings": [
+        "SQL JOIN দিয়ে দুই table জোড়া দিয়ে সম্পর্কিত তথ্য আনি কিভাবে?",
+        "sql join দুই table জোড়া সম্পর্কিত তথ্য আনা",
+        "sql join diye dui table jora somporkito tottho ana",
+        "sql join combine two tables related data inner join",
+        "orders-এর সাথে user-এর নাম একসাথে আনা join দিয়ে"
+      ],
+      "answer_bn": "আগের পাঠে শিখেছো foreign key দিয়ে দুটো table জোড়া লাগানো থাকে — যেমন orders table-এ user_id। কিন্তু অর্ডারের পাশে ব্যবহারকারীর নাম দেখাতে হলে দুটো table-এর তথ্য একসাথে আনতে হয়, আর সেই কাজটাই করে JOIN। ছোট উদাহরণ: SELECT orders.id, users.name FROM orders JOIN users ON orders.user_id = users.id; — মানে orders-এর প্রতিটা row-এর সাথে users-এর সেই row-টা মেলাও যার id orders-এর user_id-এর সমান, তারপর অর্ডার নম্বর আর নাম একসাথে দাও। ON অংশটাই বলে দেয় কোন ঘর ধরে মেলাতে হবে। এটা INNER JOIN — শুধু মিল পাওয়া row গুলোই আসে। আর LEFT JOIN দিলে বাম table-এর সব row আসে, মিল না পেলে ডানদিকের ঘর খালি (NULL) থাকে। মনে রাখো: foreign key সম্পর্কটা রাখে, JOIN সেই সম্পর্ক ধরে তথ্য একসাথে আনে।",
+      "answer_en": "In the last lesson you learned that a foreign key connects two tables — such as user_id inside the orders table. But to show the user's name beside an order, information from both tables must be brought together, and that is exactly what JOIN does. A small example: SELECT orders.id, users.name FROM orders JOIN users ON orders.user_id = users.id; — meaning match every orders row with the users row whose id equals the order's user_id, then give the order number and the name together. The ON part says which columns to match on. This is an INNER JOIN — only rows that find a match come back. With a LEFT JOIN, every row of the left table comes back, and where there is no match the right side stays empty (NULL). Remember: the foreign key keeps the relationship, JOIN uses that relationship to fetch the information together."
+    },
+    {
+      "category": "কোডিং API ও ডেটাবেস",
+      "lesson": 35,
+      "question": "GROUP BY আর COUNT/SUM দিয়ে দলভিত্তিক হিসাব করি কিভাবে, যেমন প্রতি খেলোয়াড়ের মোট জয়?",
+      "phrasings": [
+        "GROUP BY আর COUNT/SUM দিয়ে দলভিত্তিক হিসাব করি কিভাবে, যেমন প্রতি খেলোয়াড়ের মোট জয়?",
+        "group by count sum দলভিত্তিক হিসাব প্রতি খেলোয়াড়ের মোট জয়",
+        "group by count sum dolbhittik hisab proti kheloyarer mot joy",
+        "sql group by count sum total wins per player",
+        "প্রতিটা দলের মোট সংখ্যা আর যোগফল বের করা sql"
+      ],
+      "answer_bn": "GROUP BY মানে একই মানের row গুলোকে একেকটা দলে ভাগ করা, তারপর প্রতি দলের হিসাব বের করা। হিসাবের জন্য দুটো পরিচিত নির্দেশ: COUNT গোনে কয়টা row, SUM যোগ করে সংখ্যাগুলো। উদাহরণ: matches table-এ প্রতিটা জয়ের row আছে, সাথে player_id। প্রতি খেলোয়াড়ের মোট জয় বের করতে: SELECT player_id, COUNT(*) AS wins FROM matches GROUP BY player_id; — মানে player_id ধরে দল বানাও, প্রতি দলে row গোনো। আর প্রতি খেলোয়াড়ের মোট diamond খরচ: SELECT player_id, SUM(amount) AS total FROM topups GROUP BY player_id;। দল বাছাইয়ের শর্ত দিতে WHERE নয়, HAVING ব্যবহার হয় — যেমন HAVING COUNT(*) >= 10 মানে শুধু যাদের জয় ১০ বা বেশি। মনে রাখো ক্রম: FROM কোন table, WHERE আগের বাছাই, GROUP BY দল, HAVING দলের শর্ত, ORDER BY সাজানো।",
+      "answer_en": "GROUP BY means splitting rows with the same value into groups, then calculating something for each group. Two well-known instructions do the calculating: COUNT counts how many rows, SUM adds up the numbers. Example: the matches table holds one row per win, with a player_id. To find each player's total wins: SELECT player_id, COUNT(*) AS wins FROM matches GROUP BY player_id; — meaning make groups by player_id and count the rows in each group. And each player's total diamond spending: SELECT player_id, SUM(amount) AS total FROM topups GROUP BY player_id;. To filter groups you use HAVING, not WHERE — such as HAVING COUNT(*) >= 10, meaning only those with 10 or more wins. Remember the order: FROM which table, WHERE for filtering first, GROUP BY for groups, HAVING for the group condition, ORDER BY for sorting."
+    },
+    {
+      "category": "কোডিং API ও ডেটাবেস",
+      "lesson": 35,
+      "question": "Transaction-এ BEGIN COMMIT ROLLBACK কী করে, মাঝখানে ভুল হলে আগের অবস্থায় ফেরত যায় কিভাবে?",
+      "phrasings": [
+        "Transaction-এ BEGIN COMMIT ROLLBACK কী করে, মাঝখানে ভুল হলে আগের অবস্থায় ফেরত যায় কিভাবে?",
+        "transaction begin commit rollback মাঝখানে ভুল হলে আগের অবস্থা",
+        "transaction begin commit rollback majhkhane bhul hole ager obostha",
+        "sql transaction begin commit rollback undo on error",
+        "সব ধাপ সফল হলেই সেভ হবে transaction দিয়ে"
+      ],
+      "answer_bn": "Transaction মানে কয়েকটা ধাপকে একটা কাজ হিসেবে বাঁধা: হয় সব ধাপ সফল হবে, নয়তো একটাও নয়। তিনটা নির্দেশ দিয়ে হয়। BEGIN দিয়ে শুরু: এরপরের বদলগুলো এখনো চূড়ান্ত নয়। সব ঠিকঠাক হলে COMMIT: বদলগুলো স্থায়ীভাবে সেভ হয়। মাঝখানে ভুল হলে ROLLBACK: BEGIN-এর পরের সব বদল মুছে গিয়ে ডেটাবেস আগের অবস্থায় ফিরে যায়, যেন কিছুই হয়নি। Top-up-এর উদাহরণ: BEGIN; টাকা কাটার row যোগ করো; diamond বাড়াও; COMMIT; — diamond বাড়ানোর ধাপে ভুল হলে ROLLBACK দিলে টাকা কাটাও বাতিল হয়ে যাবে, ব্যবহারকারী টাকা হারিয়ে diamond ছাড়া থাকবে না। কোডে সাধারণত try-এর ভেতরে ধাপগুলো রেখে ভুল ধরলে (catch) ROLLBACK করা হয়। আগের পাঠের atomic transaction-এর আসল লেখার ধরনই এটা।",
+      "answer_en": "A transaction binds several steps into one job: either every step succeeds, or none of them does. It uses three instructions. BEGIN starts it: the changes after it are not final yet. If everything goes well, COMMIT makes the changes permanent. If something goes wrong in the middle, ROLLBACK erases every change since BEGIN and the database returns to its previous state, as if nothing happened. A top-up example: BEGIN; add the payment row; increase the diamonds; COMMIT; — if the diamond step fails, ROLLBACK also cancels the payment, so the user never loses money without receiving diamonds. In code, the steps usually sit inside a try block, and when an error is caught, ROLLBACK runs. This is the actual written form of the atomic transaction from the last lesson."
+    },
+    {
+      "category": "কোডিং API ও ডেটাবেস",
+      "lesson": 35,
+      "question": "Database constraint UNIQUE NOT NULL CHECK দিয়ে ভুল তথ্য ঢোকা ঠেকাই কিভাবে?",
+      "phrasings": [
+        "Database constraint UNIQUE NOT NULL CHECK দিয়ে ভুল তথ্য ঢোকা ঠেকাই কিভাবে?",
+        "database constraint unique not null check ভুল তথ্য ঠেকানো",
+        "database constraint unique not null check bhul tottho thekano",
+        "database constraints unique not null check stop bad data",
+        "একই email দুবার আর খালি নাম ঢুকতে না দেওয়া"
+      ],
+      "answer_bn": "Constraint মানে ডেটাবেসের নিজের নিয়ম: নিয়ম ভাঙা তথ্য ডেটাবেস নিজেই ফিরিয়ে দেয়, কোড ভুল করলেও। তিনটা সবচেয়ে কাজের। UNIQUE: ওই ঘরে একই মান দুবার থাকতে পারবে না — যেমন email ঘরে UNIQUE দিলে একই email দিয়ে দুটো অ্যাকাউন্ট খোলা যাবে না, কোডে যাচাই ভুলে গেলেও ডেটাবেস আটকে দেবে। NOT NULL: ঘরটা খালি রাখা যাবে না — যেমন name NOT NULL মানে নাম ছাড়া ব্যবহারকারী সেভই হবে না। CHECK: মানের শর্ত — যেমন CHECK (score >= 0) দিলে ঋণাত্মক স্কোর ঢুকতে পারবে না। এগুলো table বানানোর সময় লিখে দেওয়া হয়। মনে রাখো: কোডের যাচাই প্রথম দেয়াল, constraint শেষ দেয়াল — দুটোই থাকলে ভুল তথ্য ঢোকার পথ প্রায় বন্ধ।",
+      "answer_en": "A constraint is the database's own rule: data that breaks the rule is rejected by the database itself, even if the code makes a mistake. Three are the most useful. UNIQUE: the same value cannot appear twice in that column — with UNIQUE on the email column, two accounts cannot be opened with the same email, and even if the code forgets to check, the database blocks it. NOT NULL: the column cannot be left empty — name NOT NULL means a user without a name simply cannot be saved. CHECK: a condition on the value — CHECK (score >= 0) means a negative score cannot enter. These are written when the table is created. Remember: checking in code is the first wall, constraints are the last wall — with both in place, the path for bad data is almost closed."
+    },
+    {
+      "category": "কোডিং API ও ডেটাবেস",
+      "lesson": 35,
+      "question": "Soft delete আর hard delete-এর পার্থক্য কী, deleted_at ঘর কেন রাখা হয়?",
+      "phrasings": [
+        "Soft delete আর hard delete-এর পার্থক্য কী, deleted_at ঘর কেন রাখা হয়?",
+        "soft delete hard delete পার্থক্য deleted_at ঘর কেন",
+        "soft delete hard delete parthokko deleted_at ghor keno",
+        "soft delete vs hard delete deleted_at column recover",
+        "মুছে ফেলার বদলে চিহ্ন দিয়ে লুকিয়ে রাখা তথ্য"
+      ],
+      "answer_bn": "Hard delete মানে row-টা ডেটাবেস থেকে সত্যিই মুছে ফেলা — DELETE নির্দেশ চালালে তথ্য চিরতরে যায়, ফেরত আনা যায় না। Soft delete মানে row রেখে শুধু \"মোছা হয়েছে\" চিহ্ন দেওয়া: table-এ deleted_at নামে একটা ঘর থাকে, সাধারণত খালি (NULL); মোছার সময় সেখানে তারিখ-সময় বসিয়ে দেওয়া হয়, আর তথ্য দেখানোর query-তে শর্ত থাকে WHERE deleted_at IS NULL — ফলে মোছা জিনিস ব্যবহারকারীর কাছে দেখা যায় না, কিন্তু ভেতরে থেকে যায়। সুবিধা: ভুল করে মোছা হলে ফেরত আনা যায়, আর পুরনো হিসাব বা রিপোর্টও ভাঙে না — যেমন মোছা ব্যবহারকারীর পুরনো অর্ডার তখনো বোঝা যায়। অসুবিধা: table বড় হয় আর প্রতিটা query-তে শর্তটা মনে রাখতে হয়, ভুলে গেলেই মোছা তথ্য দেখা যাবে। নিয়ম: হিসাব-নিকাশের তথ্যে soft delete, সত্যিই গোপন তথ্য সরাতে হলে hard delete।",
+      "answer_en": "Hard delete means the row is truly removed from the database — running DELETE makes the information gone forever, with no way back. Soft delete means keeping the row and only marking it as deleted: the table has a deleted_at column, normally empty (NULL); when something is deleted, the date and time are written there, and queries that show information carry the condition WHERE deleted_at IS NULL — so deleted things are invisible to users but still exist inside. The advantage: a mistaken deletion can be undone, and old accounts or reports do not break — for example, a deleted user's old orders still make sense. The disadvantage: the table grows, and the condition must be remembered in every query — forget it once and deleted information shows up. The rule: soft delete for records and accounts, hard delete when truly private information must be removed."
+    },
+    {
+      "category": "কোডিং API ও ডেটাবেস",
+      "lesson": 35,
+      "question": "Database migration কী, পুরোনো ডেটা না হারিয়ে নতুন column যোগ করি কিভাবে?",
+      "phrasings": [
+        "Database migration কী, পুরোনো ডেটা না হারিয়ে নতুন column যোগ করি কিভাবে?",
+        "database migration পুরোনো ডেটা না হারিয়ে নতুন column যোগ",
+        "database migration purono data na hariye notun column jog",
+        "database migration add column without losing old data",
+        "table বদলানোর ধাপে ধাপে নথিভুক্ত উপায় migration"
+      ],
+      "answer_bn": "App বড় হলে table-এর গঠন বদলাতে হয় — নতুন column যোগ করা, ঘরের ধরন বদলানো। Migration হলো এই বদলগুলো ধাপে ধাপে নথিভুক্ত করে রাখার উপায়: প্রতিটা বদল একটা নম্বরওয়ালা ফাইলে লেখা থাকে, যেমন 0001_initial, 0002_add_phone — কোন বদল কখন হয়েছে তা সবসময় জানা যায়, আর নতুন server-এ একই ধাপগুলো চালালেই একই গঠন তৈরি হয়। পুরোনো ডেটা না হারিয়ে column যোগের নিয়ম: নতুন column প্রথমে খালি থাকার অনুমতি দিয়ে যোগ করো (NULL চলবে) অথবা একটা default মান দাও — যেমন ALTER TABLE users ADD COLUMN phone TEXT; দিলে পুরনো সব row-তে phone খালি থাকবে, কোনো তথ্য মুছবে না। তারপর ধীরে ধীরে মান ভরো। সাবধানতা: column মোছা বা নাম বদলানো বিপজ্জনক বদল — আগে backup নাও, আর বদলটা প্রথমে ছোট পরীক্ষামূলক ডেটাবেসে চালিয়ে দেখো।",
+      "answer_en": "As an app grows, the shape of its tables must change — adding a new column, changing a column's type. A migration is the way of recording these changes step by step: each change is written in a numbered file, such as 0001_initial, 0002_add_phone — so it is always known which change happened when, and running the same steps on a new server builds the same shape. The rule for adding a column without losing old data: add the new column allowing it to be empty at first (NULL allowed), or give it a default value — for example, ALTER TABLE users ADD COLUMN phone TEXT; leaves phone empty in all old rows and deletes nothing. Then fill in the values gradually. Caution: removing a column or renaming one is a dangerous change — take a backup first, and run the change on a small test database before the real one."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 35,
+      "question": "Referrer-Policy header কেন দেবো, নিজের পেজের ঠিকানা অন্য সাইটে ফাঁস হওয়া ঠেকাই কিভাবে?",
+      "phrasings": [
+        "Referrer-Policy header কেন দেবো, নিজের পেজের ঠিকানা অন্য সাইটে ফাঁস হওয়া ঠেকাই কিভাবে?",
+        "referrer-policy header নিজের পেজের ঠিকানা ফাঁস ঠেকানো",
+        "referrer-policy header nijer pager thikana fash thekano",
+        "referrer-policy header stop leaking page url to other sites",
+        "লিংকে click করলে আগের পেজের ঠিকানা যাওয়া বন্ধ করা"
+      ],
+      "answer_bn": "তোমার পেজ থেকে অন্য সাইটের লিংকে click করলে ব্রাউজার সাধারণত সেই সাইটকে বলে দেয় তুমি কোন পেজ থেকে এসেছো — এটাই referrer তথ্য। সমস্যা হলো, তোমার পেজের ঠিকানায় গোপন জিনিস থাকতে পারে — যেমন password reset-এর লিংক বা ব্যক্তিগত পেজের ঠিকানা — আর সেটা অন্য সাইটের হাতে চলে যায়। Referrer-Policy header দিয়ে নিজের সাইট থেকে বলে দেওয়া হয় এই তথ্য কতটা যাবে। নিরাপদ মান হলো Referrer-Policy: strict-origin-when-cross-origin — নিজের সাইটের ভেতরে পুরো ঠিকানা যাবে, কিন্তু অন্য সাইটে গেলে শুধু domain নামটা যাবে, পুরো পথ নয়। আরও কড়া চাইলে no-referrer দিলে কিছুই যাবে না, তবে তখন কোন সাইট থেকে ব্যবহারকারী এলো তা বোঝা যাবে না। এটা নিজের সাইটের server থেকে পাঠানো একটা header মাত্র — একবার বসালে সব পেজে কাজ করে।",
+      "answer_en": "When someone clicks a link from your page to another site, the browser usually tells that site which page they came from — this is the referrer information. The problem is that your page address may contain something private — such as a password reset link or a personal page address — and it ends up in the other site's hands. The Referrer-Policy header lets your site say how much of this information may travel. A safe value is Referrer-Policy: strict-origin-when-cross-origin — inside your own site the full address is sent, but to another site only the domain name goes, not the full path. For something stricter, no-referrer sends nothing at all, though then you cannot tell which site visitors came from. It is just one header sent from your own site's server — set it once and it works on every page."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 35,
+      "question": "Permissions-Policy header দিয়ে camera microphone location বন্ধ রাখি কিভাবে নিজের সাইটে?",
+      "phrasings": [
+        "Permissions-Policy header দিয়ে camera microphone location বন্ধ রাখি কিভাবে নিজের সাইটে?",
+        "permissions-policy header camera microphone location বন্ধ নিজের সাইট",
+        "permissions-policy header camera microphone location bondho nijer site",
+        "permissions-policy header disable camera microphone geolocation my site",
+        "পেজে বসানো অন্যের কোড যেন ক্যামেরা ব্যবহার করতে না পারে"
+      ],
+      "answer_bn": "কিছু পেজে বাইরের কোড বসানো থাকে — যেমন বিজ্ঞাপন বা ভিডিও player-এর iframe। সেই কোড camera, microphone বা location চাইতে পারে, আর ব্যবহারকারী ভাবতে পারে তোমার সাইটই চাইছে। Permissions-Policy header দিয়ে নিজের সাইট আগেই বলে দেয় কোন ক্ষমতা কে পাবে। যেমন Permissions-Policy: camera=(), microphone=(), geolocation=() লিখলে এই পেজে কেউই camera, microphone বা location ব্যবহার করতে পারবে না — খালি বন্ধনী মানে কারো জন্য অনুমতি নেই। নিজের পেজের যদি camera লাগে কিন্তু বসানো iframe-এর লাগে না, তাহলে camera=(self) লিখলে শুধু নিজের পেজ পাবে, অন্যের কোড পাবে না। নিয়ম সহজ: যে ক্ষমতা দরকার নেই, সেটা header দিয়ে বন্ধ করে রাখো — দরকার হলে তখন খুলবে। এটা নিজের সাইট রক্ষার ব্যবস্থা, অন্যের সাইটের ক্ষমতা বন্ধ করা নয়।",
+      "answer_en": "Some pages contain outside code — such as an advertisement or a video player iframe. That code may ask for the camera, microphone or location, and the user may think your site is the one asking. The Permissions-Policy header lets your site declare in advance who may use which ability. For example, writing Permissions-Policy: camera=(), microphone=(), geolocation=() means nobody on this page may use the camera, microphone or location — the empty brackets mean permission for no one. If your own page needs the camera but an embedded iframe does not, camera=(self) gives it only to your own page, not to outside code. The rule is simple: abilities you do not need stay switched off through the header — open them only when truly needed. This protects your own site; it does not switch off abilities on anyone else's site."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 35,
+      "question": "গোপন token মেলাতে timingSafeEqual দিয়ে constant-time comparison কেন লাগে?",
+      "phrasings": [
+        "গোপন token মেলাতে timingSafeEqual দিয়ে constant-time comparison কেন লাগে?",
+        "timingSafeEqual constant-time comparison গোপন token",
+        "constant-time comparison gopon token melano sadharon soman jhunki",
+        "constant time compare secret token timingSafeEqual why",
+        "সময় মেপে গোপন চাবি আন্দাজ করা ঠেকানোর উপায়"
+      ],
+      "answer_bn": "Server যখন ব্যবহারকারীর পাঠানো গোপন token আসল token-এর সাথে মেলায়, সাধারণ == দিয়ে মেলালে একটা সূক্ষ্ম ঝুঁকি থাকে: মেলানোর কোড প্রথম ভুল অক্ষর পেলেই থেমে যায়, তাই ঠিক অক্ষর বেশি মিললে উত্তর আসতে একটু বেশি সময় লাগে। এই সময়ের পার্থক্য মেপে আক্রমণকারী অক্ষর ধরে ধরে আন্দাজ করতে পারে কোনটা ঠিক — একে বলে timing attack। রক্ষার উপায় constant-time comparison: মেলানো সবসময় একই সময় নেয়, মিলুক বা না মিলুক। Node.js-এ এর জন্য তৈরি ফাংশন আছে: crypto.timingSafeEqual(a, b) — দুটো মানের দৈর্ঘ্য এক হতে হয়, তাই আগে দৈর্ঘ্য যাচাই করে নিতে হয়। Python-এ একই কাজ করে hmac.compare_digest। নিয়ম মনে রাখো: সাধারণ তথ্য মেলাতে == চলবে, কিন্তু গোপন চাবি বা token মেলাতে সবসময় constant-time পদ্ধতি।",
+      "answer_en": "When a server compares a secret token sent by a user with the real token, using ordinary == carries a subtle risk: the comparison code stops at the first wrong character, so the more correct characters there are, the slightly longer the answer takes. By measuring this time difference, an attacker can guess the token character by character — this is called a timing attack. The protection is constant-time comparison: the comparison always takes the same time, whether it matches or not. Node.js has a ready-made function for this: crypto.timingSafeEqual(a, b) — the two values must have the same length, so the length is checked first. In Python, hmac.compare_digest does the same job. Remember the rule: == is fine for ordinary information, but secret keys and tokens must always be compared the constant-time way."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 35,
+      "question": "Fail closed মানে কী, নিরাপত্তা যাচাইয়ে ভুল হলে অনুমতি বন্ধ রাখা কেন নিরাপদ?",
+      "phrasings": [
+        "Fail closed মানে কী, নিরাপত্তা যাচাইয়ে ভুল হলে অনুমতি বন্ধ রাখা কেন নিরাপদ?",
+        "fail closed নিরাপত্তা যাচাইয়ে ভুল হলে অনুমতি বন্ধ কেন নিরাপদ",
+        "fail closed nirapotta jachaiye bhul hole onumoti bondho keno nirapod",
+        "fail closed security check error deny access safe default",
+        "যাচাই ব্যর্থ হলে দরজা বন্ধ থাকবে খোলা নয়"
+      ],
+      "answer_bn": "Fail closed মানে: কোনো নিরাপত্তা যাচাই ব্যর্থ হলে বা ভুল হলে, অনুমতি দেওয়া হবে না — দরজা বন্ধই থাকবে। এর উল্টোটা fail open: যাচাইয়ে গণ্ডগোল হলে সবাইকে ঢুকতে দেওয়া, যা বিপজ্জনক। উদাহরণ: admin কিনা যাচাই করার কোডে ভুল হয়ে exception এলে, fail closed ব্যবস্থায় উত্তর হবে \"অনুমতি নেই\"; fail open হলে ভুলের সুযোগে সাধারণ ব্যবহারকারীও admin পেজে ঢুকে যেতে পারতো। বাস্তবে করার উপায়: অনুমতির মান প্রথমে false ধরে নাও, সব যাচাই সফল হলেই কেবল true করো; আর error ধরার (catch) অংশে সবসময় অনুমতি অস্বীকার করো, কখনো মঞ্জুর নয়। সহজ মনে রাখো: সন্দেহ হলে বন্ধ — ভুল করে কাউকে আটকে দেওয়া সাময়িক অসুবিধা, কিন্তু ভুল করে ঢুকতে দেওয়া বড় বিপদ।",
+      "answer_en": "Fail closed means: if a security check fails or errors, permission is not given — the door stays shut. The opposite is fail open: when the check goes wrong, everyone is let in, which is dangerous. Example: if the code checking whether someone is an admin throws an error, a fail-closed system answers \"no permission\"; with fail open, an ordinary user could slip into the admin page through that error. In practice: start with permission set to false, and set it to true only when every check succeeds; and in the error-handling (catch) part, always deny permission, never grant it. Remember it simply: when in doubt, keep it closed — wrongly blocking someone is a temporary inconvenience, but wrongly letting someone in is a big danger."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 35,
+      "question": "Dependency audit কী, npm audit আর lockfile দিয়ে নিজের app-এর library যাচাই করি কিভাবে?",
+      "phrasings": [
+        "Dependency audit কী, npm audit আর lockfile দিয়ে নিজের app-এর library যাচাই করি কিভাবে?",
+        "dependency audit npm audit lockfile library যাচাই নিজের app",
+        "dependency audit npm audit lockfile library jachai nijer app",
+        "dependency audit npm audit lockfile check vulnerable packages",
+        "ব্যবহার করা প্যাকেজে জানা দুর্বলতা আছে কিনা দেখা"
+      ],
+      "answer_bn": "নিজের app বানাতে আমরা অনেক তৈরি library বা package ব্যবহার করি — এগুলোই dependency। মাঝে মাঝে কোনো library-তে দুর্বলতা ধরা পড়ে, আর সেটা ঠিক করা নতুন version বের হয়; পুরনো version ব্যবহার করতে থাকলে তোমার app-ও ঝুঁকিতে থাকে। Dependency audit মানে নিয়মিত যাচাই করা: আমার ব্যবহার করা package গুলোর কোনোটায় জানা দুর্বলতা আছে কিনা। Node.js-এ এর নির্দেশ npm audit — এটা তালিকা দেখায় কোন package-এ সমস্যা, কতটা গুরুতর, আর কোন version-এ ঠিক হয়েছে। সাথে lockfile (package-lock.json) গুরুত্বপূর্ণ: এটা লিখে রাখে ঠিক কোন version গুলো বসানো হয়েছে, যাতে প্রতিবার একই জিনিস বসে আর হঠাৎ অজানা version ঢুকে না যায়। অভ্যাস: মাঝে মাঝে npm audit চালাও, গুরুতর সমস্যা থাকলে package হালনাগাদ করো, তারপর app আবার পরীক্ষা করে দেখো সব ঠিক চলছে কিনা।",
+      "answer_en": "Building our own apps, we use many ready-made libraries or packages — these are dependencies. From time to time a weakness is found in some library, and a fixed new version is released; if you keep using the old version, your app stays at risk too. A dependency audit means checking regularly: do any of the packages I use have a known weakness? In Node.js the command is npm audit — it lists which package has a problem, how serious it is, and which version fixes it. The lockfile (package-lock.json) matters alongside: it records exactly which versions were installed, so the same thing installs every time and no unknown version slips in. The habit: run npm audit from time to time, update packages with serious problems, then test the app again to make sure everything still works."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 35,
+      "question": "TLS certificate-এর মেয়াদ শেষ হলে কী হয়, নিজের ওয়েবসাইটে expiry আগে থেকে খেয়াল রাখি কিভাবে?",
+      "phrasings": [
+        "TLS certificate-এর মেয়াদ শেষ হলে কী হয়, নিজের ওয়েবসাইটে expiry আগে থেকে খেয়াল রাখি কিভাবে?",
+        "tls certificate মেয়াদ শেষ হলে কী হয় expiry খেয়াল রাখা",
+        "tls certificate meyad shesh hole ki hoy expiry kheyal rakha",
+        "tls certificate expiry what happens renew before it expires",
+        "https সার্টিফিকেটের মেয়াদ ফুরালে সাইটে সতর্কবার্তা আসা"
+      ],
+      "answer_bn": "HTTPS-এর তালা চিহ্নের পেছনে থাকে TLS certificate — একটা ডিজিটাল পরিচয়পত্র, যার একটা মেয়াদ থাকে, সাধারণত কয়েক মাস থেকে এক বছর। মেয়াদ শেষ হয়ে গেলে ব্রাউজার ব্যবহারকারীকে বড় সতর্কবার্তা দেখায়: \"এই সাইট নিরাপদ নয়\" — বেশিরভাগ মানুষ তখন ফিরে যায়, আর সাইট ঠিক থাকলেও বিশ্বাস নষ্ট হয়। রক্ষার উপায় তিনটা। এক, auto-renew চালু রাখো: Let's Encrypt-এর মতো ফ্রি certificate সাধারণত নিজে নিজেই নবায়ন হয়, সেই ব্যবস্থা চালু আছে কিনা নিশ্চিত হও। দুই, মেয়াদ শেষের তারিখ মনে রাখো বা calendar-এ লিখে রাখো, যাতে আগেই জানতে পারো। তিন, মাঝে মাঝে নিজের সাইট খুলে তালা চিহ্নে click করে মেয়াদ দেখে নাও। মনে রাখো: certificate-এর মেয়াদ শেষ হওয়া মানে সাইট ভাঙা নয়, কিন্তু ব্যবহারকারীর চোখে সেটা ভাঙার মতোই — তাই আগেভাগে নবায়নই নিরাপদ পথ।",
+      "answer_en": "Behind the HTTPS padlock sits a TLS certificate — a digital identity card with an expiry date, usually a few months to a year. When it expires, the browser shows visitors a big warning: \"this site is not safe\" — most people turn back, and even if the site itself is fine, trust is damaged. There are three protections. One, keep auto-renewal on: free certificates such as Let's Encrypt usually renew themselves, so make sure that system is working. Two, remember the expiry date or write it in a calendar so you know in advance. Three, from time to time open your own site, click the padlock, and check the expiry. Remember: an expired certificate does not mean the site is broken, but to visitors it looks just as bad — so renewing early is the safe path."
     }
   ],
   "conversation": {
