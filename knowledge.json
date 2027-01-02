@@ -1,9 +1,9 @@
 {
   "name": "Veyra AI knowledge base",
   "company": "Qeyora",
-  "bundle_version": "1.0.32",
-  "total_items": 566,
-  "total_phrasings": 2560,
+  "bundle_version": "1.0.34",
+  "total_items": 578,
+  "total_phrasings": 2620,
   "lesson1_items": 122,
   "lesson2_items": 120,
   "lesson3_items": 12,
@@ -33,6 +33,7 @@
   "lesson27_items": 12,
   "lesson28_items": 12,
   "lesson29_items": 12,
+  "lesson30_items": 12,
   "categories": [
     {
       "category": "পরিচয় ও ভদ্রতা",
@@ -100,7 +101,7 @@
     },
     {
       "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
-      "count": 60
+      "count": 66
     },
     {
       "category": "কোডিং CSS",
@@ -116,7 +117,7 @@
     },
     {
       "category": "কোডিং গেম",
-      "count": 6
+      "count": 12
     }
   ],
   "items": [
@@ -7773,6 +7774,174 @@
       ],
       "answer_bn": "কোডে ভুল হলে বিস্তারিত error message প্রোগ্রামারের জন্য উপকারী — কোন ফাইলের কোন লাইনে ভুল, database কী বললো, সব দেখা যায়। কিন্তু আসল ব্যবহারকারীর সামনে (production-এ) এই বিস্তারিত তথ্য দেখানো ঝুঁকির: এতে অ্যাপের ভেতরের গঠন, database-এর নাম, ফাইলের ঠিকানা ফাঁস হয়ে যায়, যা অপরাধীর কাজ সহজ করে দেয়। নিরাপদ উপায়: ব্যবহারকারীকে শুধু সাধারণ বার্তা দেখাও — \"দুঃখিত, কিছু একটা ভুল হয়েছে, আবার চেষ্টা করো\" — আর বিস্তারিত error-টা server-এর নিজের log-এ লিখে রাখো, যাতে তুমি পরে দেখে ঠিক করতে পারো। সহজ নিয়ম: ভুলের খবর তোমার কাছে বিস্তারিত, ব্যবহারকারীর কাছে সাধারণ।",
       "answer_en": "When code goes wrong, a detailed error message helps the programmer — which file, which line, what the database said, everything is visible. But showing this detailed information to real users (in production) is risky: it leaks the app's inner structure, database names and file paths, making a criminal's work easier. The safe way: show the user only a general message — \"Sorry, something went wrong, please try again\" — and write the detailed error into the server's own log, so you can look at it later and fix it. The simple rule: error details in full for you, general for the user."
+    },
+    {
+      "category": "কোডিং গেম",
+      "lesson": 30,
+      "question": "Jump physics-এ vy দিয়ে লাফ আর মাটিতে পড়া কিভাবে হয়?",
+      "phrasings": [
+        "Jump physics-এ vy দিয়ে লাফ আর মাটিতে পড়া কিভাবে হয়?",
+        "gravity jump physics vy লাফ পড়া গেমে",
+        "game e gravity jump vy diye laf pora",
+        "gravity jump physics vy ground example game",
+        "লাফ দিলে উপরে উঠে আবার নিচে নামে কেন গেমে"
+      ],
+      "answer_bn": "লাফের কৌশলটা একটা সংখ্যায় লুকানো: vy, মানে উপরে-নিচে যাওয়ার গতি। মনে রাখো canvas-এ y নিচের দিকে বাড়ে, তাই লাফ দিলে vy ঋণাত্মক (negative) করতে হয়: if (onGround) vy = -12; তারপর প্রতি frame-এ মাধ্যাকর্ষণ vy-কে টেনে নামায়: vy += 0.6; y += vy; প্রথমে vy ঋণাত্মক বলে খেলোয়াড় উপরে ওঠে, gravity ধীরে ধীরে vy বাড়িয়ে শূন্য পেরিয়ে ধনাত্মক করে দেয়, তখন খেলোয়াড় নিচে পড়তে থাকে। মাটিতে নামলে থামাতে হয়: if (y >= groundY) { y = groundY; vy = 0; onGround = true; } — vy শূন্য না করলে খেলোয়াড় মাটির নিচে ডুবে যাবে। onGround সত্যি থাকলেই আবার লাফ দেওয়া যায়, নাহলে বাতাসে বারবার লাফ দিয়ে উড়ে যাওয়া যেত।",
+      "answer_en": "The jump trick hides in one number: vy, the up-down speed. Remember y grows downwards on a canvas, so a jump makes vy negative: if (onGround) vy = -12; then every frame gravity pulls vy down: vy += 0.6; y += vy; At first vy is negative so the player rises; gravity slowly increases vy past zero to positive, and then the player falls. Landing must stop it: if (y >= groundY) { y = groundY; vy = 0; onGround = true; } — without zeroing vy the player sinks under the ground. Jumping again is allowed only while onGround is true, otherwise repeated mid-air jumps would let the player fly away."
+    },
+    {
+      "category": "কোডিং গেম",
+      "lesson": 30,
+      "question": "Delta time (dt) কী, frame rate যাই হোক গতি এক রাখি কিভাবে?",
+      "phrasings": [
+        "Delta time (dt) কী, frame rate যাই হোক গতি এক রাখি কিভাবে?",
+        "delta time dt frame rate গতি এক রাখা",
+        "delta time dt diye goti ek rakha game",
+        "what is delta time dt frame rate independent movement",
+        "x += speed * dt মানে কী গেমে"
+      ],
+      "answer_bn": "সমস্যাটা এমন: এক ফোনে গেম চলে সেকেন্ডে 60 frame, আরেকটায় 30 frame। প্রতি frame-এ x += 3 লিখলে 60 frame-এর ফোনে খেলোয়াড় দ্বিগুণ দ্রুত যাবে। সমাধান delta time, সংক্ষেপে dt: আগের frame থেকে এই frame পর্যন্ত কত সেকেন্ড গেছে। উদাহরণ: let last = performance.now(); loop-এর ভেতরে const now = performance.now(); const dt = (now - last) / 1000; last = now; তারপর গতি প্রতি সেকেন্ডের হিসেবে লিখে dt দিয়ে গুণ করো: x += 180 * dt; মানে সেকেন্ডে 180 পিক্সেল — frame কম হলে dt বড় হয়ে একবারে বেশি এগোয়, frame বেশি হলে dt ছোট হয়ে অল্প অল্প এগোয়, মোট গতি সব ফোনেই এক থাকে।",
+      "answer_en": "The problem: on one phone the game runs at 60 frames per second, on another at 30. If you write x += 3 every frame, the player moves twice as fast on the 60-frame phone. The fix is delta time, dt for short: how many seconds passed from the previous frame to this one. Example: let last = performance.now(); inside the loop const now = performance.now(); const dt = (now - last) / 1000; last = now; then write speed per second and multiply by dt: x += 180 * dt; means 180 pixels per second — with fewer frames dt is bigger so each step goes further, with more frames dt is smaller so steps are shorter, and the total speed stays the same on every phone."
+    },
+    {
+      "category": "কোডিং গেম",
+      "lesson": 30,
+      "question": "Sprite sheet animation কী, এক ছবি থেকে frame বদলে হাঁটা দেখাই কিভাবে?",
+      "phrasings": [
+        "Sprite sheet animation কী, এক ছবি থেকে frame বদলে হাঁটা দেখাই কিভাবে?",
+        "sprite sheet animation frame বদলে হাঁটা",
+        "sprite sheet theke frame bodle hata animation",
+        "sprite sheet animation frame timer walk cycle example",
+        "এক ছবির সারি থেকে চরিত্র হাঁটানো গেমে"
+      ],
+      "answer_bn": "Sprite sheet হলো একটা বড় ছবি, যার ভেতরে চরিত্রের হাঁটার ভঙ্গিগুলো সারি দিয়ে পাশাপাশি আঁকা থাকে — যেমন 4টা frame, প্রতিটা 32 পিক্সেল চওড়া। অ্যানিমেশন মানে এই frame-গুলো একটার পর একটা দ্রুত দেখানো, চোখে তখন হাঁটা মনে হয়। Canvas-এ drawImage দিয়ে বড় ছবির একটা অংশ কেটে আঁকা যায়: ctx.drawImage(sheet, frame * 32, 0, 32, 32, x, y, 32, 32); এখানে frame * 32 বলে দেয় সারির কোন অংশটা কাটতে হবে। Frame বদলাতে একটা timer রাখো: timer += dt; if (timer > 0.12) { frame = (frame + 1) % 4; timer = 0; } — প্রতি 0.12 সেকেন্ডে পরের frame, আর % 4 শেষে আবার প্রথমটায় ফিরিয়ে আনে।",
+      "answer_en": "A sprite sheet is one big image with a character's walking poses drawn side by side in a row — say 4 frames, each 32 pixels wide. Animation means showing these frames one after another quickly, so the eye sees walking. On a canvas, drawImage can cut out one part of the big image and draw it: ctx.drawImage(sheet, frame * 32, 0, 32, 32, x, y, 32, 32); here frame * 32 says which part of the row to cut. To change frames keep a timer: timer += dt; if (timer > 0.12) { frame = (frame + 1) % 4; timer = 0; } — the next frame every 0.12 seconds, and % 4 wraps back to the first at the end."
+    },
+    {
+      "category": "কোডিং গেম",
+      "lesson": 30,
+      "question": "Camera follow কী, বড় ম্যাপে camera খেলোয়াড়কে অনুসরণ করে কিভাবে?",
+      "phrasings": [
+        "Camera follow কী, বড় ম্যাপে camera খেলোয়াড়কে অনুসরণ করে কিভাবে?",
+        "camera follow বড় ম্যাপে খেলোয়াড় অনুসরণ",
+        "camera follow player boro map game",
+        "camera follow player canvas world example",
+        "camera.x player.x canvas width অর্ধেক"
+      ],
+      "answer_bn": "গেমের জগৎ (world) পর্দার চেয়ে অনেক বড় হতে পারে — ধরো ম্যাপ 3000 পিক্সেল চওড়া, পর্দা মাত্র 400। তখন একটা camera ধরা হয়: জগতের কোন অংশটা এখন পর্দায় দেখা যাবে তার জানালা। Camera-কে খেলোয়াড়ের পেছনে রাখার হিসাব সহজ: camera.x = player.x - canvas.width / 2; এতে খেলোয়াড় সবসময় পর্দার মাঝখানে থাকে। আঁকার সময় প্রতিটা জিনিস থেকে camera বিয়োগ করতে হয়: ctx.fillRect(tree.x - camera.x, tree.y - camera.y, 40, 60); — গাছের আসল জায়গা জগতে স্থির, কিন্তু পর্দায় সে camera অনুযায়ী সরে। খেয়াল রাখতে হয় camera যেন ম্যাপের বাইরে না যায়: camera.x = Math.max(0, Math.min(camera.x, worldWidth - canvas.width)); ম্যাপের ধারে গেলে camera থামে, খেলোয়াড় তখন পর্দার ধারের দিকে এগোয়।",
+      "answer_en": "A game's world can be much bigger than the screen — say the map is 3000 pixels wide and the screen only 400. Then you keep a camera: the window showing which part of the world is on screen now. Keeping the camera behind the player is simple maths: camera.x = player.x - canvas.width / 2; this keeps the player in the middle of the screen. When drawing, subtract the camera from everything: ctx.fillRect(tree.x - camera.x, tree.y - camera.y, 40, 60); — the tree's real place in the world is fixed, but on screen it shifts with the camera. The camera must not leave the map: camera.x = Math.max(0, Math.min(camera.x, worldWidth - canvas.width)); at the map's edge the camera stops, and the player then moves towards the screen's edge."
+    },
+    {
+      "category": "কোডিং গেম",
+      "lesson": 30,
+      "question": "সহজ enemy AI কিভাবে বানাই, শত্রু খেলোয়াড়ের দিকে এগোয় কিভাবে?",
+      "phrasings": [
+        "সহজ enemy AI কিভাবে বানাই, শত্রু খেলোয়াড়ের দিকে এগোয় কিভাবে?",
+        "সহজ enemy ai শত্রু খেলোয়াড়ের দিকে এগোয়",
+        "sohoj enemy ai shotru player er dike egoy",
+        "simple enemy ai chase player dx dy example",
+        "শত্রু তাড়া করে দূরত্ব বেশি হলে থামে গেমে"
+      ],
+      "answer_bn": "সহজ শত্রু-বুদ্ধির মূল কথা: শত্রু প্রতি frame-এ খেলোয়াড় কোন দিকে আছে বের করে সেদিকে একটু এগোয়। দিক বের করা হয় বিয়োগ দিয়ে: const dx = player.x - enemy.x; const dy = player.y - enemy.y; তারপর দূরত্ব: const dist = Math.hypot(dx, dy); দূরত্ব বেশি হলে (যেমন 300 পিক্সেলের বেশি) শত্রু খেয়ালই করবে না, থেমে থাকবে — এতে পুরো ম্যাপের সব শত্রু একসাথে তাড়া করে না। কাছে থাকলে দিকটাকে ছোট একক বানিয়ে গতির সাথে গুণ করো: if (dist < 300 && dist > 4) { enemy.x += dx / dist * 90 * dt; enemy.y += dy / dist * 90 * dt; } এখানে dx / dist দিকটা ঠিক রাখে কিন্তু লম্বাটা 1 করে দেয়, তাই শত্রু সব দিকেই সমান গতিতে (সেকেন্ডে 90 পিক্সেল) এগোয়। আসল গেমের AI আরও জটিল, কিন্তু এই chase-ই তার শুরু।",
+      "answer_en": "The heart of simple enemy intelligence: every frame the enemy works out which direction the player is in and moves a little that way. Direction comes from subtraction: const dx = player.x - enemy.x; const dy = player.y - enemy.y; then the distance: const dist = Math.hypot(dx, dy); If the distance is large (say over 300 pixels) the enemy does not notice and stays still — so every enemy on the whole map does not chase at once. When close, shrink the direction to a unit and multiply by speed: if (dist < 300 && dist > 4) { enemy.x += dx / dist * 90 * dt; enemy.y += dy / dist * 90 * dt; } Here dx / dist keeps the direction but makes its length 1, so the enemy moves at the same speed (90 pixels per second) in every direction. Real game AI is more complex, but this chase is where it starts."
+    },
+    {
+      "category": "কোডিং গেম",
+      "lesson": 30,
+      "question": "Tile map দিয়ে গেমের level বানাই কিভাবে, সংখ্যার সারি দিয়ে ম্যাপ আঁকা?",
+      "phrasings": [
+        "Tile map দিয়ে গেমের level বানাই কিভাবে, সংখ্যার সারি দিয়ে ম্যাপ আঁকা?",
+        "tile map level সংখ্যার সারি দিয়ে ম্যাপ আঁকা",
+        "tile map diye game level banano sarir map",
+        "tile map level array draw tiles example game",
+        "গ্রিড দিয়ে দেয়াল মাটি কয়েন বসানো গেমে"
+      ],
+      "answer_bn": "Tile map মানে পুরো level-টাকে ছোট ছোট বর্গ ঘরে (tile) ভাগ করে একটা সারি-তালিকায় লিখে রাখা। প্রতিটা সংখ্যা এক ধরনের ঘর: 0 = খালি, 1 = দেয়াল, 2 = কয়েন। উদাহরণ: const level = [[1,1,1,1],[1,0,2,1],[1,1,1,1]]; আঁকার সময় দুটো loop ঘুরে প্রতিটা ঘর দেখা হয়: for (let r = 0; r < level.length; r++) for (let c = 0; c < level[r].length; c++) { if (level[r][c] === 1) ctx.fillRect(c * 32, r * 32, 32, 32); } — সারি r আর কলাম c-কে tile-এর আকার 32 দিয়ে গুণ করলেই পর্দায় জায়গা পাওয়া যায়। এই উপায়ের সুবিধা: level বদলাতে কোড বদলাতে হয় না, শুধু সংখ্যাগুলো বদলালেই নতুন ম্যাপ। বড় গেমের level editor-ও ভেতরে এমন গ্রিডই রাখে।",
+      "answer_en": "A tile map means dividing the whole level into small square cells (tiles) and writing it down as rows in a list. Each number is one kind of cell: 0 = empty, 1 = wall, 2 = coin. Example: const level = [[1,1,1,1],[1,0,2,1],[1,1,1,1]]; When drawing, two loops visit every cell: for (let r = 0; r < level.length; r++) for (let c = 0; c < level[r].length; c++) { if (level[r][c] === 1) ctx.fillRect(c * 32, r * 32, 32, 32); } — multiplying row r and column c by the tile size 32 gives the place on screen. The advantage: changing the level needs no code change, just change the numbers for a new map. Big games' level editors keep a grid like this inside too."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 30,
+      "question": "Router-এর default admin password বদলানো আর WPA2/WPA3 Wi-Fi password কিভাবে রক্ষা করে?",
+      "phrasings": [
+        "Router-এর default admin password বদলানো আর WPA2/WPA3 Wi-Fi password কিভাবে রক্ষা করে?",
+        "router default admin password বদলানো wpa2 wpa3 wifi",
+        "router er default admin password bodlano wifi password",
+        "change router default admin password wpa3 wifi security",
+        "বাড়ির wifi অন্যে ব্যবহার ঠেকানো router সেটিংস"
+      ],
+      "answer_bn": "বাড়ির router-এ দুটো আলাদা password থাকে, দুটোই গুরুত্বপূর্ণ। এক: Wi-Fi password — এটা দিয়ে ফোন-ল্যাপটপ ইন্টারনেটে যোগ দেয়। এটা শক্ত রাখো আর সেটিংসে WPA2 বা তার চেয়ে নতুন WPA3 বেছে নাও; পুরনো WEP নিরাপত্তা খুব দুর্বল, ভেঙে ফেলা সহজ। দুই: router-এর admin password — এটা দিয়ে router-এর সেটিংস বদলানো যায়। কারখানা থেকে আসা default admin password (যেমন admin/admin) সবার জানা, ইন্টারনেটেই তালিকা পাওয়া যায়। বদলানো না থাকলে তোমার Wi-Fi-তে ঢোকা যে কেউ router-এর সেটিংস বদলে দিতে পারে, এমনকি তোমাকে বাইরে আটকে দিতে পারে। তাই নতুন router বসালেই প্রথম কাজ: admin password বদলানো, শক্ত Wi-Fi password দেওয়া, WPA2/WPA3 চালু করা।",
+      "answer_en": "A home router has two different passwords, and both matter. One: the Wi-Fi password — phones and laptops join the internet with it. Keep it strong and choose WPA2 or the newer WPA3 in the settings; the old WEP security is very weak and easy to break. Two: the router's admin password — this changes the router's settings. The factory default admin password (such as admin/admin) is known to everyone; lists of them are on the internet. If it is not changed, anyone who gets into your Wi-Fi can change the router's settings, even lock you out. So when a new router is installed, the first job is: change the admin password, set a strong Wi-Fi password, and turn on WPA2/WPA3."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 30,
+      "question": "ফোন হারালে Find My Device remote lock আর erase আগে থেকে চালু রাখি কেন?",
+      "phrasings": [
+        "ফোন হারালে Find My Device remote lock আর erase আগে থেকে চালু রাখি কেন?",
+        "find my device ফোন হারালে remote lock erase চালু",
+        "phone harale find my device remote lock erase",
+        "find my device remote lock erase lost phone setup",
+        "হারানো ফোন খুঁজে বের করা দূর থেকে মুছে ফেলা"
+      ],
+      "answer_bn": "ফোন হারানোর পর সেটিংস চালু করা যায় না — তাই আগে থেকে তৈরি থাকতে হয়। Android ফোনে Find My Device (এখন Find Hub নামেও আসে) চালু রাখলে অন্য ফোন বা কম্পিউটার থেকে নিজের Google অ্যাকাউন্টে ঢুকে হারানো ফোনের জায়গা ম্যাপে দেখা যায়, জোরে শব্দ বাজানো যায়, দূর থেকে lock করে পর্দায় নিজের নম্বরসহ বার্তা দেখানো যায়, আর ফেরত পাওয়ার আশা না থাকলে সব তথ্য দূর থেকে মুছে (erase) ফেলা যায় যাতে ছবি-চ্যাট অন্যের হাতে না যায়। শর্ত হলো: ফোনে location আর ইন্টারনেট চালু থাকতে হয়, আর Google অ্যাকাউন্টে login থাকতে হয়। এখনই সেটিংসে গিয়ে দেখে নাও এটা চালু আছে কিনা — হারানোর দিনে এটাই সবচেয়ে বড় ভরসা।",
+      "answer_en": "After a phone is lost, settings cannot be turned on — so you must be ready in advance. With Find My Device (now also called Find Hub) turned on on an Android phone, you can sign in to your Google account from another phone or computer and see the lost phone's place on a map, play a loud sound, lock it remotely with a message showing your number, and if there is no hope of getting it back, erase all its data remotely so photos and chats do not fall into other hands. The conditions: location and internet must be on on the phone, and it must be signed in to your Google account. Check in settings right now whether it is on — on the day it is lost, this is your biggest hope."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 30,
+      "question": "Data breach-এ আমার email password ফাঁস হয়েছে কিনা যাচাই করি কিভাবে, ফাঁস হলে কী করবো?",
+      "phrasings": [
+        "Data breach-এ আমার email password ফাঁস হয়েছে কিনা যাচাই করি কিভাবে, ফাঁস হলে কী করবো?",
+        "data breach email password ফাঁস যাচাই ফাঁস হলে কী করবো",
+        "data breach e email password fas hoyeche kina jachai",
+        "check if my email password leaked in data breach what to do",
+        "কোন সাইট থেকে পাসওয়ার্ড ফাঁস হয়েছে জানা"
+      ],
+      "answer_bn": "Data breach মানে কোনো কোম্পানির সার্ভার থেকে ব্যবহারকারীদের তথ্য চুরি হয়ে যাওয়া — email, password-এর hash, ফোন নম্বর ফাঁস হতে পারে। নিজের email ফাঁস হয়েছে কিনা যাচাই করার পরিচিত উপায় হলো haveibeenpwned.com-এর মতো সেবায় email দিয়ে খোঁজা; এটা জানায় কোন কোন breach-এ তোমার email ছিল। সাবধান: আসল password কোনো অচেনা সাইটে লিখে যাচাই করতে যাবে না — যাচাই হয় email দিয়ে। ফাঁস ধরা পড়লে করণীয়: সেই সাইটের password তো বদলাবেই, একই password যেখানে যেখানে ব্যবহার করেছ সব জায়গায় বদলে প্রতিটা অ্যাকাউন্টে আলাদা শক্ত password দাও, আর 2-step verification চালু করো। এজন্যই প্রতিটা অ্যাকাউন্টে আলাদা password এত জরুরি — একটা ফাঁস হলে বাকিগুলো বেঁচে যায়।",
+      "answer_en": "A data breach means users' information stolen from a company's server — emails, password hashes and phone numbers can leak. A well-known way to check whether your email has leaked is to search it on a service like haveibeenpwned.com; it tells you which breaches your email appeared in. Careful: never type your real password into an unknown site to check — the check is done with the email. If a leak is found, do this: change that site's password, and also change it everywhere you used the same password, giving every account its own strong password, and turn on 2-step verification. This is why a different password for every account matters so much — if one leaks, the rest survive."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 30,
+      "question": "Secure DNS DNS over HTTPS কী, কোন site-এ যাচ্ছি তা লুকাতে সাহায্য করে কিভাবে?",
+      "phrasings": [
+        "Secure DNS DNS over HTTPS কী, কোন site-এ যাচ্ছি তা লুকাতে সাহায্য করে কিভাবে?",
+        "secure dns dns over https কোন site যাচ্ছি লুকানো",
+        "secure dns dns over https ki site lukano",
+        "what is secure dns dns over https privacy",
+        "ব্রাউজারে private dns চালু করা"
+      ],
+      "answer_bn": "কোনো ওয়েবসাইটে যেতে হলে ব্রাউজার আগে DNS-কে জিজ্ঞেস করে: এই নামের ঠিকানা (IP) কী? সাধারণ DNS-এ এই প্রশ্নটা খোলা অবস্থায় যায়, তাই মাঝপথে থাকা কেউ (যেমন একই Wi-Fi-র অন্য কেউ বা নেটওয়ার্ক চালানো প্রতিষ্ঠান) দেখতে পারে তুমি কোন কোন site-এ যাচ্ছ, যদিও পেজের ভেতরের লেখা HTTPS-এ গোপন থাকে। Secure DNS, যার আরেক নাম DNS over HTTPS (DoH), এই প্রশ্নটাকেই HTTPS-এর ভেতরে মুড়ে পাঠায়, ফলে মাঝপথে পড়া কঠিন হয়ে যায়। বেশিরভাগ আধুনিক ব্রাউজারের সেটিংসে \"Secure DNS\" নামে এটা চালু করা যায়, Android ফোনে Private DNS নামেও থাকে। মনে রাখো: এটা শুধু ঠিকানা খোঁজার প্রশ্নটা লুকায় — কোন site-এ login করলে সেই site তোমাকে চিনবেই, এটা VPN-এর বিকল্প নয়।",
+      "answer_en": "To visit a website, the browser first asks DNS: what is the address (IP) of this name? With ordinary DNS this question travels in the open, so someone in between (such as another person on the same Wi-Fi, or the organisation running the network) can see which sites you visit, even though the page content stays secret under HTTPS. Secure DNS, also called DNS over HTTPS (DoH), wraps this question itself inside HTTPS, making it hard to read in between. In most modern browsers it can be turned on in settings as \"Secure DNS\", and on Android phones it appears as Private DNS. Remember: this only hides the address-lookup question — a site you log in to will still know you, and it is not a replacement for a VPN."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 30,
+      "question": "অজানা USB cable charger pen drive কেন বিপজ্জনক, অচেনা জায়গায় charge দিলে কী সাবধানতা?",
+      "phrasings": [
+        "অজানা USB cable charger pen drive কেন বিপজ্জনক, অচেনা জায়গায় charge দিলে কী সাবধানতা?",
+        "অজানা usb cable charger pen drive বিপজ্জনক সাবধান",
+        "ojana usb cable charger pen drive bipodjonok",
+        "unknown usb cable charger pen drive danger charge only",
+        "অচেনা জায়গায় ফোন চার্জ দিলে data চুরি"
+      ],
+      "answer_bn": "USB শুধু বিদ্যুৎ বহন করে না, তথ্যও (data) বহন করে — এই কারণেই অজানা USB জিনিস সাবধানে ব্যবহার করতে হয়। রাস্তায় পড়ে পাওয়া pen drive কম্পিউটারে লাগালে তার ভেতরের ক্ষতিকর প্রোগ্রাম চলতে পারে। অচেনা জায়গার USB cable বা charging পোর্টও শুধু charge না দিয়ে ফোনের তথ্য পড়ার চেষ্টা করতে পারে। বাঁচার উপায়: অচেনা জায়গায় নিজের charger আর cable দিয়ে দেয়ালের সকেট থেকে charge দাও; USB পোর্টে লাগাতেই হলে ফোনে \"শুধু charge\" (charge only) বেছে নাও, data transfer-এর অনুমতি দেবে না — ফোন জিজ্ঞেস করলে \"না\" বলো। আর পড়ে পাওয়া pen drive নিজের ফোন-কম্পিউটারে কখনো লাগাবে না, যত কৌতূহলই হোক।",
+      "answer_en": "USB carries not only electricity but also data — that is why unknown USB things must be used carefully. A pen drive found on the road, plugged into a computer, can run a harmful program inside it. An unknown place's USB cable or charging port can also try to read the phone's data instead of only charging. How to stay safe: in unknown places, charge from a wall socket with your own charger and cable; if you must plug into a USB port, choose \"charge only\" on the phone and never allow data transfer — if the phone asks, say no. And never plug a found pen drive into your phone or computer, however curious you are."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 30,
+      "question": "App lock আর biometric কেন দরকার, ব্যাংক মোবাইল ব্যাংকিং অ্যাপে আলাদা lock কিভাবে বাঁচায়?",
+      "phrasings": [
+        "App lock আর biometric কেন দরকার, ব্যাংক মোবাইল ব্যাংকিং অ্যাপে আলাদা lock কিভাবে বাঁচায়?",
+        "app lock biometric ব্যাংক মোবাইল ব্যাংকিং আলাদা lock",
+        "app lock biometric bank mobile banking alada lock",
+        "app lock biometric protect banking apps extra lock",
+        "ফোন অন্যের হাতে গেলেও টাকার অ্যাপ সুরক্ষিত"
+      ],
+      "answer_bn": "ফোনের screen lock একটা দরজা, কিন্তু ফোন একবার খোলা অবস্থায় অন্যের হাতে গেলে সব অ্যাপই খোলা। App lock হলো দ্বিতীয় দরজা: নির্দিষ্ট অ্যাপ খুলতে আলাদা PIN, pattern বা fingerprint (biometric) লাগে। টাকার অ্যাপ — মোবাইল ব্যাংকিং, ব্যাংক অ্যাপ, ইমেইল — এগুলোতে app lock দিলে ফোন বন্ধু বা আত্মীয়ের হাতে দিলেও, এমনকি ছিনতাই হলেও, টাকার অ্যাপে ঢোকা কঠিন থাকে। অনেক ব্যাংকিং অ্যাপের নিজের ভেতরেই fingerprint lock-এর সেটিং থাকে, সেটা চালু করো; না থাকলে ফোনের সেটিংসে app lock খুঁজে দেখো। খেয়াল রাখো app lock-এর PIN যেন screen lock-এর PIN-এর থেকে আলাদা হয়, নাহলে একটা জানলেই দুটো খুলে যাবে।",
+      "answer_en": "The phone's screen lock is one door, but once the phone is open in someone else's hands, every app is open. An app lock is a second door: opening a chosen app needs a separate PIN, pattern or fingerprint (biometric). Putting an app lock on money apps — mobile banking, bank apps, email — means that even if you hand the phone to a friend or relative, or it is snatched, getting into the money apps stays hard. Many banking apps have a fingerprint lock setting inside themselves; turn that on, and if not, look for app lock in the phone's settings. Make sure the app lock PIN is different from the screen lock PIN, otherwise knowing one opens both."
     }
   ],
   "conversation": {

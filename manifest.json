@@ -1,8 +1,8 @@
 {
-  "version": "1.0.32",
-  "bundle": "bundle-1.0.32.html",
-  "sha256": "c161c878a787d7631b156002d7dbb41319ff844cd1d6c28579b08b3224430df0",
-  "size": 1045433,
-  "notes_en": "Owner mode is now locked to Safayet alone: the Admin PIN is 6 to 8 digits (an older shorter PIN must be upgraded right after unlocking), 5 wrong PINs in a row lock the gate for 5 minutes with the remaining time shown, Owner mode auto-locks back to User mode after 5 minutes idle, and the drawer has a Lock now button. The app still always opens in User mode. In Owner mode Safayet's orders get no flat 'no' — Veyra tries, finds another way, and tells the true reason, never falsely saying 'done'; harm, hacking, cheats and law-breaking are still refused in both modes with a safe path. Veyra knows 566 things.",
-  "notes_bn": "Owner mode এখন শুধু সাফায়েতের জন্যই লক করা: Admin PIN এখন ৬–৮ ডিজিটের (আগের ছোট PIN থাকলে ঢোকার পরপরই বদলে শক্ত করতে হবে), পরপর ৫ বার ভুল PIN দিলে ৫ মিনিট lockout থাকবে বাকি সময়সহ, ৫ মিনিট নিষ্ক্রিয় থাকলে Owner mode নিজে থেকে User mode-এ লক হয়ে যাবে, আর drawer-এ Lock now বাটন আছে। অ্যাপ সবসময় User mode-এই খুলবে। Owner mode-এ সাফায়েতের আদেশে সরাসরি 'না' নয় — Veyra চেষ্টা করবে, অন্য রাস্তা খুঁজবে, সত্যি কারণ বলবে, মিথ্যা 'হয়ে গেছে' বলবে না; ক্ষতি, হ্যাক, cheat আর আইন ভাঙা দুই mode-এই আগের মতো না বলে নিরাপদ পথ দেখাবে। Veyra ৫৬৬টা জিনিস জানে।"
+  "version": "1.0.34",
+  "bundle": "bundle-1.0.34.html",
+  "sha256": "96cf3713b7efacd1648e138f757264b35c810f4500c8ad3705f24b6c6cdcd788",
+  "size": 1073869,
+  "notes_en": "Lesson 30 taught: game coding part 2 (gravity and jump physics, delta time, sprite sheet animation, camera follow, simple enemy AI, tile-map levels) and ethical hacking & safety part 11 (router admin password and WPA2/WPA3, Find My Device remote lock/erase, data breach checks, secure DNS, unknown USB caution, app lock and biometrics). Quiz Level 30 added. Veyra now knows 578 things with 2620 example phrasings. Hidden Owner entry, PIN gate and all previous features unchanged.",
+  "notes_bn": "Lesson 30 শেখানো হয়েছে: গেম কোডিং-2 (gravity আর jump physics, delta time, sprite sheet animation, camera follow, সহজ enemy AI, tile map level) আর নৈতিক হ্যাকিং ও নিরাপত্তা-11 (router admin password ও WPA2/WPA3, Find My Device remote lock/erase, data breach যাচাই, secure DNS, অজানা USB সাবধানতা, app lock ও biometric)। Quiz Level 30 যোগ হয়েছে। Veyra এখন ৫৭৮টা জিনিস জানে, ২৬২০টা example phrasing-সহ। লুকানো Owner entry, PIN gate আর আগের সব feature আগের মতোই আছে।"
 }
