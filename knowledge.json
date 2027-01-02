@@ -1,9 +1,9 @@
 {
   "name": "Veyra AI knowledge base",
   "company": "Qeyora",
-  "bundle_version": "1.0.28",
-  "total_items": 541,
-  "total_phrasings": 2433,
+  "bundle_version": "1.0.29",
+  "total_items": 553,
+  "total_phrasings": 2493,
   "lesson1_items": 121,
   "lesson2_items": 120,
   "lesson3_items": 12,
@@ -31,6 +31,7 @@
   "lesson25_items": 12,
   "lesson26_items": 12,
   "lesson27_items": 12,
+  "lesson28_items": 12,
   "categories": [
     {
       "category": "পরিচয় ও ভদ্রতা",
@@ -98,7 +99,7 @@
     },
     {
       "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
-      "count": 48
+      "count": 54
     },
     {
       "category": "কোডিং CSS",
@@ -110,7 +111,7 @@
     },
     {
       "category": "কোডিং Python",
-      "count": 12
+      "count": 18
     }
   ],
   "items": [
@@ -7415,6 +7416,174 @@
       ],
       "answer_bn": "কেউ তোমার ইমেইল অ্যাকাউন্টে একবার ঢুকতে পারলে সে গোপনে একটা forwarding নিয়ম বসিয়ে দিতে পারে — তখন তোমার আসা মেইলের কপি তার ঠিকানায়ও যেতে থাকে, পাসওয়ার্ড বদলালেও নিয়মটা থেকে যেতে পারে। Filter নিয়ম দিয়েও মেইল লুকিয়ে ফেলা বা অন্য ফোল্ডারে সরিয়ে দেওয়া যায়, যাতে সতর্কবার্তার মেইল তুমি দেখতেই না পাও। তাই মাঝে মাঝে ইমেইলের সেটিংসে গিয়ে forwarding ঠিকানা আর filter নিয়মগুলো দেখে নাও: যেটা তুমি নিজে বানাওনি, সেটা মুছে দাও। অচেনা নিয়ম পেলে সেটাকে অ্যাকাউন্ট দখলের চিহ্ন ধরে পাসওয়ার্ড বদলাও, 2-step verification চালু করো, আর login করা ডিভাইসগুলোও যাচাই করো।",
       "answer_en": "If someone once gets into your email account, they can secretly set up a forwarding rule — then copies of your incoming mail keep going to their address too, and the rule can stay even after you change the password. A filter rule can also hide mail or move it to another folder, so you never even see warning emails. So from time to time, open your email settings and look at the forwarding address and filter rules: delete any you did not make yourself. If you find an unknown rule, treat it as a sign the account was taken over — change the password, turn on 2-step verification, and check the signed-in devices too."
+    },
+    {
+      "category": "কোডিং Python",
+      "lesson": 28,
+      "question": "Python-এ tuple আর list এর পার্থক্য কী, tuple immutable কেন?",
+      "phrasings": [
+        "Python-এ tuple আর list এর পার্থক্য কী, tuple immutable কেন?",
+        "python tuple আর list এর পার্থক্য immutable",
+        "python tuple ar list er parthokko immutable",
+        "python tuple vs list difference immutable example",
+        "tuple আর list এর পার্থক্য"
+      ],
+      "answer_bn": "List লেখা হয় [ ] বন্ধনীতে আর পরে বদলানো যায় — জিনিস যোগ, বাদ, বদল সব হয়। Tuple লেখা হয় ( ) বন্ধনীতে, আর একবার তৈরি হলে ভেতরের মান বদলানো যায় না — এটাকেই বলে immutable। উদাহরণ: point = (10, 20) দিলে মানচিত্রের একটা জায়গার x=10, y=20 রাখা হলো; point[0] = 99 লিখতে গেলে Python ভুল দেখাবে, কারণ tuple বদলানো যায় না। যেখানে মান বদলে যাওয়া উচিত নয় — জায়গার অবস্থান, সপ্তাহের দিনের নাম, রঙের মান — সেখানে tuple নিরাপদ, কারণ ভুল করে বদলে ফেলার সুযোগ থাকে না। আর যেখানে জিনিস বাড়বে-কমবে, সেখানে list।",
+      "answer_en": "A list is written with [ ] brackets and can be changed later — items can be added, removed and replaced. A tuple is written with ( ) brackets, and once created its values cannot be changed — that is called immutable. Example: point = (10, 20) keeps a place on a map at x=10, y=20; trying point[0] = 99 makes Python show an error, because a tuple cannot be changed. Where values should not change — a position, the names of the days of the week, colour values — a tuple is safer, because there is no chance of changing them by mistake. Where items will grow and shrink, use a list."
+    },
+    {
+      "category": "কোডিং Python",
+      "lesson": 28,
+      "question": "Python set-এ unique মান থাকে, duplicate নিজে বাদ যায় কিভাবে?",
+      "phrasings": [
+        "Python set-এ unique মান থাকে, duplicate নিজে বাদ যায় কিভাবে?",
+        "python set unique মান duplicate বাদ",
+        "python set diye duplicate bad",
+        "python set unique values remove duplicates example",
+        "python set এ in দিয়ে মান আছে কিনা দেখা"
+      ],
+      "answer_bn": "Set হলো { } বন্ধনীতে রাখা অনন্য (unique) মানের সংগ্রহ — একই মান দুবার থাকতে পারে না, duplicate নিজে নিজেই বাদ যায়। উদাহরণ: numbers = set([1, 2, 2, 3]) দিলে ফল হবে {1, 2, 3}, কারণ 2 দুবার থাকলেও একবারই রাখা হয়েছে। কোনো মান আছে কিনা দেখতে in ব্যবহার হয়: 2 in numbers দিলে True, 5 in numbers দিলে False। গেমে কোন কোন জিনিস সংগ্রহ করা হয়েছে, কোন কোন খেলোয়াড় অনলাইনে আছে — এমন \"আছে কিনা\" ধরনের তথ্যে set খুব সুবিধার। মনে রাখো: set-এ মানের কোনো নির্দিষ্ট ক্রম থাকে না, তাই নম্বর দিয়ে মান তোলা যায় না।",
+      "answer_en": "A set is a collection of unique values kept in { } braces — the same value cannot appear twice, and duplicates are removed by themselves. Example: numbers = set([1, 2, 2, 3]) gives {1, 2, 3}, because even though 2 appeared twice it is kept only once. To check whether a value is there, use in: 2 in numbers gives True, 5 in numbers gives False. In a game, which items have been collected, which players are online — this kind of \"is it there\" information fits a set very well. Remember: values in a set have no fixed order, so you cannot take one out by number."
+    },
+    {
+      "category": "কোডিং Python",
+      "lesson": 28,
+      "question": "Python list comprehension দিয়ে এক লাইনে list বানাই কিভাবে?",
+      "phrasings": [
+        "Python list comprehension দিয়ে এক লাইনে list বানাই কিভাবে?",
+        "list comprehension দিয়ে এক লাইনে list",
+        "python list comprehension diye ek line e list banano",
+        "python list comprehension squares example one line",
+        "list comprehension দিয়ে list বানাবো"
+      ],
+      "answer_bn": "List comprehension দিয়ে এক লাইনেই নতুন list বানানো যায়, আলাদা loop লিখতে হয় না। গঠন: [কাজ for জিনিস in তালিকা]। উদাহরণ: squares = [x*x for x in range(5)] দিলে squares হবে [0, 1, 4, 9, 16] — range(5) থেকে x একে একে 0, 1, 2, 3, 4 হয়, আর প্রতিটার বর্গ (x*x) list-এ জমে। একই কাজ সাধারণ loop দিয়ে লিখলে তিন-চার লাইন লাগত। শর্তও যোগ করা যায়: evens = [x for x in range(10) if x % 2 == 0] দিলে শুধু জোড় সংখ্যাগুলো আসবে। ছোট, পরিষ্কার কাজে comprehension ভালো; খুব জটিল হলে সাধারণ loop পড়তে সহজ।",
+      "answer_en": "With a list comprehension you can build a new list in one line, without writing a separate loop. The shape is: [work for item in list]. Example: squares = [x*x for x in range(5)] makes squares [0, 1, 4, 9, 16] — x takes 0, 1, 2, 3, 4 one by one from range(5), and each square (x*x) is collected into the list. The same work with an ordinary loop would take three or four lines. A condition can be added too: evens = [x for x in range(10) if x % 2 == 0] keeps only the even numbers. Comprehensions are good for small, clear jobs; when it gets very complicated, an ordinary loop is easier to read."
+    },
+    {
+      "category": "কোডিং Python",
+      "lesson": 28,
+      "question": "Python-এ import দিয়ে module এনে random আর math ব্যবহার করি কিভাবে?",
+      "phrasings": [
+        "Python-এ import দিয়ে module এনে random আর math ব্যবহার করি কিভাবে?",
+        "import দিয়ে module এনে random math",
+        "python import diye module ene random math bebohar",
+        "import random in python dice game",
+        "পাশা খেলায় random randint python import"
+      ],
+      "answer_bn": "সব কাজ নিজে না লিখে Python-এর তৈরি module এনে ব্যবহার করা যায় — আনার লাইনটা হলো import। উদাহরণ: import random লিখলে তারপর random.randint(1, 6) দিলে 1 থেকে 6-এর মধ্যে যেকোনো একটা সংখ্যা আসে — ঠিক পাশা খেলার মতো, গেমে এলোমেলো ঘটনায় খুব কাজে লাগে। আর import math লিখে math.sqrt(16) দিলে বর্গমূল 4.0 আসে। নিয়ম: module-এর নাম, তারপর ডট (.), তারপর ভেতরের function-এর নাম। নিজে সব বানাতে গেলে সময়ও যাবে, ভুলও হবে — তৈরি module পরীক্ষিত আর নির্ভরযোগ্য। তবে নিরাপত্তার গোপন token-এর জন্য random নয়, আগের পাঠের secrets মডিউল মনে রেখো।",
+      "answer_en": "Instead of writing everything yourself, you can bring in Python's ready-made modules and use them — the line that brings one in is import. Example: write import random, then random.randint(1, 6) gives any number from 1 to 6 — just like rolling a dice, very useful for random events in a game. And import math, then math.sqrt(16) gives the square root, 4.0. The rule: the module name, then a dot (.), then the name of the function inside. Building everything yourself costs time and invites mistakes — ready-made modules are tested and reliable. But for secret security tokens, remember the earlier lesson: not random, the secrets module."
+    },
+    {
+      "category": "কোডিং Python",
+      "lesson": 28,
+      "question": "Python-এ with open দিয়ে file লেখা আর পড়া করি কিভাবে?",
+      "phrasings": [
+        "Python-এ with open দিয়ে file লেখা আর পড়া করি কিভাবে?",
+        "with open দিয়ে file লেখা পড়া python",
+        "python with open diye file lekha pora kivabe",
+        "python with open write read file example",
+        "python diye file e score save"
+      ],
+      "answer_bn": "File-এ কিছু সেভ রাখতে with open ব্যবহার হয়। লেখার জন্য: with open(\"score.txt\", \"w\") as f: তার নিচে indentation দিয়ে f.write(\"100\") — এখানে \"w\" মানে write (লেখা), আর score.txt ফাইলে 100 লেখা হয়ে যাবে। পড়ার জন্য: with open(\"score.txt\", \"r\") as f: তার নিচে data = f.read() — \"r\" মানে read (পড়া), data-তে ফাইলের লেখাটা আসবে। with ব্যবহারের বড় সুবিধা: কাজ শেষ হলে file নিজে নিজেই বন্ধ হয়ে যায়, বন্ধ করতে ভুলে যাওয়ার ভয় থাকে না। গেমের স্কোর, সেটিংস — অ্যাপ বন্ধ হলেও যেসব তথ্য থাকা দরকার, সেগুলো এভাবেই file-এ সেভ হয়। সাবধান: \"w\" দিয়ে খুললে ফাইলের আগের লেখা মুছে নতুন লেখা বসে।",
+      "answer_en": "To save something in a file, use with open. For writing: with open(\"score.txt\", \"w\") as f: then indented below it f.write(\"100\") — here \"w\" means write, and 100 is written into the score.txt file. For reading: with open(\"score.txt\", \"r\") as f: then indented data = f.read() — \"r\" means read, and the file's text comes into data. The big advantage of with: when the work is done the file closes by itself, so there is no fear of forgetting to close it. A game's score, settings — information that must survive after the app closes is saved in a file this way. Careful: opening with \"w\" erases the file's old text and puts the new text in its place."
+    },
+    {
+      "category": "কোডিং Python",
+      "lesson": 28,
+      "question": "Python class আর object মানে কী, Player উদাহরণে বুঝাও",
+      "phrasings": [
+        "Python class আর object মানে কী, Player উদাহরণে বুঝাও",
+        "python class আর object মানে player",
+        "class ar object mane ki bujhiye dao",
+        "python class object init self example player",
+        "class ছাঁচ object তৈরি জিনিস python"
+      ],
+      "answer_bn": "Class হলো একটা ছাঁচ বা নকশা, আর object হলো সেই ছাঁচ দিয়ে তৈরি আসল জিনিস। উদাহরণ: class Player: তার নিচে indentation দিয়ে def __init__(self, name): আবার indentation দিয়ে self.name = name — এখানে __init__ হলো object তৈরি হওয়ার সময় চলা বিশেষ function, আর self মানে \"এই object-টা নিজে\"। তারপর p = Player(\"Rafi\") লিখলেই Player ছাঁচ থেকে Rafi নামের একটা object তৈরি হলো, আর p.name দিলে \"Rafi\" পাওয়া যাবে। একই ছাঁচ থেকে অনেক খেলোয়াড় বানানো যায় — প্রত্যেকের নিজের নাম, নিজের স্কোর থাকবে, কিন্তু গঠন একই। বড় গেম বা অ্যাপে খেলোয়াড়, শত্রু, জিনিস — সবকিছু এভাবেই class দিয়ে সাজানো হয়।",
+      "answer_en": "A class is a mould or blueprint, and an object is the real thing made from that mould. Example: class Player: then indented def __init__(self, name): then indented again self.name = name — here __init__ is the special function that runs when an object is created, and self means \"this object itself\". Then writing p = Player(\"Rafi\") creates an object named Rafi from the Player mould, and p.name gives \"Rafi\". Many players can be made from the same mould — each with their own name and score, but the same structure. In a big game or app, players, enemies, items — everything is organised with classes this way."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 28,
+      "question": "Passkey কী, password-এর বদলে fingerprint দিয়ে login কিভাবে নিরাপদ?",
+      "phrasings": [
+        "Passkey কী, password-এর বদলে fingerprint দিয়ে login কিভাবে নিরাপদ?",
+        "passkey password বদলে fingerprint login নিরাপদ",
+        "passkey ki password er bodle fingerprint login nirapod",
+        "what is a passkey safer than password",
+        "ভুয়া সাইটে passkey কাজ করে না কেন"
+      ],
+      "answer_bn": "Passkey হলো password-এর বদলে login করার নতুন উপায়। এখানে মনে রাখার মতো কোনো password থাকে না — তোমার ডিভাইসের ভেতরে একটা গোপন চাবি থাকে, আর login-এর সময় fingerprint বা PIN দিয়ে তুমি প্রমাণ করো ডিভাইসটা তোমার হাতে আছে। এর বড় শক্তি phishing-এর বিরুদ্ধে: passkey শুধু আসল ওয়েবসাইটের জন্যই কাজ করে, ভুয়া সাইটে গেলে সেটা কাজই করবে না — তাই ভুল করে ভুয়া সাইটে গেলেও তোমার login চুরি হওয়ার পথ থাকে না। Password-এর ক্ষেত্রে ভুয়া সাইটে লিখে দিলেই চুরি হয়ে যায়। যেখানে passkey-র সুবিধা আছে, সেখানে সেটা চালু করা password-এর চেয়ে নিরাপদ; তবে ডিভাইস হারালে recovery-র পথটাও আগে থেকে ঠিক রাখতে হয়।",
+      "answer_en": "A passkey is a new way to log in instead of a password. There is no password to remember — a secret key lives inside your device, and at login you prove with your fingerprint or PIN that the device is in your hand. Its great strength is against phishing: a passkey only works for the real website, and on a fake site it simply will not work — so even if you land on a fake site by mistake, there is no way for your login to be stolen. With a password, typing it into a fake site hands it over. Where passkeys are offered, turning them on is safer than a password; but if the device is lost, the recovery path must be set up in advance too."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 28,
+      "question": "Encryption আর hashing-এর পার্থক্য কী, কোনটা password-এর জন্য?",
+      "phrasings": [
+        "Encryption আর hashing-এর পার্থক্য কী, কোনটা password-এর জন্য?",
+        "encryption আর hashing পার্থক্য password",
+        "encryption ar hashing er parthokko",
+        "encryption vs hashing difference password storage",
+        "hashing একমুখী ফিরিয়ে আনা যায় না encryption চাবি"
+      ],
+      "answer_bn": "Encryption আর hashing দুটোই তথ্য বদলে দেয়, কিন্তু উদ্দেশ্য আলাদা। Encryption হলো তালা লাগানোর মতো: চাবি থাকলে আবার খুলে আসল লেখা ফিরে পাওয়া যায় — তাই মেসেজ পাঠানোর জন্য encryption, যাতে শুধু যার কাছে চাবি আছে সেই পড়তে পারে। Hashing একমুখী: তথ্য থেকে একটা কোড বানানো হয়, কিন্তু কোড থেকে আসল তথ্যে ফিরে যাওয়া যায় না। তাই password সংরক্ষণে hashing ব্যবহার হয়: সাইট তোমার আসল password রাখে না, তার hash রাখে; login-এর সময় তুমি যা লিখলে তার hash মিলিয়ে দেখে। সাইটের তথ্য চুরি হলেও চোর আসল password পায় না। মনে রাখো: ফিরিয়ে আনতে হলে encryption, যাচাই করতে হলে hashing।",
+      "answer_en": "Encryption and hashing both transform information, but their purposes differ. Encryption is like putting on a lock: with the key it can be opened again and the original text recovered — so messages use encryption, so only whoever holds the key can read them. Hashing is one-way: a code is made from the information, but there is no going back from the code to the original. So passwords are stored with hashing: a site does not keep your actual password, it keeps its hash; at login it hashes what you typed and compares. Even if the site's data is stolen, the thief does not get the actual passwords. Remember: encryption when you need it back, hashing when you only need to verify."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 28,
+      "question": "নিজের ওয়েবসাইটের login cookie সুরক্ষায় HttpOnly Secure SameSite কেন?",
+      "phrasings": [
+        "নিজের ওয়েবসাইটের login cookie সুরক্ষায় HttpOnly Secure SameSite কেন?",
+        "login cookie সুরক্ষায় httponly secure samesite",
+        "cookie te httponly secure samesite",
+        "secure login cookies httponly secure samesite flags",
+        "cookie চুরি ঠেকাতে httponly javascript পড়তে পারে না"
+      ],
+      "answer_bn": "Login করার পর ওয়েবসাইট ব্রাউজারে একটা cookie রাখে, যেটা প্রমাণ করে তুমি login আছো — এই cookie চুরি হলে অন্য কেউ তোমার অ্যাকাউন্টে ঢুকতে পারে। নিজের ওয়েবসাইটে তিনটা সুরক্ষা-চিহ্ন (flag) দিয়ে এই cookie রক্ষা করা হয়। HttpOnly: পেজের JavaScript এই cookie পড়তে পারবে না, তাই কোনো ক্ষতিকর স্ক্রিপ্ট ঢুকলেও cookie চুরি করতে পারবে না। Secure: cookie শুধু HTTPS (নিরাপদ সংযোগ) দিয়েই যাবে, খোলা সংযোগে নয়। SameSite: অন্য সাইট থেকে আসা অনুরোধে cookie সহজে যাবে না, যা CSRF ধরনের আক্রমণ ঠেকাতে সাহায্য করে। তিনটাই একসাথে দিলে login cookie অনেক বেশি সুরক্ষিত থাকে।",
+      "answer_en": "After you log in, a website keeps a cookie in the browser that proves you are logged in — if this cookie is stolen, someone else can enter your account. On your own website, three protection flags guard this cookie. HttpOnly: the page's JavaScript cannot read this cookie, so even if a harmful script gets in, it cannot steal the cookie. Secure: the cookie only travels over HTTPS (the safe connection), never over an open one. SameSite: the cookie does not easily go along with requests coming from other sites, which helps stop CSRF-style attacks. Giving all three together keeps the login cookie much safer."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 28,
+      "question": "নিজের API-তে CORS দিয়ে শুধু নিজের ওয়েবসাইটকে অনুমতি দিই কিভাবে?",
+      "phrasings": [
+        "নিজের API-তে CORS দিয়ে শুধু নিজের ওয়েবসাইটকে অনুমতি দিই কিভাবে?",
+        "api cors শুধু নিজের ওয়েবসাইটকে অনুমতি",
+        "cors diye sudhu nijer website",
+        "cors allow only my own website not star api",
+        "অন্য সাইট যেন আমার api ব্যবহার করতে না পারে cors"
+      ],
+      "answer_bn": "CORS হলো ব্রাউজারের একটা নিয়ম: একটা ওয়েবসাইটের পেজ অন্য ঠিকানার API ডাকতে চাইলে, API-কে বলে দিতে হয় কোন কোন সাইটকে অনুমতি দেওয়া হবে। নিজের API-র ক্ষেত্রে অনুমতি শুধু নিজের ওয়েবসাইটের ঠিকানাকেই দাও। সবাইকে অনুমতি দেওয়ার চিহ্ন হলো * (তারকা) — সেটা দিলে যেকোনো সাইট তোমার API ব্যবহার করতে পারবে, তোমার খরচে আর তোমার তথ্য নিয়ে। বিশেষ করে login-সহ অনুরোধের ক্ষেত্রে * দেওয়া বিপজ্জনক। সহজ নিয়ম: অনুমতির তালিকায় শুধু নিজের সাইটের ঠিকানা, আর দরকার না হলে অন্য কারো নয়। এটা নিজের API রক্ষার ব্যবস্থা; অন্যের API-র নিয়ম ভাঙা শেখানো হয় না।",
+      "answer_en": "CORS is a browser rule: when a page from one website wants to call an API at another address, the API must say which sites are allowed. For your own API, allow only your own website's address. The sign for allowing everyone is * (a star) — give that, and any site can use your API, at your cost and with your data. With logged-in requests especially, giving * is dangerous. The simple rule: only your own site's address on the allowed list, and nobody else's unless truly needed. This is a way to protect your own API; breaking other people's API rules is not taught."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 28,
+      "question": "অ্যাকাউন্ট দখল হয়ে গেলে recovery থেকে ধাপে ধাপে কী করবো?",
+      "phrasings": [
+        "অ্যাকাউন্ট দখল হয়ে গেলে recovery থেকে ধাপে ধাপে কী করবো?",
+        "অ্যাকাউন্ট দখল recovery ধাপে ধাপে",
+        "account dokhol hoye gele recovery theke dhape dhape ki korbo",
+        "account hacked recovery steps change password logout all devices",
+        "অ্যাকাউন্ট হ্যাক হয়ে গেছে এখন কী করবো"
+      ],
+      "answer_bn": "অ্যাকাউন্ট দখল হয়ে গেলে শান্তভাবে ধাপে ধাপে এগোও। প্রথমে একটা পরিষ্কার, বিশ্বস্ত ডিভাইস থেকে অফিসিয়াল recovery (Forgot password) দিয়ে অ্যাকাউন্ট ফিরে পাওয়ার চেষ্টা করো — দখল হওয়া ডিভাইস থেকে নয়। ঢুকতে পারলে সাথে সাথে নতুন, শক্ত password দাও, যেটা অন্য কোথাও ব্যবহার করোনি। তারপর 2-step verification চালু করো, যাতে শুধু password জানলেই কেউ ঢুকতে না পারে। এরপর সেটিংস থেকে সব ডিভাইস থেকে logout করো / সব session revoke করো, যাতে দখলকারীর login কেটে যায়। শেষে ইমেইলের forwarding আর filter নিয়ম যাচাই করো — আগের পাঠে শিখেছো, অচেনা নিয়ম থাকলে মুছে দাও। আর একই password অন্য অ্যাকাউন্টে থাকলে সেগুলোও বদলে ফেলো।",
+      "answer_en": "If an account is taken over, move calmly step by step. First, from a clean, trusted device, try to get the account back through the official recovery (Forgot password) — not from the taken-over device. Once you are in, immediately set a new, strong password that you have not used anywhere else. Then turn on 2-step verification, so knowing the password alone is not enough to get in. Next, from settings, log out of all devices / revoke all sessions, so the attacker's login is cut off. Finally check the email forwarding and filter rules — as the earlier lesson taught, delete any rule you do not recognise. And if the same password was used on other accounts, change those too."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 28,
+      "question": "ওয়েবসাইটে ভুয়া browser update আর notification Allow-এর ফাঁদ চিনবো কিভাবে?",
+      "phrasings": [
+        "ওয়েবসাইটে ভুয়া browser update আর notification Allow-এর ফাঁদ চিনবো কিভাবে?",
+        "ভুয়া browser update notification allow ফাঁদ",
+        "website e bhua browser update notification allow fad chinbo kivabe",
+        "fake browser update popup push notification scam avoid",
+        "browser update chaile notification allow"
+      ],
+      "answer_bn": "কিছু ওয়েবসাইটে ঢুকলেই পপআপ আসে: \"তোমার browser পুরনো, এখনই Update করো\" — এটা প্রায় সবসময়ই ফাঁদ। আসল browser update ওয়েবসাইটের পপআপ থেকে হয় না; Android-এ আসল update আসে Play Store থেকে, আর browser নিজে তার সেটিংস থেকে update হয়। ওই \"Update\" বোতামে চাপ দিলে ক্ষতিকর অ্যাপ বা ফাইল নামতে পারে। আরেকটা ফাঁদ: সাইট বলে \"ভিডিও দেখতে notification Allow চাপো\" — Allow চাপলে সেই সাইট পরে বারবার ভুয়া সতর্কবার্তা আর বিজ্ঞাপনের notification পাঠাতে থাকে। নিয়ম সহজ: ওয়েবসাইটের পপআপে Update বা Allow চাপবে না, পেজটা বন্ধ করে দেবে। ভুল করে Allow দিয়ে ফেললে browser-এর সেটিংসে গিয়ে সেই সাইটের notification বন্ধ করে দাও।",
+      "answer_en": "On some websites a popup appears as soon as you enter: \"Your browser is old, update now\" — this is almost always a trap. Real browser updates do not come from a website popup; on Android real updates come from the Play Store, and the browser updates itself from its own settings. Pressing that \"Update\" button can download a harmful app or file. Another trap: a site says \"Press Allow on notifications to watch the video\" — pressing Allow lets that site keep sending fake warning and advertisement notifications later. The rule is simple: do not press Update or Allow on a website popup; close the page. If you pressed Allow by mistake, go into the browser settings and turn off notifications for that site."
     }
   ],
   "conversation": {
