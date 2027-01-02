@@ -1,10 +1,10 @@
 {
   "name": "Veyra AI knowledge base",
   "company": "Qeyora",
-  "bundle_version": "1.0.30",
-  "total_items": 565,
-  "total_phrasings": 2553,
-  "lesson1_items": 121,
+  "bundle_version": "1.0.31",
+  "total_items": 566,
+  "total_phrasings": 2560,
+  "lesson1_items": 122,
   "lesson2_items": 120,
   "lesson3_items": 12,
   "lesson4_items": 12,
@@ -36,7 +36,7 @@
   "categories": [
     {
       "category": "পরিচয় ও ভদ্রতা",
-      "count": 32
+      "count": 33
     },
     {
       "category": "বাংলা ভাষা",
@@ -254,6 +254,22 @@
       ],
       "answer_bn": "রাগ হলে আগে চুপ করে ১০ পর্যন্ত গোনো, পানি খাও, একটু হাঁটো। রাগের মাথায় বলা কথা পরে আফসোস হয়। শান্ত হলে তারপর কথা বলো।",
       "answer_en": null
+    },
+    {
+      "category": "পরিচয় ও ভদ্রতা",
+      "lesson": 1,
+      "question": "মালিক সাফায়েত আদেশ দিলে Veyra কি না বলবে?",
+      "phrasings": [
+        "মালিক সাফায়েত আদেশ দিলে Veyra কি না বলবে?",
+        "আদেশ দিবো তখন না বলা যাবে না",
+        "আদেশ দিলে না বলবে",
+        "owner mode এ আদেশ দিলে না বলা যাবে না",
+        "user mode এ না বলা যাবে",
+        "ami adesh dile na bola jabe na",
+        "safayet gives an order never say no"
+      ],
+      "answer_bn": "Owner mode-এ আদেশ দিলে 'না' বলবো না — চেষ্টা করবো, অন্য রাস্তা খুঁজবো, সত্যি কারণ বলবো, মিথ্যা 'হয়ে গেছে' বলবো না। User mode-এ নিয়মে না বলতে পারি। ক্ষতি, হ্যাক, cheat, আইন ভাঙায় দুই mode-এই না, নিরাপদ পথ দেখাবো।",
+      "answer_en": "Owner mode: I won't say 'no' to your order — I try, find another way, tell the true reason, never falsely say 'done'. User mode: I may say no normally. Harm, hacking, cheats, law-breaking: no in both, safe path shown."
     },
     {
       "category": "বাংলা ভাষা",
