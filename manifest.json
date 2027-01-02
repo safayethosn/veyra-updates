@@ -1,8 +1,8 @@
 {
-  "version": "1.0.34",
-  "bundle": "bundle-1.0.34.html",
-  "sha256": "96cf3713b7efacd1648e138f757264b35c810f4500c8ad3705f24b6c6cdcd788",
-  "size": 1073869,
-  "notes_en": "Lesson 30 taught: game coding part 2 (gravity and jump physics, delta time, sprite sheet animation, camera follow, simple enemy AI, tile-map levels) and ethical hacking & safety part 11 (router admin password and WPA2/WPA3, Find My Device remote lock/erase, data breach checks, secure DNS, unknown USB caution, app lock and biometrics). Quiz Level 30 added. Veyra now knows 578 things with 2620 example phrasings. Hidden Owner entry, PIN gate and all previous features unchanged.",
-  "notes_bn": "Lesson 30 শেখানো হয়েছে: গেম কোডিং-2 (gravity আর jump physics, delta time, sprite sheet animation, camera follow, সহজ enemy AI, tile map level) আর নৈতিক হ্যাকিং ও নিরাপত্তা-11 (router admin password ও WPA2/WPA3, Find My Device remote lock/erase, data breach যাচাই, secure DNS, অজানা USB সাবধানতা, app lock ও biometric)। Quiz Level 30 যোগ হয়েছে। Veyra এখন ৫৭৮টা জিনিস জানে, ২৬২০টা example phrasing-সহ। লুকানো Owner entry, PIN gate আর আগের সব feature আগের মতোই আছে।"
+  "version": "1.0.35",
+  "bundle": "bundle-1.0.35.html",
+  "sha256": "a1a952e36f11ba530097c0df1c3cd600c7956f8d2663899ec62435397bef8e8b",
+  "size": 1103420,
+  "notes_en": "Lesson 31 taught: game coding part 3 (particle effects, WebAudio game sounds, pause/resume, level and wave systems, game save/load with JSON, FPS counter and performance) and ethical hacking & safety part 12 (clipboard secrets, hiding OTPs on the lock screen, what a VPN does and does not do, location and privacy in social media posts, hiding secrets in shared screenshots, end-of-life software risk). Quiz Level 31 added. Veyra now knows 590 things with 2680 example phrasings. Hidden Owner entry, PIN gate and all previous features unchanged.",
+  "notes_bn": "Lesson 31 শেখানো হয়েছে: গেম কোডিং-3 (particle effect, WebAudio দিয়ে গেমের শব্দ, pause/resume, level ও wave system, JSON দিয়ে গেম save/load, FPS counter ও performance) আর নৈতিক হ্যাকিং ও নিরাপত্তা-12 (clipboard-এ গোপন তথ্য, lock screen-এ OTP লুকানো, VPN কী করে আর কী করে না, সোশ্যাল মিডিয়া পোস্টে location ও privacy, screenshot শেয়ারে গোপন তথ্য লুকানো, end-of-life software-এর ঝুঁকি)। Quiz Level 31 যোগ হয়েছে। Veyra এখন ৫৯০টা জিনিস জানে, ২৬৮০টা example phrasing-সহ। লুকানো Owner entry, PIN gate আর আগের সব feature আগের মতোই আছে।"
 }

@@ -1,9 +1,9 @@
 {
   "name": "Veyra AI knowledge base",
   "company": "Qeyora",
-  "bundle_version": "1.0.34",
-  "total_items": 578,
-  "total_phrasings": 2620,
+  "bundle_version": "1.0.35",
+  "total_items": 590,
+  "total_phrasings": 2680,
   "lesson1_items": 122,
   "lesson2_items": 120,
   "lesson3_items": 12,
@@ -34,6 +34,7 @@
   "lesson28_items": 12,
   "lesson29_items": 12,
   "lesson30_items": 12,
+  "lesson31_items": 12,
   "categories": [
     {
       "category": "পরিচয় ও ভদ্রতা",
@@ -101,7 +102,7 @@
     },
     {
       "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
-      "count": 66
+      "count": 72
     },
     {
       "category": "কোডিং CSS",
@@ -117,7 +118,7 @@
     },
     {
       "category": "কোডিং গেম",
-      "count": 12
+      "count": 18
     }
   ],
   "items": [
@@ -7942,6 +7943,174 @@
       ],
       "answer_bn": "ফোনের screen lock একটা দরজা, কিন্তু ফোন একবার খোলা অবস্থায় অন্যের হাতে গেলে সব অ্যাপই খোলা। App lock হলো দ্বিতীয় দরজা: নির্দিষ্ট অ্যাপ খুলতে আলাদা PIN, pattern বা fingerprint (biometric) লাগে। টাকার অ্যাপ — মোবাইল ব্যাংকিং, ব্যাংক অ্যাপ, ইমেইল — এগুলোতে app lock দিলে ফোন বন্ধু বা আত্মীয়ের হাতে দিলেও, এমনকি ছিনতাই হলেও, টাকার অ্যাপে ঢোকা কঠিন থাকে। অনেক ব্যাংকিং অ্যাপের নিজের ভেতরেই fingerprint lock-এর সেটিং থাকে, সেটা চালু করো; না থাকলে ফোনের সেটিংসে app lock খুঁজে দেখো। খেয়াল রাখো app lock-এর PIN যেন screen lock-এর PIN-এর থেকে আলাদা হয়, নাহলে একটা জানলেই দুটো খুলে যাবে।",
       "answer_en": "The phone's screen lock is one door, but once the phone is open in someone else's hands, every app is open. An app lock is a second door: opening a chosen app needs a separate PIN, pattern or fingerprint (biometric). Putting an app lock on money apps — mobile banking, bank apps, email — means that even if you hand the phone to a friend or relative, or it is snatched, getting into the money apps stays hard. Many banking apps have a fingerprint lock setting inside themselves; turn that on, and if not, look for app lock in the phone's settings. Make sure the app lock PIN is different from the screen lock PIN, otherwise knowing one opens both."
+    },
+    {
+      "category": "কোডিং গেম",
+      "lesson": 31,
+      "question": "Particle effect কী, বিস্ফোরণের ছোট কণা particles array দিয়ে বানাই কিভাবে?",
+      "phrasings": [
+        "Particle effect কী, বিস্ফোরণের ছোট কণা particles array দিয়ে বানাই কিভাবে?",
+        "particle effect কিভাবে বানাই",
+        "particle effect bisforon kona game",
+        "particle effect explosion particles array example",
+        "ধুলো আগুনের কণা particle গেমে"
+      ],
+      "answer_bn": "Particle effect মানে অনেক ছোট ছোট কণা একসাথে ছড়িয়ে বিস্ফোরণ, ধুলো বা আগুনের মতো দেখানো। কৌশল: একটা particles array রাখো, প্রতিটা কণা একটা ছোট object — তার জায়গা x/y, গতি vx/vy, আর আয়ু life। বিস্ফোরণের মুহূর্তে অনেক কণা একসাথে জন্ম দাও: for (let i = 0; i < 30; i++) particles.push({ x: player.x, y: player.y, vx: (Math.random() - 0.5) * 300, vy: (Math.random() - 0.5) * 300, life: 0.6 }); প্রতি frame-এ প্রতিটা কণা নড়ে আর আয়ু কমে: p.x += p.vx * dt; p.y += p.vy * dt; p.life -= dt; আঁকার সময় life অনুযায়ী স্বচ্ছতা কমালে কণা মিলিয়ে যাওয়ার মতো লাগে। life শূন্যের নিচে গেলে কণাটা সরিয়ে ফেলতে হয়, নাহলে array বড় হতেই থাকবে আর গেম ধীর হবে: particles = particles.filter(p => p.life > 0);",
+      "answer_en": "A particle effect means many tiny particles spreading together to look like an explosion, dust or fire. The trick: keep a particles array, where each particle is a small object — its place x/y, speed vx/vy, and lifetime life. At the moment of explosion, create many particles at once: for (let i = 0; i < 30; i++) particles.push({ x: player.x, y: player.y, vx: (Math.random() - 0.5) * 300, vy: (Math.random() - 0.5) * 300, life: 0.6 }); Every frame each particle moves and its life shrinks: p.x += p.vx * dt; p.y += p.vy * dt; p.life -= dt; Fading the transparency with life makes particles look like they dissolve. When life falls below zero the particle must be removed, otherwise the array keeps growing and the game slows down: particles = particles.filter(p => p.life > 0);"
+    },
+    {
+      "category": "কোডিং গেম",
+      "lesson": 31,
+      "question": "WebAudio দিয়ে গেমের beep আর jump শব্দ বানাই কিভাবে, tap-এর পরেই শব্দ শুরু কেন?",
+      "phrasings": [
+        "WebAudio দিয়ে গেমের beep আর jump শব্দ বানাই কিভাবে, tap-এর পরেই শব্দ শুরু কেন?",
+        "webaudio দিয়ে beep jump শব্দ",
+        "webaudio diye beep jump shobdo game",
+        "webaudio audiocontext oscillator beep sound example",
+        "শব্দ ফাইল ছাড়াই গেমের শব্দ browser"
+      ],
+      "answer_bn": "শব্দের ফাইল ছাড়াই ব্রাউজার নিজে শব্দ বানাতে পারে — এটাই WebAudio। মূল জিনিস AudioContext, আর oscillator হলো সুর বানানোর যন্ত্র: function beep(freq, time) { const osc = audioCtx.createOscillator(); osc.frequency.value = freq; osc.connect(audioCtx.destination); osc.start(); osc.stop(audioCtx.currentTime + time); } beep(600, 0.1) দিলে ছোট্ট একটা শব্দ বাজবে; jump-এর শব্দে frequency ধীরে ধীরে বাড়ালে উপরে ওঠার মতো শোনায়। গুরুত্বপূর্ণ নিয়ম: ব্রাউজার ব্যবহারকারীর tap বা click-এর আগে শব্দ বাজাতে দেয় না (autoplay নিয়ম, যাতে ওয়েবসাইট হঠাৎ জোরে শব্দ করে চমকে না দেয়)। তাই AudioContext বানাতে হয় প্রথম tap/click-এর ভেতরে: button.onclick = () => { audioCtx = new AudioContext(); }; — পেজ খুলতেই শব্দ বাজানোর চেষ্টা করলে ব্রাউজার থামিয়ে দেবে।",
+      "answer_en": "The browser can make sound itself, with no sound file — that is WebAudio. The main thing is the AudioContext, and an oscillator is the tone-making instrument: function beep(freq, time) { const osc = audioCtx.createOscillator(); osc.frequency.value = freq; osc.connect(audioCtx.destination); osc.start(); osc.stop(audioCtx.currentTime + time); } Calling beep(600, 0.1) plays a short sound; for a jump sound, raising the frequency gradually makes it sound like rising. An important rule: the browser does not allow sound before the user taps or clicks (the autoplay rule, so websites cannot suddenly blast sound and startle people). So the AudioContext must be created inside the first tap or click: button.onclick = () => { audioCtx = new AudioContext(); }; — trying to play sound as soon as the page opens will be blocked by the browser."
+    },
+    {
+      "category": "কোডিং গেম",
+      "lesson": 31,
+      "question": "গেমে pause আর resume কিভাবে বানাই, paused অবস্থায় update বন্ধ রাখা?",
+      "phrasings": [
+        "গেমে pause আর resume কিভাবে বানাই, paused অবস্থায় update বন্ধ রাখা?",
+        "pause আর resume কিভাবে বানাই",
+        "game pause resume kivabe banabo",
+        "game pause resume stop update example",
+        "খেলা থামিয়ে আবার চালু pause বোতাম"
+      ],
+      "answer_bn": "Pause বানানো game state দিয়েই হয়: let state = \"playing\"; pause বোতাম চাপলে state = \"paused\"; করে দাও, resume বোতামে আবার state = \"playing\";। Loop-এর ভেতরে শর্তটা এমন: if (state === \"playing\") update(dt); draw(); — মানে paused থাকলে update চলবে না, তাই খেলোয়াড়, শত্রু, সময় সব থেমে থাকবে; কিন্তু draw চলতেই থাকবে, ফলে পর্দায় গেমটা দেখা যাবে আর তার উপরে \"Paused\" লেখা আর resume বোতাম আঁকা যাবে। দুটো খেয়াল: এক, paused অবস্থায় dt জমতে দেবে না — resume-এর পর প্রথম frame-এ dt বিশাল হয়ে খেলোয়াড় লাফিয়ে এগিয়ে যেতে পারে, তাই resume-এর সময় last সময়টা নতুন করে বসিয়ে নাও। দুই, pause মেনুর বোতামগুলো যেন paused অবস্থাতেও কাজ করে, সেটা draw আর click-এর অংশে রাখো, update-এর ভেতরে নয়।",
+      "answer_en": "Pause is built with game state: let state = \"playing\"; pressing the pause button sets state = \"paused\";, and the resume button sets state = \"playing\"; again. Inside the loop the condition is: if (state === \"playing\") update(dt); draw(); — meaning while paused, update does not run, so the player, enemies and time all stay frozen; but draw keeps running, so the game stays visible on screen with a \"Paused\" message and resume button drawn over it. Two things to watch: one, do not let dt pile up while paused — on the first frame after resume, a huge dt could make the player leap forward, so reset the last-time value when resuming. Two, keep the pause menu's buttons working while paused by handling them in the draw and click parts, not inside update."
+    },
+    {
+      "category": "কোডিং গেম",
+      "lesson": 31,
+      "question": "Level আর wave system কিভাবে বানাই, ধাপে ধাপে কঠিন করা?",
+      "phrasings": [
+        "Level আর wave system কিভাবে বানাই, ধাপে ধাপে কঠিন করা?",
+        "level আর wave system কিভাবে বানাই",
+        "level wave system kivabe banabo game",
+        "level wave system more enemies each wave",
+        "wave শেষ হলে পরের wave শত্রু বেশি"
+      ],
+      "answer_bn": "Level/wave system মানে খেলা ধাপে ধাপে কঠিন হওয়া: প্রথমে সহজ, তারপর আস্তে আস্তে শক্ত। হিসাবটা সংখ্যা দিয়েই হয়: let level = 1; প্রতি level-এ শত্রুর সংখ্যা আর গতি level অনুযায়ী বানাও, যেমন const enemyCount = 3 + level * 2; const enemySpeed = 60 + level * 10; — level 1-এ 5টা ধীর শত্রু, level 5-এ 13টা দ্রুত শত্রু। Wave-এর ক্ষেত্রে এক দল শত্রু শেষ হলেই পরের দল আসে: if (enemies.length === 0) { level++; spawnWave(level); } মাঝখানে ছোট্ট বিরতি বা \"Wave 2\" লেখা দেখালে খেলোয়াড় প্রস্তুত হতে পারে। খেয়াল রাখো কঠিনতা যেন হঠাৎ লাফ না দেয় — প্রতি ধাপে অল্প অল্প বাড়ালে খেলোয়াড় শিখতে শিখতে এগোয়, একবারে অসহ্য হলে খেলা ছেড়ে দেয়।",
+      "answer_en": "A level/wave system means the game gets harder step by step: easy at first, then gradually tougher. The maths is just numbers: let level = 1; make the enemy count and speed depend on the level, such as const enemyCount = 3 + level * 2; const enemySpeed = 60 + level * 10; — level 1 has 5 slow enemies, level 5 has 13 fast ones. With waves, when one group of enemies is finished the next group arrives: if (enemies.length === 0) { level++; spawnWave(level); } A short break or a \"Wave 2\" message in between lets the player prepare. Make sure the difficulty does not jump suddenly — raising it a little each step lets the player learn as they go; making it unbearable at once makes them quit."
+    },
+    {
+      "category": "কোডিং গেম",
+      "lesson": 31,
+      "question": "গেমের save আর load JSON দিয়ে কিভাবে করি, score level unlocked রাখা?",
+      "phrasings": [
+        "গেমের save আর load JSON দিয়ে কিভাবে করি, score level unlocked রাখা?",
+        "save আর load json দিয়ে কিভাবে করি",
+        "game save load json diye kivabe kori",
+        "game save load json stringify parse example",
+        "খেলার অগ্রগতি সেভ করে পরে ফিরে পাওয়া"
+      ],
+      "answer_bn": "একটা সংখ্যা নয়, পুরো খেলার অবস্থা — score, level, কোন কোন জিনিস unlocked — একসাথে রাখতে হলে object-কে JSON লেখায় বদলে রাখতে হয়। Save: const save = { score: 250, level: 3, unlocked: [\"bus\", \"bike\"] }; localStorage.setItem(\"save\", JSON.stringify(save)); JSON.stringify object-কে লেখা বানিয়ে দেয়, কারণ localStorage শুধু লেখা রাখতে পারে। Load: const text = localStorage.getItem(\"save\"); const save = text ? JSON.parse(text) : null; JSON.parse সেই লেখাকে আবার object বানিয়ে দেয়। সাবধানতা দুটো: এক, আগে save না থাকলে getItem null দেয়, তাই null যাচাই না করলে গেম crash করবে। দুই, password বা গোপন চাবি কখনো save-এ রাখবে না — localStorage পেজের যেকোনো script পড়তে পারে, ওটা গোপন জায়গা নয়। শুধু খেলার অগ্রগতির মতো সাধারণ তথ্য রাখো।",
+      "answer_en": "To keep the whole game state together — score, level, which things are unlocked — instead of a single number, the object must be turned into JSON text. Save: const save = { score: 250, level: 3, unlocked: [\"bus\", \"bike\"] }; localStorage.setItem(\"save\", JSON.stringify(save)); JSON.stringify turns the object into text, because localStorage can only store text. Load: const text = localStorage.getItem(\"save\"); const save = text ? JSON.parse(text) : null; JSON.parse turns that text back into an object. Two cautions: one, if nothing was saved before, getItem gives null, so without checking for null the game will crash. Two, never put a password or secret key in the save — any script on the page can read localStorage; it is not a secret place. Keep only ordinary information like game progress there."
+    },
+    {
+      "category": "কোডিং গেম",
+      "lesson": 31,
+      "question": "FPS counter কিভাবে বানাই, lag কমাতে performance ভালো রাখা কিভাবে?",
+      "phrasings": [
+        "FPS counter কিভাবে বানাই, lag কমাতে performance ভালো রাখা কিভাবে?",
+        "fps counter কিভাবে বানাই",
+        "fps counter kivabe banabo game",
+        "make fps counter in game",
+        "গেমে fps দেখে lag বোঝা"
+      ],
+      "answer_bn": "FPS মানে frames per second — প্রতি সেকেন্ডে পর্দা কতবার নতুন করে আঁকা হচ্ছে। 60 FPS মানে মসৃণ, 20-এর নিচে গেলে চোখে আটকে আটকে লাগে, সেটাই lag। Counter বানানো সহজ: প্রতি frame-এ frames++ করো, আর এক সেকেন্ড পার হলেই সংখ্যাটা দেখিয়ে শূন্য করে দাও: frames++; if (now - lastFpsTime >= 1000) { fps = frames; frames = 0; lastFpsTime = now; } তারপর পর্দার কোণে fps লিখে দাও। Lag কমানোর মূল উপায়: অপ্রয়োজনীয় জিনিস কম আঁকা — পর্দার বাইরের বা অনেক দূরের জিনিস আঁকবে না, প্রতি frame-এ নতুন নতুন object বানানো কমাও, আর particle-এর মতো জিনিসের সংখ্যায় সীমা রাখো। FPS counter থাকলে অনুমান নয়, সংখ্যা দেখেই বুঝতে পারবে কোন বদলে গেম দ্রুত হলো আর কোন বদলে ধীর।",
+      "answer_en": "FPS means frames per second — how many times the screen is redrawn each second. 60 FPS feels smooth; below about 20 it looks jerky to the eye, and that is lag. Building a counter is easy: do frames++ every frame, and when a second has passed, show the number and reset it: frames++; if (now - lastFpsTime >= 1000) { fps = frames; frames = 0; lastFpsTime = now; } then write the fps in a corner of the screen. The main way to reduce lag: draw fewer unnecessary things — do not draw things outside the screen or very far away, create fewer new objects every frame, and put a limit on things like particles. With an FPS counter you do not guess; the number itself tells you which change made the game faster and which made it slower."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 31,
+      "question": "Copy করা password clipboard-এ থেকে গেলে ঝুঁকি কী, paste-এর পর কী করবো?",
+      "phrasings": [
+        "Copy করা password clipboard-এ থেকে গেলে ঝুঁকি কী, paste-এর পর কী করবো?",
+        "password clipboard-এ থেকে গেলে ঝুঁকি",
+        "copy kora password clipboard jhuki",
+        "copied password clipboard risk clear paste",
+        "ক্লিপবোর্ডে গোপন লেখা থেকে যাওয়া"
+      ],
+      "answer_bn": "কিছু copy করলে সেটা clipboard-এ থেকে যায়, যতক্ষণ না অন্য কিছু copy করছো। Password বা OTP copy করে paste করার পর সেটা clipboard-এ রয়েই যায় — আর কিছু অ্যাপ clipboard পড়তে পারে, ভুল করে কোথাও paste হয়ে গেলেও গোপন জিনিস ফাঁস হয়। বাঁচার উপায়: password/OTP paste করা হয়ে গেলে সাথে সাথে অন্য কোনো সাধারণ লেখা (যেমন একটা শব্দ) copy করে clipboard-টা বদলে দাও। আরও ভালো: password manager-এর autofill ব্যবহার করলে copy করাই লাগে না। আর মনে রাখো, OTP কারো সাথে ভাগ করার জিনিসই নয় — copy করে পাঠানো তো আরও নয়।",
+      "answer_en": "When you copy something, it stays in the clipboard until you copy something else. After copying and pasting a password or OTP, it remains in the clipboard — and some apps can read the clipboard, and an accidental paste somewhere also leaks the secret. How to stay safe: after pasting a password or OTP, immediately copy some ordinary text (such as a single word) to replace what is in the clipboard. Even better: using a password manager's autofill means you never need to copy at all. And remember, an OTP is never something to share with anyone — copying and sending it is even worse."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 31,
+      "question": "Lock screen-এ notification-এ OTP দেখা গেলে ঝুঁকি কী, hide করা কিভাবে?",
+      "phrasings": [
+        "Lock screen-এ notification-এ OTP দেখা গেলে ঝুঁকি কী, hide করা কিভাবে?",
+        "lock screen-এ notification-এ otp",
+        "lock screen notification otp hide kora",
+        "hide otp lock screen notification content",
+        "ফোন লক থাকলেও otp কোড দেখা যায়"
+      ],
+      "answer_bn": "ফোন lock করা থাকলেও পর্দায় notification-এর লেখা দেখা যেতে পারে — OTP-র মেসেজ এলে কোডটা lock screen-এই পড়া যায়, ফোন হাতে পাওয়া যে কেউ সেটা দেখে নিতে পারে। বাঁচার উপায় সেটিংসে: notification সেটিংসে \"hide sensitive content\" বা \"show content when unlocked\" বেছে নিলে lock অবস্থায় শুধু \"একটা মেসেজ এসেছে\" দেখাবে, ভেতরের লেখা নয়। সাথে auto-lock-এর সময়টাও ছোট রাখো (যেমন ৩০ সেকেন্ড বা ১ মিনিট), যাতে ফোন রেখে দিলে তাড়াতাড়ি lock হয়ে যায়। এই দুটো সেটিং মিলে ফোন অন্যের হাতে গেলেও কোড আর ব্যক্তিগত মেসেজ চোখের আড়ালে থাকে।",
+      "answer_en": "Even when the phone is locked, notification text can show on the screen — when an OTP message arrives, the code can be read right on the lock screen by anyone holding the phone. The fix is in settings: choosing \"hide sensitive content\" or \"show content when unlocked\" in the notification settings means that while locked, only \"a message arrived\" is shown, not the text inside. Also keep the auto-lock time short (such as 30 seconds or 1 minute) so the phone locks quickly when put down. Together, these two settings keep codes and private messages out of sight even if the phone ends up in someone else's hands."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 31,
+      "question": "VPN আসলে কী করে আর কী করে না, free VPN-এর ঝুঁকি কী?",
+      "phrasings": [
+        "VPN আসলে কী করে আর কী করে না, free VPN-এর ঝুঁকি কী?",
+        "vpn আসলে কী করে আর কী করে না",
+        "vpn ki kore ki kore na free vpn",
+        "what vpn does and does not do risks",
+        "ভিপিএন ব্যবহার করলেই কি পুরো নিরাপদ"
+      ],
+      "answer_bn": "VPN তোমার ইন্টারনেট সংযোগটা একটা গোপন সুড়ঙ্গ (encrypted tunnel) দিয়ে VPN কোম্পানির সার্ভার ঘুরিয়ে পাঠায় — ফলে একই public Wi-Fi-তে থাকা কেউ বা ইন্টারনেট সেবাদাতা সহজে দেখতে পারে না তুমি কোন site-এ যাচ্ছ, আর ওয়েবসাইট তোমার আসল IP ঠিকানার বদলে VPN সার্ভারের ঠিকানা দেখে। কিন্তু VPN যা করে না: ভুয়া ওয়েবসাইটে নিজে password দিলে VPN বাঁচাতে পারে না, ক্ষতিকর ফাইল নামালে আটকায় না, আর login করা অ্যাকাউন্টে ওয়েবসাইট তোমাকে চিনবেই। Free VPN-এর ঝুঁকি: সার্ভার চালাতে টাকা লাগে, তাই অনেক free VPN তোমার তথ্য সংগ্রহ করে বিজ্ঞাপনদাতাদের কাছে বিক্রি করে বা বিজ্ঞাপন ঢুকিয়ে দেয় — যার কাছ থেকে লুকাতে চাইলে, তার হাতেই তথ্য গেল। তাই VPN ব্যবহার করলেও বিশ্বস্ত নামেরটা বেছে নাও, আর VPN মানেই পুরো নিরাপদ — এই ভুল ধারণা রাখবে না।",
+      "answer_en": "A VPN sends your internet connection through an encrypted tunnel via the VPN company's server — so someone on the same public Wi-Fi, or your internet provider, cannot easily see which sites you visit, and websites see the VPN server's address instead of your real IP address. But what a VPN does not do: it cannot save you if you type your password into a fake website yourself, it does not stop harmful files you download, and a website where you are logged in will still know you. The risk of free VPNs: running servers costs money, so many free VPNs collect your data and sell it to advertisers or inject advertisements — the very people you wanted to hide from end up holding your data. So if you use a VPN, choose a trusted name, and never believe that a VPN means completely safe."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 31,
+      "question": "সোশ্যাল মিডিয়া পোস্টে location আর ব্যক্তিগত তথ্য দিলে ঝুঁকি কী?",
+      "phrasings": [
+        "সোশ্যাল মিডিয়া পোস্টে location আর ব্যক্তিগত তথ্য দিলে ঝুঁকি কী?",
+        "সোশ্যাল মিডিয়া পোস্টে location দিলে ঝুঁকি",
+        "social media post e location dile jhuki",
+        "social media post location privacy address routine",
+        "পোস্টে বাড়ির ঠিকানা স্কুল রুটিন জানানো"
+      ],
+      "answer_bn": "পোস্টে location tag, বাড়ির ঠিকানা, স্কুলের নাম বা প্রতিদিনের রুটিন (কখন বের হও, কোন পথে যাও) জানালে অচেনা মানুষ তোমাকে খুঁজে পেতে পারে, আর বাড়ি খালি থাকার সময়টাও বুঝতে পারে। ছবির পেছনে বাড়ির নম্বরপ্লেট, স্কুলের গেটের নাম বা পরিচিত দোকানের সাইনবোর্ড থাকলেও জায়গা চেনা যায়। বাঁচার উপায়: location tag বন্ধ রাখো, ঠিকানা-রুটিন পোস্ট করবে না, আর পোস্ট করার আগে দেখে নাও কে দেখতে পারবে — privacy সেটিংসে \"শুধু বন্ধুরা\" (friends only) রাখলে অচেনারা দেখতে পায় না। ভ্রমণে গেলে ছবি ফিরে এসে পোস্ট করা আরও নিরাপদ, কারণ তখন সবাই জানে না যে বাড়ি খালি।",
+      "answer_en": "Posting a location tag, your home address, your school's name or your daily routine (when you leave, which way you go) lets strangers find you, and also tells them when the house is empty. Even a house number plate, a school gate name or a familiar shop signboard behind you in a photo can reveal the place. How to stay safe: keep location tags off, never post your address or routine, and before posting check who can see it — setting privacy to \"friends only\" keeps strangers from seeing it. When travelling, posting the photos after you return is safer still, because then nobody knows the house is empty."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 31,
+      "question": "Screenshot শেয়ার করার আগে গোপন তথ্য লুকাবো কিভাবে, blur আর crop?",
+      "phrasings": [
+        "Screenshot শেয়ার করার আগে গোপন তথ্য লুকাবো কিভাবে, blur আর crop?",
+        "screenshot শেয়ার করার আগে গোপন তথ্য লুকাবো",
+        "screenshot share korar age gopon tottho lukabo",
+        "hide secret in screenshot blur crop sharing",
+        "স্ক্রিনশটে নম্বর কোড লুকিয়ে পাঠানো"
+      ],
+      "answer_bn": "Screenshot পাঠানোর আগে পুরো ছবিটা একবার ভালো করে দেখো — উপরে notification-এ OTP, পাশে ফোন নম্বর, ইমেইল, ব্যালেন্স বা অ্যাকাউন্ট নম্বর লুকিয়ে থাকতে পারে, যেটা পাঠানোর ইচ্ছা ছিল না। একবার পাঠিয়ে দিলে ছবিটা অন্যের ফোনে থেকে যায়, ফেরত নেওয়া যায় না। বাঁচার উপায়: দরকারি অংশটুকু crop করে কেটে পাঠাও, আর গোপন লেখার উপর blur বা কালো দাগ দিয়ে ঢেকে দাও — বেশিরভাগ ফোনের ছবি-সম্পাদনা (edit) অপশনেই crop আর আঁকার কলম থাকে। খেয়াল রাখো ঢাকাটা যেন পুরোপুরি ঘন হয়; হালকা দাগের নিচে লেখা পড়া গেলে লুকানো হলো না। সন্দেহ হলে নতুন করে শুধু দরকারি অংশের screenshot নাও।",
+      "answer_en": "Before sending a screenshot, look at the whole picture once carefully — an OTP in a notification at the top, a phone number, email, balance or account number at the side may be hiding there, which you never meant to send. Once sent, the picture stays on the other person's phone and cannot be taken back. How to stay safe: crop the picture to just the needed part, and cover secret text with blur or a black mark — most phones' photo edit options have crop and a drawing pen. Make sure the covering is fully solid; if the text can still be read under a light mark, it is not hidden. If in doubt, take a fresh screenshot of only the needed part."
+    },
+    {
+      "category": "নৈতিক হ্যাকিং ও নিরাপত্তা",
+      "lesson": 31,
+      "question": "Update বন্ধ হয়ে যাওয়া পুরনো app বা OS ব্যবহারের ঝুঁকি কী, end-of-life মানে কী?",
+      "phrasings": [
+        "Update বন্ধ হয়ে যাওয়া পুরনো app বা OS ব্যবহারের ঝুঁকি কী, end-of-life মানে কী?",
+        "update বন্ধ হয়ে যাওয়া পুরনো app",
+        "update bondho purono app os jhuki",
+        "end of life software",
+        "সাপোর্ট শেষ ফোন অ্যাপ নিরাপত্তা ছিদ্র"
+      ],
+      "answer_bn": "End-of-life মানে কোম্পানি ঘোষণা দিয়েছে এই app বা OS-এর জন্য আর কোনো update আসবে না। বিপদটা হলো: নতুন নিরাপত্তা ছিদ্র ধরা পড়লেও সেটা আর ঠিক করা হবে না, অথচ ছিদ্রের খবর সবার জানা হয়ে যায় — অপরাধীরা ঠিক সেই জানা ছিদ্র দিয়েই ঢোকে। তাই update বন্ধ হয়ে যাওয়া পুরনো OS-এর ফোনে ব্যাংকিং বা গুরুত্বপূর্ণ অ্যাকাউন্ট ব্যবহার ঝুঁকিপূর্ণ, আর সাপোর্ট শেষ app-এর বদলে update পাওয়া বিকল্প খুঁজতে হয়। ফোন কেনার সময়ও দেখে নাও কত বছর update পাওয়া যাবে — বেশি দিন update পাওয়া ফোন মানেই বেশি দিন নিরাপদ। পুরনো ফোনটা ফেলে দিতে না পারলে অন্তত তাতে টাকার অ্যাপ আর মূল ইমেইল রাখবে না।",
+      "answer_en": "End-of-life means the company has announced that no more updates will come for this app or OS. The danger: even when new security holes are discovered, they will never be fixed, yet news of the holes becomes known to everyone — and criminals enter through exactly those known holes. So using banking or important accounts on a phone with an end-of-life OS is risky, and an unsupported app should be replaced with an alternative that still gets updates. When buying a phone, also check how many years of updates it will receive — a phone updated for longer stays safe for longer. If you cannot replace the old phone, at least keep money apps and your main email off it."
     }
   ],
   "conversation": {
